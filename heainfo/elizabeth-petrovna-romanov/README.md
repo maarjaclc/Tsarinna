@@ -13,5 +13,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 - [05-vordlus-naisvalitsejatega-ja-allikad.md](05-vordlus-naisvalitsejatega-ja-allikad.md) — võrdlus Katariina I, Anna Ivanovna, Maria Theresia, Elizabeth I, Katariina Suure jt-ga; allikate ja arhiivide kaart andmebaasina; järgmised uurimisküsimused.
 
 - [06-majandus-tollid-pangad-ja-monopolid.md](06-majandus-tollid-pangad-ja-monopolid.md) — sisetollide kaotamine 1753–1754, esimesed pangad 1754, soola- ja viinamonopol, Šuvalovi reformid ja nende varjuküljed, Balti tollipiiri püsimine.
+- [07-razumovski-salajane-abielu-ja-ukraina-oukond.md](07-razumovski-salajane-abielu-ja-ukraina-oukond.md) — Aleksei Razumovski kui „öökeiser“, salajase abielu tõendus (tõenäoline 1742/1744, dokumenti pole), kolm kirikut ja roosa siidi legend, Ukraina hetmanaadi taastamine 1750, Tarakanova pretendent.
 
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
