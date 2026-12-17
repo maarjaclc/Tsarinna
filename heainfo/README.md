@@ -15,7 +15,7 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on failides selgelt erist
 
 ## Elizabeth Petrovna Romanov — süvauuring
 
-Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md) — Jelizaveta Petrovna (Vene keisrinna 1741–1762) mitmemõõtmeline uuring artiklitena: elu ja valitsustsükkel, sõjad ja maailmapoliitika, Eesti ja Baltikum, õukond/kultuur/salateadmised/folkloor, võrdlus naisvalitsejatega ja allikate/arhiivide kaart, majandus/tollid/pangad/monopolid, Razumovski/salajane abielu/Ukraina õukond, kirik/Piibel/usupoliitika, seadused/arm/rahvaloendus, Merevaigutuba ja Läänemere kuld, saladiplomaatia ja chevalier d'Éon.
+Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md) — Jelizaveta Petrovna (Vene keisrinna 1741–1762) mitmemõõtmeline uuring artiklitena: elu ja valitsustsükkel, sõjad ja maailmapoliitika, Eesti ja Baltikum, õukond/kultuur/salateadmised/folkloor, võrdlus naisvalitsejatega ja allikate/arhiivide kaart, majandus/tollid/pangad/monopolid, Razumovski/salajane abielu/Ukraina õukond, kirik/Piibel/usupoliitika, seadused/arm/rahvaloendus, Merevaigutuba ja Läänemere kuld, saladiplomaatia ja chevalier d'Éon, pärilus/Peeter III/Katariina/Paul.
 
 - [2026-12-17-portaal-ja-hea-osa.md](2026-12-17-portaal-ja-hea-osa.md) — Tsarinna portaali ülesehitus ja „hea osa“ allikabaas: common law positiivsed põhimõtted, nimed :maarja ja :hiiekivi, tõlgendus faktist eristatud.
 

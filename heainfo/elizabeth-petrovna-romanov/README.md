@@ -23,4 +23,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [11-saladiplomaatia-ja-chevalier-deon.md](11-saladiplomaatia-ja-chevalier-deon.md) — saladiplomaatia: Louis XV *Secret du Roi*, Douglas ja chevalier d'Éon Peterburis 1756–1760, Bestužev-Rjumini ja Vorontsovi kaks suunda, liit Prantsusmaaga 31.12.1756, „Lia de Beaumont'i“ ettelugeja-legend tõendite kontrolliga.
 
+- [12-parilus-peeter-iii-ja-katariina.md](12-parilus-peeter-iii-ja-katariina.md) — pärilus: Peeter III toomine Kielist ja Rootsi trooni vari 1742, Katariina valik pruudiks 1744–1745, Pauli sünd ja äravõtmine 1754, Pauli isa küsimus (fakt/tõenäoline/legend), Bestužev-Rjumini langus 1758, kuus kuud 1762.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
