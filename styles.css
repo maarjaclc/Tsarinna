@@ -51,5 +51,16 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:500;color:var(--wine);margin:0
 .news-item p{margin:0;line-height:1.6}
 .music-card .play-button{display:inline-block;background:linear-gradient(180deg,var(--wine2),var(--wine));color:#f7ecd2;text-decoration:none;font-weight:bold;border:1px solid var(--gold2);border-radius:999px;padding:12px 26px;box-shadow:0 8px 22px rgba(94,18,36,.35);transition:.2s}
 .music-card .play-button:hover{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2b1c05}
+.hero-portrait{margin:0 auto 26px;width:min(240px,62vw)}
+.hero-portrait img{display:block;width:100%;height:300px;object-fit:cover;object-position:top center;border:3px solid var(--gold2);border-radius:999px 999px 24px 24px;box-shadow:0 22px 55px rgba(0,0,0,.5)}
+.hero-portrait figcaption{margin-top:10px;color:var(--gold2);font-style:italic;font-size:.92rem;letter-spacing:.03em}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:24px}
+.pic{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(84,65,32,.10)}
+.pic img{display:block;width:100%;height:380px;object-fit:cover;object-position:top center;background:#241a12}
+.pic.wide img{height:300px;object-position:center}
+.pic figcaption{padding:16px 20px 18px;line-height:1.55}
+.pic figcaption strong{display:block;color:var(--wine);font-size:1.12rem;margin-bottom:4px}
+.pic figcaption span{display:block;color:#4a3d2e;margin-bottom:8px}
+.pic figcaption a{font-size:.9rem}
 footer{text-align:center;color:var(--muted);padding:36px 20px 48px;line-height:1.7}
 @media(max-width:640px){.stats div{min-width:calc(50% - 14px)}main{padding-top:26px}}
