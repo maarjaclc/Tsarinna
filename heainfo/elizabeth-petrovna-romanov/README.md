@@ -31,4 +31,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [15-muusika-ooper-ja-laulude-sajand.md](15-muusika-ooper-ja-laulude-sajand.md) — muusika ja „laulude sajand“: keisrinna enda hääl ja laulupärimus, Itaalia ooper ja Araja, esimene venekeelne ooper „Kefal ja Prokris“ 1755, Ukraina lauljad, sarveorkester.
 
+- [16-arhitektuur-jelizaveta-barokk-ja-ehitamata-torn.md](16-arhitektuur-jelizaveta-barokk-ja-ehitamata-torn.md) — arhitektuur kui valitsemine: „Jelizaveta barokk“ ja Rastrelli, Talvepalee hind ja varjukülg, Katariina palee ja Peterhof, Smolnõi klooster ja ehitamata 140 m kellatorn, Kiievi Andrease kirik, Balti niit Rundāle/Jelgava kaudu.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
