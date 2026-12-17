@@ -51,6 +51,7 @@ const PROFILES = [
 ];
 
 const NEWS = [
+  {date:"17.12.2026", title:"🗺️ Artiklite kaart: kogu uuring ühes kohas", text:"Allikate tabis on nüüd täielik artiklite kaart — kõik 18 Elizabethi süvaartiklit ja kuus piirkondlikku osa, rühmitatuna nelja teema alla: elu ja õukond, riik ja raha, Eesti ja usk, ilu kui võim. Iga artikkel avaneb ühe klõpsuga ja kannab oma allikaid ning fakt/legend märgistusi. Kiire lugemistee viie artikliga algab elust ja võimuletousust, käib läbi Kadrioru ja õukonna ning lõpeb aedade ja allikate kaardiga."},
   {date:"17.12.2026", title:"🌳 Aiad, vesi ja jaht: artikkel 18 portaalis", text:"Õukond & folkloor tabis on neli uut kaarti loodusest kui Jelizaveta õukonnast. Kõige huvitavam: Tsarskoje Selo Hermitage'i kraavi ei pandud kunagi vett, sest seal oli veest pidev puudus — samal ajal kui Peterhofis voolas vesi 22 kilomeetri kauguselt ilma pumpadeta. Zverinetsi ümber ehitati 1751. aastal kivimüür tornidega nagu kindlus, keskel Monbijou 46 jahimaaliga, kus võeti vastu ka saadikuid. Varjukülg ausalt juures: ulukid aeti ette ja karusid õrritati. Aednik Lamberti ennustus ja hüäänilugu on legendina märgitud."},
   {date:"17.12.2026", title:"🪙 Nägu rahal: mündid, medalid ja „Jelizaveta kuld“ — artikkel 17 portaalis", text:"Elizabethi tabis on kuus uut kaarti müntidest ja medalitest ning Eesti tabis aus mündiniit. Kõige huvitavam: 1755. aasta proovimündil seisis „Jelizaveta kuld“ — sõna „kuld“ esimest korda Vene rahamärgil — ja seda 10-rublast on maailmas üksainus, Ermitaažis. Vaskkopikal oli kroonitud monogramm E ja P peeglis, Sestroretskis sulatati kahureid kopikateks ja medalid räägivad loo: arm 1741, kroon 1742, rahu 1743. Varjukülg ausalt juures: Ivan VI rublad löödi keisrinna näoga üle ja vana nimi kumab alt välja. Kaardiraha lugu on legendina märgitud."},
   {date:"17.12.2026", title:"🏛️ Arhitektuur kui valitsemine: artikkel 16 portaalis", text:"Õukond & folkloor tabis on neli uut kaarti Jelizaveta barokist ja Eesti tabis Balti niit. Kõige huvitavam: „Jelizaveta barokk“ on üks väheseid stiile Euroopas, mis kannab valitseva naise enda nime — 12 paleed 20 aastaga, taevasinine, valge ja kuld. Smolnõi kloostri umbes 140-meetrine kellatorn jäi ehitamata ja rahvalugu näeb selle siluetti udus siiani. Talvepalee kaardil on ausalt juures ka hind: 2,5 miljonit rubla soola- ja viinamaksudest, ehitaja rubla kuus. Rundāle ja Jelgava Lätis on lähim koht, kus seda barokki oma silmaga näha."},
@@ -87,7 +88,7 @@ function renderNews(){
   ).join("");
 }
 function showTab(name){
-  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===name));
+  document.querySelectorAll(".tabs button").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
   document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="tab-"+name));
   history.replaceState(null,"","#"+name);
 }
