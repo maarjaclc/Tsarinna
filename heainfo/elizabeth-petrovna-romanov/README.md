@@ -33,4 +33,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [16-arhitektuur-jelizaveta-barokk-ja-ehitamata-torn.md](16-arhitektuur-jelizaveta-barokk-ja-ehitamata-torn.md) — arhitektuur kui valitsemine: „Jelizaveta barokk“ ja Rastrelli, Talvepalee hind ja varjukülg, Katariina palee ja Peterhof, Smolnõi klooster ja ehitamata 140 m kellatorn, Kiievi Andrease kirik, Balti niit Rundāle/Jelgava kaudu.
 
+- [17-mundid-medalid-ja-nao-rahal.md](17-mundid-medalid-ja-nao-rahal.md) — mündid ja medalid: portreerubla ja ülelöödud Ivan VI rublad, 1755. aasta „Jelizaveta kuld“ (üks eksemplar Ermitaažis), barokk-kopikas ja E/P monogramm, Sestroretski kahurmetallist kopikad, medalid arm 1741 / kroon 1742 / Turu rahu 1743.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
