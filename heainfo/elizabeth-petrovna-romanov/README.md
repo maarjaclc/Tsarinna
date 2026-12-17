@@ -29,4 +29,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [14-garderoob-metamorfoosiballid-ja-roivas-kui-voim.md](14-garderoob-metamorfoosiballid-ja-roivas-kui-voim.md) — garderoob ja „15 000 kleiti“ (legend vs tuum), kaks balli nädalas, metamorfoosiballid ilma maskideta alates u 1744, kasakas/madrus Mihhailova, Kadrioru audiogiid: kleitidest kirikurüüd.
 
+- [15-muusika-ooper-ja-laulude-sajand.md](15-muusika-ooper-ja-laulude-sajand.md) — muusika ja „laulude sajand“: keisrinna enda hääl ja laulupärimus, Itaalia ooper ja Araja, esimene venekeelne ooper „Kefal ja Prokris“ 1755, Ukraina lauljad, sarveorkester.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
