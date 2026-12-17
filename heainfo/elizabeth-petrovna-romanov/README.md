@@ -1,0 +1,15 @@
+# Elizabeth Petrovna Romanov — süvauuring
+
+Jelizaveta Petrovna (1709–1762), Vene keisrinna 1741–1762, Peeter Suure ja Katariina I tütar. See kaust kogub temast mitmemõõtmelist uuringut Tsarinna veebilehe jaoks: sõjad, teod ja saavutused, olulisus ja mastaap, seosed Eesti ja muu maailmaga, võrdlus nais-eeskujudega, õukonna salateadmised ja oskused, mütoloogia ja folkloor, kindlad faktid, allikmaterjalid ja arhiivid.
+
+Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt eristatud. Allikad on viidatud iga artikli lõpus.
+
+## Artiklid
+
+- [01-elu-voimuletous-ja-valitsustsykkel.md](01-elu-voimuletous-ja-valitsustsykkel.md) — päritolu, lapsepõlv, varjuaastad 1727–1741, 1741. aasta paleepööre, kroonimine, valitsustsükkel nelja etapina, surm ja pärand.
+- [02-sojad-ja-maailmapoliitika.md](02-sojad-ja-maailmapoliitika.md) — Vene-Rootsi sõda ja Turu rahu, Bestužev-Rjumini diplomaatia, Seitsmeaastane sõda (Gross-Jägersdorf, Königsberg, Kunersdorf, Berliin), suurtükiväereformid, impeeriumi mastaap, mõju Euroopa tasakaalule.
+- [03-eesti-ja-baltikum.md](03-eesti-ja-baltikum.md) — 1746. aasta visiit Kadriorgu, Balti erikord, vennastekoguduste keelustamine 1743, pärisorjus, tollipiir, Tallinn/Narva/Tartu/Pärnu tema ajal, Eesti allikad ja arhiivid.
+- [04-oukond-kultuur-salateadmised-ja-folkloor.md](04-oukond-kultuur-salateadmised-ja-folkloor.md) — Rastrelli barokk, Moskva ülikool 1755, teater 1756, Kunstide Akadeemia 1757, Jelizaveta Piibel, hukkamisteta aastad, soosikud ja salajased võrgustikud, rahvalood ja varjuküljed.
+- [05-vordlus-naisvalitsejatega-ja-allikad.md](05-vordlus-naisvalitsejatega-ja-allikad.md) — võrdlus Katariina I, Anna Ivanovna, Maria Theresia, Elizabeth I, Katariina Suure jt-ga; allikate ja arhiivide kaart andmebaasina; järgmised uurimisküsimused.
+
+Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.

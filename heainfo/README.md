@@ -1,0 +1,20 @@
+# Heainfo — Tsarinnalikud naised ja naisvalitsejad
+
+See kaust kogub uuringut kõige olulisemate positiivsete Tsarinnalike naiste ja naisvalitsejate kohta kõigist kultuuridest: erilised saavutused, valitsusperioodid ja -tsüklid, ootamatud, salajased ja huvitavad aspektid ning rahvalood. Materjali kasutatakse hiljem Tsarinna veebilehe sisu jaoks.
+
+Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on failides selgelt eristatud.
+
+## Failid
+
+- [01-euroopa-ja-vene-tsarinnad.md](01-euroopa-ja-vene-tsarinnad.md) — Olga Kiievist, Tamar, Margaret I, Jadwiga, Isabella I, Elizabeth I, Maria Theresia, Jelizaveta Petrovna, Katariina Suur, Victoria.
+- [02-aasia-naisvalitsejad.md](02-aasia-naisvalitsejad.md) — Tomyris, Trưngi õed, Himiko, Seondeok, Wu Zetian, Razia Sultan, Sorghaghtani Beki, Mandukhai, Nur Jahan, Ahilyabai Holkar.
+- [03-aafrika-ja-lahisida-naisvalitsejad.md](03-aafrika-ja-lahisida-naisvalitsejad.md) — Hatshepsut, Makeda, Amanirenas, Kleopatra VII, Zenobia, Dihya, Arwa al-Sulayhi, Amina Zazzau, Nzinga, Yaa Asantewaa, Shajar al-Durr, Hürrem Sultan.
+- [04-ameerika-ookeania-ja-rahvalood.md](04-ameerika-ookeania-ja-rahvalood.md) — Leedi Kuus Taevast, Leedi K'abel, Eréndira, Malintzin, Sacagawea, Wilma Mankiller, Liliʻuokalani, Te Puea Hērangi, Whina Cooper, Inanna, Louhi, Linda ja Salme.
+
+- [2026-12-17-0620-aethelflaed-ja-salote.md](2026-12-17-0620-aethelflaed-ja-salote.md) — Æthelflæd, mertslaste leedi (911–918), ja Sālote Tupou III, Tonga kuninganna (1918–1965): lühike ja pikk valitsustsükkel kõrvuti.
+
+## Elizabeth Petrovna Romanov — süvauuring
+
+Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md) — Jelizaveta Petrovna (Vene keisrinna 1741–1762) mitmemõõtmeline uuring viie artiklina: elu ja valitsustsükkel, sõjad ja maailmapoliitika, Eesti ja Baltikum, õukond/kultuur/salateadmised/folkloor, võrdlus naisvalitsejatega ja allikate/arhiivide kaart.
+
+Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md` ja kantakse siia indeksisse.
