@@ -39,4 +39,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [19-meri-laevastik-ja-tallinna-reid.md](19-meri-laevastik-ja-tallinna-reid.md) — meri ja laevastik: lagunev pärandus, galeerid sõjas Rootsiga 1741–1743, „Ioann“ → „Püha Peeter“, Tallinna reid ja Rogervik 1746 (32 laeva, Hollandi kipparite anekdoot), Kroonlinna Peetri kanal 1752, Kolberg 1760–1761, meeskondade puudus ausalt.
 
+- [20-naised-oukonnas-ja-ristitytar-daskova.md](20-naised-oukonnas-ja-ristitytar-daskova.md) — naised õukonnas: statsdaamid ja keisrinna portree rinnal, Mavra Šuvalova sõprus ja kadunud komöödia, Anna Vorontsova salong, Maria Tšoglokova kui Katariina valvur, Vorontsova õed ja ristitytar Daškova mälestused.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
