@@ -34,11 +34,18 @@ const PROFILES = [
   {name:"Sorghaghtani Beki", region:"Mongoolite impeerium", years:"u 1232–1252", text:"Nelja valitseja ema ja oskuslik haldaja — võim ilma troonita, pojad jagasid Euraasia."},
   {name:"Mandukhai", region:"Mongoolia", years:"u 1479–1510", text:"Tark kuninganna, kes ühendas idamongolid uuesti ja päästis Tšingis-khaani liini."},
   {name:"Nur Jahan", region:"Mogulite impeerium · India", years:"1611–1627", text:"„Maailma valgus“ — kaasvalitseja, kelle nimi löödi müntidele ja käsud kandsid tema pitsatit."},
+  {name:"Dihya (al-Kahina)", region:"Amazighid · Põhja-Aafrika", years:"u 698–703", text:"Ühendas berberi hõimud ja lõi Meskiana lahingus Umaijaadide väge. „Al-Kahina“ — ennustaja — on vaenlaste antud hüüdnimi; lindudega rääkimine on legend."},
+  {name:"Arwa al-Sulayhi", region:"Jeemen", years:"1067–1138", text:"71 aastat võimul, esialgu kaasvalitsejana. Tema nime kuulutati mošeedes reedesel jutlusel; ehitas koole, teid ja veevarustust."},
+  {name:"Amina Zazzau", region:"Hausa · Nigeeria", years:"pärimus: 1576–1610", text:"Sõdalaskuninganna ja „Amina müüride“ ehitaja. Aastad ja täpne seisus on vaieldavad; armukeste lugu on rahvalugu, mitte fakt."},
+  {name:"Printsess Eréndira", region:"Purépecha · Mehhiko", years:"legend: u 1503–1529", text:"Vastupanu sümbol hispaania vallutusele. Kaasaegseid ülestähendusi temast ei ole — ilus legend, ausalt legendina märgitud."},
+  {name:"Te Puea Hērangi", region:"Maoorid · Aotearoa", years:"1911–1952", text:"Kīngitanga liikumise korraldaja: kaitses sundvärbamise eest, võttis hoole alla umbes 100 orvuks jäänud last ja rajas Tūrangawaewae marae — keskus ehitati lauluga."},
+  {name:"Whina Cooper", region:"Te Rarawa · Aotearoa", years:"1895–1994", text:"„Rahvuse ema“: 79-aastasena juhtis 1100 km maamarssi parlamenti, kuhu jõudis umbes 5000 inimest ja 60 000 allkirjaga petitsioon."},
   {name:"Louhi", region:"Pohjola · rahvalugu", years:"mütoloogia", text:"Pohjola emand Kalevalas — rahvaloo valitsejanna."},
   {name:"Linda ja Salme", region:"Eesti · rahvalugu", years:"mütoloogia", text:"Eesti rahvalugude naiskujud, Kalevipoja ema ja õde."}
 ];
 
 const NEWS = [
+  {date:"17.12.2026", title:"🌍 Kuus uut profiili: Dihyast Whina Cooperini", text:"Profiilidesse lisandusid heainfo failidest Dihya (al-Kahina), Arwa al-Sulayhi, Amina Zazzau, printsess Eréndira, Te Puea Hērangi ja Whina Cooper — nüüd on portaalis 40 naisvalitseja profiili. Kõige pikem valitsus: Arwa 71 aastat Jeemenis; kõige ausam märge: Eréndira on legend, mitte tõestatud fakt."},
   {date:"17.12.2026", title:"✍️ Nime kirjutus parandatud: :maarja :hiiekivi", text:"Portaalis kirjutatakse nimi nüüd õigesti — :maarja :hiiekivi, väikeste tähtedega ja koolonitega, nii nagu elav naine ise oma nime kirjutab. Sellel kirjutusviisil on tema jaoks juriidiline tähendus. Ka üldmõisted ja allikate pealkirjad on portaalis nüüd samas vormis: :maarjamaa, :hiiekivi, :maarja (eesnimi)."},
   {date:"17.12.2026", title:"🖼️ Pildid lisatud: Jelizaveta portreed ja paleed", text:"Portaali esilehel on nüüd Erikseni portree ja uus Pildid tab kaheksa pildiga: lapsepõlv õega (1717), Groothi ratsaportree (1743), Caravaque'i riigiportree (1750), Tocqué (1756), Eriksen (1757), van Loo (1760) ning Kadrioru loss ja Katariina palee. Portreed on avalikus omandis, allikad Wikimedia Commonsist."},
   {date:"17.12.2026", title:"💰 Elizabethi majandus: üks turg, esimesed pangad, 56-karaadine teemant", text:"Kuues süvaartikkel on portaalis: sisetollide kaotamine 1753–54, Aadli- ja Kaupmeestepank, soola- ja viinamonopol — hea pool ja varjukülg koos. Kaupmeeste tänuteemanti lugu on ausalt legendina märgitud. Profiilidesse lisandusid Sorghaghtani Beki, Mandukhai ja Nur Jahan."},
