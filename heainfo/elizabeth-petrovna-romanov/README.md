@@ -12,4 +12,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 - [04-oukond-kultuur-salateadmised-ja-folkloor.md](04-oukond-kultuur-salateadmised-ja-folkloor.md) — Rastrelli barokk, Moskva ülikool 1755, teater 1756, Kunstide Akadeemia 1757, Jelizaveta Piibel, hukkamisteta aastad, soosikud ja salajased võrgustikud, rahvalood ja varjuküljed.
 - [05-vordlus-naisvalitsejatega-ja-allikad.md](05-vordlus-naisvalitsejatega-ja-allikad.md) — võrdlus Katariina I, Anna Ivanovna, Maria Theresia, Elizabeth I, Katariina Suure jt-ga; allikate ja arhiivide kaart andmebaasina; järgmised uurimisküsimused.
 
+- [06-majandus-tollid-pangad-ja-monopolid.md](06-majandus-tollid-pangad-ja-monopolid.md) — sisetollide kaotamine 1753–1754, esimesed pangad 1754, soola- ja viinamonopol, Šuvalovi reformid ja nende varjuküljed, Balti tollipiiri püsimine.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.

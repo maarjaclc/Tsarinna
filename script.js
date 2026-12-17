@@ -31,11 +31,15 @@ const PROFILES = [
   {name:"Liliʻuokalani", region:"Hawaii · Okeaania", years:"1891–1893", text:"Hawaii viimane monarh, helilooja ja rahva hoidja."},
   {name:"Æthelflæd", region:"Mercia · Inglismaa", years:"911–918", text:"Mertslaste leedi — lühike valitsus, suur jälg."},
   {name:"Sālote Tupou III", region:"Tonga · Okeaania", years:"1918–1965", text:"47 aastat troonil — pikk valitsustsükkel Elizabethi 20 kõrval."},
+  {name:"Sorghaghtani Beki", region:"Mongoolite impeerium", years:"u 1232–1252", text:"Nelja valitseja ema ja oskuslik haldaja — võim ilma troonita, pojad jagasid Euraasia."},
+  {name:"Mandukhai", region:"Mongoolia", years:"u 1479–1510", text:"Tark kuninganna, kes ühendas idamongolid uuesti ja päästis Tšingis-khaani liini."},
+  {name:"Nur Jahan", region:"Mogulite impeerium · India", years:"1611–1627", text:"„Maailma valgus“ — kaasvalitseja, kelle nimi löödi müntidele ja käsud kandsid tema pitsatit."},
   {name:"Louhi", region:"Pohjola · rahvalugu", years:"mütoloogia", text:"Pohjola emand Kalevalas — rahvaloo valitsejanna."},
   {name:"Linda ja Salme", region:"Eesti · rahvalugu", years:"mütoloogia", text:"Eesti rahvalugude naiskujud, Kalevipoja ema ja õde."}
 ];
 
 const NEWS = [
+  {date:"17.12.2026", title:"💰 Elizabethi majandus: üks turg, esimesed pangad, 56-karaadine teemant", text:"Kuues süvaartikkel on portaalis: sisetollide kaotamine 1753–54, Aadli- ja Kaupmeestepank, soola- ja viinamonopol — hea pool ja varjukülg koos. Kaupmeeste tänuteemanti lugu on ausalt legendina märgitud. Profiilidesse lisandusid Sorghaghtani Beki, Mandukhai ja Nur Jahan."},
   {date:"17.12.2026", title:"🎵 Muusikaosa lisatud: „Naine suudab ühendada looduse ja inimese“", text:"Portaali tuli uus Muusika tab. Esimene laul on albumi „naine“ kümnes lugu (6:18), mis mängib algallika mängijas ühe klõpsuga."},
   {date:"17.12.2026", title:"👑 Portaal sündis: Elizabeth Petrovna Romanov keskmes", text:"Tsarinna leht muutus suursuguseks portaaliks — tabid, profiilid, uudistevoog, ajaloomoodulid ja hea osa common law, Maarja ja Hiiekivi nimedega. Sisu tuleb heainfo uuringust ja uuendatakse iga käiguga."},
   {date:"17.12.2026", title:"Viis Elizabethi süvaartiklit GitHubis", text:"Elu ja valitsustsükkel, sõjad, Eesti ja Baltikum, õukond ja folkloor, võrdlus ja allikate kaart — kokku umbes 25 000 sõna kaustas heainfo/elizabeth-petrovna-romanov."},
