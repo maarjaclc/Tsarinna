@@ -25,4 +25,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [12-parilus-peeter-iii-ja-katariina.md](12-parilus-peeter-iii-ja-katariina.md) — pärilus: Peeter III toomine Kielist ja Rootsi trooni vari 1742, Katariina valik pruudiks 1744–1745, Pauli sünd ja äravõtmine 1754, Pauli isa küsimus (fakt/tõenäoline/legend), Bestužev-Rjumini langus 1758, kuus kuud 1762.
 
+- [13-kroonimisalbum-ja-moskva-pidustused.md](13-kroonimisalbum-ja-moskva-pidustused.md) — kroonimine Moskvas 25.04.1742 ja enda kroonimise žest, pidustused 28.02.–07.06.1742, kroonimisalbum 1744 (49 tahvlit, neli keelt), triumfiväravad ja veinifontäänid, Punased väravad 1742–1927, „kõigi venelaste ema“ kujund.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
