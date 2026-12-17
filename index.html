@@ -3,16 +3,166 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tsarinna</title>
-  <meta name="description" content="Tsarinna on loomisel.">
+  <title>Elizabeth Petrovna Romanov — Tsarinna portaal</title>
+  <meta name="description" content="Suursugune portaal Elizabeth Petrovna Romanovist: elu, sõjad, Eesti seosed, õukond, folkloor, naisvalitsejate profiilid, uudistevoog ja allikad. Fakt ja legend on selgelt eristatud.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="card">
-    <p class="eyebrow">Tere tulemast</p>
-    <h1>Leht on loomisel</h1>
-    <p>Siia tuleb varsti päris sisu. Praegu on see lehe algus ja katsetus, et kõik ühendused töötaksid.</p>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">👑 Tsarinna portaal · heainfo uuring</p>
+      <h1>Elizabeth Petrovna<br><span>Romanov</span></h1>
+      <p class="subtitle">Jelizaveta Petrovna (1709–1762) — Vene keisrinna 1741–1762, Peeter Suure tütar, kelle 20 valitsusaastat tõid ülikooli, teatri, kunstiakadeemia, baroki õitsengu ja hukkamisteta aastad. See portaal kogub tema loo kogu maailmale: kindlad faktid, tõenäolised teadmised ja legendid — igaüks oma nime all.</p>
+      <div class="stats">
+        <div><strong>1741–1762</strong><small>valitsusaeg</small></div>
+        <div><strong>20 aastat</strong><small>ilma hukkamisteta</small></div>
+        <div><strong>1755</strong><small>Moskva ülikool</small></div>
+        <div><strong>1746</strong><small>visiit Kadriorgu</small></div>
+      </div>
+      <nav class="tabs" aria-label="Portaali osad">
+        <button data-tab="avaleht" class="active">Avaleht</button>
+        <button data-tab="elizabeth">Elizabeth</button>
+        <button data-tab="ajalugu">Ajalugu</button>
+        <button data-tab="sojad">Sõjad</button>
+        <button data-tab="eesti">Eesti</button>
+        <button data-tab="oukond">Õukond &amp; folkloor</button>
+        <button data-tab="naised">Naisvalitsejad</button>
+        <button data-tab="uudised">Uudised</button>
+        <button data-tab="hea">Hea &amp; nimed</button>
+        <button data-tab="allikad">Allikad</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="tab-avaleht" class="panel active">
+      <h2>Tere tulemast keisrinna portaali</h2>
+      <p class="lead">Siin on koos püsiv ajalugu ja uuenev uuring. <strong>Püsivad moodulid</strong> — elu, sõjad, Eesti, õukond — jäävad paigale ja süvenevad. <strong>Uuenevad moodulid</strong> — uudistevoog ja profiilid — täienevad iga uuringukäiguga <em>heainfo</em> kaustast.</p>
+      <div class="grid">
+        <article class="card gold"><h3>🌙 Öö, mis muutis impeeriumi</h3><p>1741. aasta novembriööl ilmus Jelizaveta Preobraženski kaardiväe kasarmusse, rinnaehe seljas ja rist käes, ning juhtis umbes 300 grenaderi Talvepaleesse. Pööre oli peaaegu veretu — ja lõpetas kümme aastat saksa soosikute valitsemist.</p><span class="tag fact">kindel fakt</span></article>
+        <article class="card"><h3>🎓 Ülikool, teater, akadeemia</h3><p>1755 Moskva ülikool, 1756 esimene avalik vene teater, 1757 Kunstide Akadeemia. Kolmik, mis pani aluse vene haridusele ja kunstile põlvkondadeks.</p><span class="tag fact">kindel fakt</span></article>
+        <article class="card"><h3>🏰 Kadriorg 1746</h3><p>Keisrinna pidulik visiit Kadriorgu kestis üle nädala; lossi siseviimistlus lõpetati just tema tulekuks. Loss kannab tema ema Katariina I nime.</p><span class="tag fact">kindel fakt</span></article>
+        <article class="card"><h3>👗 15 000 kleiti?</h3><p>Kuulus arv ringib ilma kindla allikata. Katariina Suure mälestuste järgi kaotas Jelizaveta ühes tulekahjus 4000 kleiti. Ilus lugu — aga legend, mitte fakt.</p><span class="tag legend">legend</span></article>
+        <article class="card"><h3>⚔️ Berliin 1760</h3><p>Seitsmeaastases sõjas hõivasid vene väed korraks Berliini ja Preisimaa oli hävingu äärel. Kõik muutus pärast keisrinna surma — „Brandenburgi ime“.</p><span class="tag fact">kindel fakt</span></article>
+        <article class="card"><h3>🕊️ Hukkamisteta 20 aastat</h3><p>Tema valitsusajal ei viidud Venemaal täide ühtki surmaotsust, kuigi kohtud neid edasi mõistsid. 18. sajandi Euroopas erakordne — koos ausa lisandusega: asendused olid pagendus ja sunnitöö.</p><span class="tag fact">kindel fakt</span></article>
+      </div>
+    </section>
+
+    <section id="tab-elizabeth" class="panel">
+      <h2>Elizabeth — profiil</h2>
+      <div class="grid two">
+        <article class="card"><h3>Päritolu</h3><p>Sündis 29. detsembril 1709 (vkj 18. dets) Kolomenskojes, Peeter Suure ja Katariina I tütrena — enne vanemate avalikku abielu 1712, mis heitis varju nii abielu- kui trooniplaanidele. Prantsuse guvernant, vaba prantsuse, saksa ja itaalia keel; süsteemset haridust ei olnud, tugevus oli karisma ja inimeste tundmine.</p></article>
+        <article class="card"><h3>Varjuaastad 1727–1741</h3><p>Peeter II, Anna Ivanovna ja Anna Leopoldovna ajal tõrjuti ta õukonnast, teda jälgiti ja ähvardati kloostriga. Samal ajal ehitas ta vaikselt kaardiväe toetust — muuhulgas sõdurite lastele ristiemaks hakkamisega.</p></article>
+        <article class="card"><h3>Kroonimine 1742</h3><p>25. aprillil 1742 (vkj) kroonis ta end Moskvas Uspenski katedraalis — pani krooni ise endale pähe, nagu isa eeskuju järgides.</p></article>
+        <article class="card"><h3>Valitsustsükkel</h3><p><strong>1741–43</strong> võimu kindlustamine ja Turu rahu · <strong>1744–55</strong> reformid ja kultuur · <strong>1756–61</strong> Seitsmeaastane sõda · <strong>viimased aastad</strong> tervise halvenemine, pärija Peeter III ja tema abikaasa Katariina toomine õukonda.</p></article>
+        <article class="card"><h3>Surm ja pärand</h3><p>Suri 5. jaanuaril 1762 (vkj 25. dets 1761) Peterburis, maeti Peeter-Pauli katedraali. Ta oli Romanovite viimane otsene esindaja isaliinis; järglased jätkasid Holstein-Gottorp-Romanovitena emaliini kaudu.</p></article>
+        <article class="card gold"><h3>Ainulaadne osa</h3><p>Hukkamisteta 20 aastat, ülikool + teater + kunstiakadeemia kolmik, sisetollide kaotamine, Rastrelli barokk ja Euroopa jõudude tasakaalu hoidmine. Ausalt juurde: pärisorjuse tugevdamine ja ususallimatus.</p></article>
+      </div>
+      <p class="more">Täispikk artikkel: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/01-elu-voimuletous-ja-valitsustsykkel.md">Elu, võimuletous ja valitsustsükkel</a></p>
+    </section>
+
+    <section id="tab-ajalugu" class="panel">
+      <h2>Ajalugu — ajajoon</h2>
+      <ol class="timeline">
+        <li><strong>1709</strong> Sünd Kolomenskojes, Peeter Suure ja Katariina I tütar.</li>
+        <li><strong>1727–1741</strong> Varjuaastad kolme valitseja ajal; kaardiväe toetuse vaikne ehitamine.</li>
+        <li><strong>1741</strong> Öine paleepööre; keisrinnaks kuulutamine.</li>
+        <li><strong>1742</strong> Kroonimine Moskvas; Senati taastamine.</li>
+        <li><strong>1743</strong> Turu rahu Rootsiga; vennastekoguduste keelustamine Eestis.</li>
+        <li><strong>1746</strong> Liit Austriaga; pidulik visiit Kadriorgu.</li>
+        <li><strong>1751</strong> Jelizaveta Piibel — uus kirikuslaavi tõlge.</li>
+        <li><strong>1753–54</strong> Sisetollide kaotamine; esimesed riigipangad.</li>
+        <li><strong>1755</strong> Moskva ülikool — Venemaa esimene.</li>
+        <li><strong>1756</strong> Esimene avalik vene teater; Seitsmeaastane sõda algab.</li>
+        <li><strong>1757</strong> Kunstide Akadeemia Peterburis; Gross-Jägersdorfi võit.</li>
+        <li><strong>1759</strong> Kunersdorfi suurvõit Friedrich Suure üle.</li>
+        <li><strong>1760</strong> Berliini hõivamine.</li>
+        <li><strong>1762</strong> Surm Peterburis; troonile Peeter III, varsti Katariina Suur.</li>
+      </ol>
+    </section>
+
+    <section id="tab-sojad" class="panel">
+      <h2>Sõjad ja maailmapoliitika</h2>
+      <div class="grid">
+        <article class="card"><h3>Rootsi sõda 1741–43</h3><p>Jelizaveta manifest soomlastele, „väike viha“ ja Turu rahu: Venemaa sai Lõuna-Soome osa Kymijoki jõest ida pool.</p></article>
+        <article class="card"><h3>Diplomaatia</h3><p>Bestužev-Rjumini süsteem: liidud Austria (1746) ja Suurbritanniaga, 30 000-meheline Vene korpus Reini ääres Austria pärilussõjas.</p></article>
+        <article class="card"><h3>Seitsmeaastane sõda</h3><p>Gross-Jägersdorf 1757, Königsberg 1758, Zorndorf, Kunersdorf 1759, Berliin 1760, Kolberg. Preisimaa oli peaaegu hävinud, kui keisrinna surm kõik pööras.</p></article>
+        <article class="card"><h3>Šuvalovi suurtükivägi</h3><p>Salajane haubitsa ja „ühesarvi“ — tehniline uuendus, mis andis vene suurtükiväele eelise.</p></article>
+        <article class="card"><h3>Mastaap</h3><p>Tema surma ajal ulatus impeerium umbes 16 miljoni ruutkilomeetrini — üks maailma suurimaid riike, Euroopa jõudude tasakaalu otsustaja.</p></article>
+        <article class="card"><h3>Inimhind</h3><p>Ausalt: värbamine, tsiviilisikute kannatused ja sõja koorem talurahvale. Suursugusus ja hind käivad koos.</p></article>
+      </div>
+      <p class="more">Täispikk artikkel: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/02-sojad-ja-maailmapoliitika.md">Sõjad ja maailmapoliitika</a></p>
+    </section>
+
+    <section id="tab-eesti" class="panel">
+      <h2>Eesti ja Baltikum</h2>
+      <div class="grid">
+        <article class="card gold"><h3>Kadriorg, juuli 1746</h3><p>Üle nädala kestnud pidulik visiit; ruumid sisustati merepoolses tiivas ja siseviimistlus lõpetati tema tulekuks. Loss kannab ema Katariina I nime — tütar tuli ema lossi keisrinnana.</p></article>
+        <article class="card"><h3>Balti erikord</h3><p>Jelizaveta ei muutnud süsteemi: rüütelkonnad, luteri usk, saksa asjaajamiskeel ja tollipiir säilisid kogu tema aja. Lammutamine algas alles Katariina II ajal 1782–83.</p></article>
+        <article class="card"><h3>1743 ukaas</h3><p>Vennastekoguduste keelustamine — tema kõige otsesem jälg eesti talurahva elus.</p></article>
+        <article class="card"><h3>Linnad tema ajal</h3><p>Tallinn ekspordisadamast impordisadamaks, Narva oma raega, Tartu ülikool suletud kogu tema aja, Pärnu sadam rekonstrueeriti.</p></article>
+        <article class="card"><h3>Pärisorjus ausalt</h3><p>Roseni deklaratsioon, mölder Jaani lugu, peaaegu kogu maaelanikkonna pärisorjus. Leevendused tulid alles pärast tema surma.</p></article>
+        <article class="card"><h3>Tollipiiri täpsustus</h3><p>Sisetollide kaotamine 1753–54 ei kaotanud Balti tollipiiri — see jäi kuni 27.09.1782.</p></article>
+      </div>
+      <p class="more">Täispikk artikkel: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/03-eesti-ja-baltikum.md">Eesti ja Baltikum</a> · <a href="https://kadriorumuuseum.ekm.ee/kadrioru-kunstimuuseum/ajalugu-ja-hoone/">Kadrioru kunstimuuseum</a></p>
+    </section>
+
+    <section id="tab-oukond" class="panel">
+      <h2>Õukond, salateadmised ja folkloor</h2>
+      <div class="grid">
+        <article class="card"><h3>Rastrelli barokk</h3><p>Talvepalee, Tsarskoje Selo Katariina palee, Peterhof, Smolna klooster — Peterburi kõige säravamad hooned sündisid tema tellimusel.</p></article>
+        <article class="card"><h3>Muusika ja metamorfoosiballid</h3><p>Ooper, tants ja kuulsad ballid, kus daamid ja härrad vahetasid riideid. Õukond kui kunstiteos.</p></article>
+        <article class="card"><h3>Salajased võrgustikud</h3><p>Bestužev-Rjumini kirjade avamine ja dešifreerimine, saadikute raportid, Salajane kantselei ja Lopuhhina afäär — allikakriitiliselt, ilma müstikata.</p><span class="tag fact">kindel fakt</span></article>
+        <article class="card"><h3>Razumovski</h3><p>Kasaka poeg, kellest sai keisrinna elukaaslane. Salajane abielu on <em>tõenäoline</em>, mitte tõestatud.</p><span class="tag likely">tõenäoline</span></article>
+        <article class="card"><h3>„Matuška“ ja „kuldne päike“</h3><p>Rahvamälus rõõmus, tantsu ja laulu armastav keisrinna. „Jelizaveta ajastu“ elab mõistena edasi.</p><span class="tag legend">rahvalugu</span></article>
+        <article class="card"><h3>Varjuküljed</h3><p>Pärisorjuse tugevdamine, 1760 ukaas Siberisse saatmisest, juutide väljasaatmine 1742/44, mošeede lammutamine Kaasanis. Aus portaal ei varja neid.</p></article>
+      </div>
+      <p class="more">Täispikk artikkel: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/04-oukond-kultuur-salateadmised-ja-folkloor.md">Õukond, kultuur, salateadmised ja folkloor</a></p>
+    </section>
+
+    <section id="tab-naised" class="panel">
+      <h2>Naisvalitsejate profiilid</h2>
+      <p class="lead">Elizabethi kaaslased ja eeskujud kõigist kultuuridest — tema „sõbrannad“ läbi sajandite. Otsi nime või piirkonda.</p>
+      <input id="profile-search" type="search" placeholder="Otsi profiili… nt Maria, Aafrika, Olga" aria-label="Otsi profiili">
+      <div id="profiles" class="grid"></div>
+      <p class="more">Kõik profiilid täispikkuses: <a href="https://github.com/maarjaclc/Tsarinna/tree/main/heainfo">heainfo kaust GitHubis</a></p>
+    </section>
+
+    <section id="tab-uudised" class="panel">
+      <h2>Uudistevoog — uuringu käik</h2>
+      <p class="lead">Uuenev moodul: iga uuringukäik lisab siia uue teate. Värskemad eespool.</p>
+      <div id="news"></div>
+    </section>
+
+    <section id="tab-hea" class="panel">
+      <h2>Hea osa — common law, Maarja ja Hiiekivi</h2>
+      <p class="lead">Positiivsed elemendid ja nimede tähendused. See osa on <strong>inspiratsioon ja tõlgendus</strong>, mitte ajalooline fakt ega õigusnõuanne — ausus ennekõike.</p>
+      <div class="grid">
+        <article class="card gold"><h3>⚖️ Common law hea tuum</h3><p>Inglise tavaõiguse traditsiooni parim osa: <strong>sarnaseid juhtumeid otsustatakse sarnaselt</strong> (pretsedent), <strong>igaühel on õigus ärakuulamisele</strong>, <strong>keegi pole seadusest ülemal</strong> ja <strong>võim ei tohi olla meelevaldne</strong> — süüdistus ei ole tõend. Õigus kasvas rahva kommetest ja põlvkondade otsustest, mitte ainult käskudest ülalt.</p></article>
+        <article class="card"><h3>🌿 Maarja</h3><p>Eesti naisenimi, Maria eestipärane vorm; nimepäev 25. märts. Maarja ja Maarjamaa (Terra Mariana) on eesti kultuuriruumis kodu, turvalisuse ja pühaduse kujund — „Maarjamaast kiirgab soojust ning õrnust“.</p></article>
+        <article class="card"><h3>🪨 Hiiekivi</h3><p>Hiis on ajalooline looduslik pühapaik — küla püha salu, kus olid pühad puud, allikad ja kivid. Hiiekivi on hiies olev ohvrikivi: paik, kuhu toodi ande ja palveid. Virumaal usuti, et igas hiies peab olema hiie- või ohvrikivi.</p></article>
+        <article class="card"><h3>✨ Kooslugemine (tõlgendus)</h3><p>Maarja — kodu ja emalikkus; Hiiekivi — püha paik ja kestvus; common law hea tuum — õiglus, ärakuulamine ja meelevaldsuse piir. Elizabethi loo kõrval: võim, mis kuulab, ehitab ja ei hukka. See on meie portaali väärtuskompass, mitte väide ajaloo kohta.</p><span class="tag likely">tõlgendus</span></article>
+      </div>
+    </section>
+
+    <section id="tab-allikad" class="panel">
+      <h2>Allikad ja arhiivid</h2>
+      <div class="grid">
+        <article class="card"><h3>📚 Uuringu artiklid</h3><p>Viis Elizabethi süvaartiklit ja neli piirkondlikku osa koos viidetega.</p><p><a href="https://github.com/maarjaclc/Tsarinna/tree/main/heainfo/elizabeth-petrovna-romanov">Elizabethi kaust</a> · <a href="https://github.com/maarjaclc/Tsarinna/tree/main/heainfo">Kogu heainfo</a></p></article>
+        <article class="card"><h3>🏛️ Entsüklopeediad</h3><p><a href="https://www.britannica.com/biography/Elizabeth-empress-of-Russia">Britannica: Elizabeth</a> — valitsusaeg, Senat, ülikool, Seitsmeaastane sõda.</p></article>
+        <article class="card"><h3>🏰 Muuseumid</h3><p><a href="https://kadriorumuuseum.ekm.ee/kadrioru-kunstimuuseum/ajalugu-ja-hoone/">Kadrioru kunstimuuseum</a> — 1746 visiit ja lossi ajalugu.</p></article>
+        <article class="card"><h3>🗄️ Arhiivid</h3><p>RGADA, RGIA, AVPRI Venemaal; Rahvusarhiiv Eestis; Ermitaaž ja Vene muuseum portreede jaoks. Täpne kaart: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/05-vordlus-naisvalitsejatega-ja-allikad.md">võrdlus ja allikad</a>.</p></article>
+        <article class="card"><h3>🌿 Nimede allikad</h3><p><a href="https://et.wikipedia.org/wiki/Maarja_(eesnimi)">Maarja (eesnimi)</a> · <a href="https://www.folklore.ee/tagused/nr66/kaasik.pdf">Virumaa hiied (Kaasik)</a> · <a href="https://arhiiv.eki.ee/dict/ekss/index.cgi?Q=hiie">EKSS: hiiekivi</a></p></article>
+        <article class="card gold"><h3>🧭 Aususe reegel</h3><p>Iga väide portaalis on kas <span class="tag fact">kindel fakt</span> <span class="tag likely">tõenäoline</span> või <span class="tag legend">legend</span>. Legendid on ilusad ja kuuluvad loosse — aga oma nime all.</p></article>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <p>👑 <strong>Tsarinna portaal</strong> — Elizabeth Petrovna Romanov keskmes, naisvalitsejad kõigist kultuuridest kõrval. Sisu uuendatakse <em>heainfo</em> uuringust; viimati uuendatud <span id="updated">17.12.2026</span>.</p>
+    <p><a href="https://tsarinna.vercel.app">tsarinna.vercel.app</a> · <a href="https://github.com/maarjaclc/Tsarinna">GitHub: maarjaclc/Tsarinna</a></p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

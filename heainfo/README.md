@@ -13,4 +13,10 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on failides selgelt erist
 
 - [2026-12-17-0620-aethelflaed-ja-salote.md](2026-12-17-0620-aethelflaed-ja-salote.md) — Æthelflæd, mertslaste leedi (911–918), ja Sālote Tupou III, Tonga kuninganna (1918–1965): lühike ja pikk valitsustsükkel kõrvuti.
 
+## Elizabeth Petrovna Romanov — süvauuring
+
+Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md) — Jelizaveta Petrovna (Vene keisrinna 1741–1762) mitmemõõtmeline uuring viie artiklina: elu ja valitsustsükkel, sõjad ja maailmapoliitika, Eesti ja Baltikum, õukond/kultuur/salateadmised/folkloor, võrdlus naisvalitsejatega ja allikate/arhiivide kaart.
+
+- [2026-12-17-portaal-ja-hea-osa.md](2026-12-17-portaal-ja-hea-osa.md) — Tsarinna portaali ülesehitus ja „hea osa“ allikabaas: common law positiivsed põhimõtted, nimed Maarja ja Hiiekivi, tõlgendus faktist eristatud.
+
 Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md` ja kantakse siia indeksisse.

@@ -1,1 +1,69 @@
-document.documentElement.classList.add('ready');
+// Tsarinna portaal — tabid, profiilid ja uudistevoog.
+// Uuenev sisu: PROFILES ja NEWS täienevad heainfo uuringukäikudest.
+
+const PROFILES = [
+  {name:"Elizabeth Petrovna Romanov", region:"Venemaa · keskne kuju", years:"1741–1762", text:"Peeter Suure tütar. Ülikool, teater, kunstiakadeemia, barokk, hukkamisteta 20 aastat, Berliini hõivamine 1760 ja visiit Kadriorgu 1746."},
+  {name:"Katariina I", region:"Venemaa · ema", years:"1725–1727", text:"Elizabethi ema, kelle nime kannab Kadriorg. Lähtepunkt, kust tütar edasi arendas."},
+  {name:"Maria Theresia", region:"Austria · kaasaegne liitlane", years:"1740–1780", text:"Kõige sarnasem kaasaegne: reformid, koolikohustus ja haldus — Elizabethi liitlane Seitsmeaastases sõjas."},
+  {name:"Elizabeth I", region:"Inglismaa · nimekaim", years:"1558–1603", text:"Neitsikuninganna, usu- ja rahukompromiss ning kultuuri kuldajastu."},
+  {name:"Katariina Suur", region:"Venemaa · pärija", years:"1762–1796", text:"Jätkas ja muutis Elizabethi tööd: Nakaz, koolid, Ermitaaž — koos pärisorjuse varjuküljega."},
+  {name:"Olga Kiievist", region:"Kiievi-Vene", years:"945–960", text:"Maksureform ja diplomaatia. Põlevate tuvide lugu on kroonikalugu, mitte fakt."},
+  {name:"Tamar", region:"Gruusia", years:"1184–1213", text:"Kuldajastu ja eepose kuninganna."},
+  {name:"Margaret I", region:"Skandinaavia", years:"1387–1412", text:"Kolme riigi uniooni looja."},
+  {name:"Jadwiga", region:"Poola", years:"1384–1399", text:"Kahe rahva liit ja ülikooli toetamine."},
+  {name:"Isabella I", region:"Hispaania", years:"1474–1504", text:"Riigi ühendamine — koos ausa varjuküljega."},
+  {name:"Victoria", region:"Suurbritannia", years:"1837–1901", text:"Kuninganna, kes andis nime tervele ajastule."},
+  {name:"Wu Zetian", region:"Hiina", years:"690–705", text:"Hiina ainus naiskeisrinna oma nime all; eksamisüsteemi avamine."},
+  {name:"Hatshepsut", region:"Egiptus", years:"u 1479–1458 eKr", text:"Kaubandusretk Punti maale ja suured ehitised."},
+  {name:"Makeda", region:"Seeba · Etioopia", years:"legend + ajalugu", text:"Seeba kuninganna — ajaloo ja rahvaloo piiril."},
+  {name:"Amanirenas", region:"Nuubia", years:"u 40–10 eKr", text:"Peatas Rooma pealetungi."},
+  {name:"Kleopatra VII", region:"Egiptus", years:"51–30 eKr", text:"Keeled, diplomaatia ja Aleksandria õukond."},
+  {name:"Zenobia", region:"Palmyra", years:"267–272", text:"Kõrbeimpeeriumi valitsejanna."},
+  {name:"Nzinga", region:"Angola", years:"1624–1663", text:"Diplomaatia ja vastupanu Portugali survele."},
+  {name:"Yaa Asantewaa", region:"Asante · Ghana", years:"1900–1901", text:"Juhtis vastupanu Briti võimule."},
+  {name:"Tomyris", region:"Massageedid · Kesk-Aasia", years:"6. saj eKr", text:"Herodotose loos võitis Kyrose — fakt ja legend eristatud."},
+  {name:"Trưngi õed", region:"Vietnam", years:"40–43", text:"Ülestõus Hiina võimu vastu."},
+  {name:"Seondeok", region:"Silla · Korea", years:"632–647", text:"Astronoomia ja Cheomseongdae torn."},
+  {name:"Razia Sultan", region:"Delhi", years:"1236–1240", text:"Delhi sultanaadi naisvalitseja."},
+  {name:"Ahilyabai Holkar", region:"India", years:"1767–1795", text:"Templite ja teede ehitaja, rahva ema."},
+  {name:"Leedi Kuus Taevast", region:"Maya · Ameerika", years:"682–741", text:"Naranjo valitsejanna ja dünastia taastaja."},
+  {name:"Wilma Mankiller", region:"Cherokee · Ameerika", years:"1985–1995", text:"Cherokee rahva esimene naispealik uuemal ajal."},
+  {name:"Liliʻuokalani", region:"Hawaii · Okeaania", years:"1891–1893", text:"Hawaii viimane monarh, helilooja ja rahva hoidja."},
+  {name:"Æthelflæd", region:"Mercia · Inglismaa", years:"911–918", text:"Mertslaste leedi — lühike valitsus, suur jälg."},
+  {name:"Sālote Tupou III", region:"Tonga · Okeaania", years:"1918–1965", text:"47 aastat troonil — pikk valitsustsükkel Elizabethi 20 kõrval."},
+  {name:"Louhi", region:"Pohjola · rahvalugu", years:"mütoloogia", text:"Pohjola emand Kalevalas — rahvaloo valitsejanna."},
+  {name:"Linda ja Salme", region:"Eesti · rahvalugu", years:"mütoloogia", text:"Eesti rahvalugude naiskujud, Kalevipoja ema ja õde."}
+];
+
+const NEWS = [
+  {date:"17.12.2026", title:"👑 Portaal sündis: Elizabeth Petrovna Romanov keskmes", text:"Tsarinna leht muutus suursuguseks portaaliks — tabid, profiilid, uudistevoog, ajaloomoodulid ja hea osa common law, Maarja ja Hiiekivi nimedega. Sisu tuleb heainfo uuringust ja uuendatakse iga käiguga."},
+  {date:"17.12.2026", title:"Viis Elizabethi süvaartiklit GitHubis", text:"Elu ja valitsustsükkel, sõjad, Eesti ja Baltikum, õukond ja folkloor, võrdlus ja allikate kaart — kokku umbes 25 000 sõna kaustas heainfo/elizabeth-petrovna-romanov."},
+  {date:"17.12.2026", title:"Eesti leid: Kadriorg 1746 ja tollipiiri täpsustus", text:"Keisrinna visiit Kadriorgu kestis üle nädala. Sisetollide kaotamine ei kaotanud Balti tollipiiri — see jäi kuni 1782. aastani."},
+  {date:"17.12.2026", title:"Neli piirkondlikku osa valmis", text:"Euroopa ja Vene tsarinnad, Aasia, Aafrika ja Lähis-Ida, Ameerika ja Okeaania koos rahvalugudega — fakt ja legend igal pool eristatud."},
+  {date:"17.12.2026", title:"Uuring käib: iga 8 minuti tagant", text:"Intensiivne faas kestab täna kella 10-ni, seejärel tunniajase sammuga. Portaali uuendatakse uuringu tulemustega umbes iga 40 minuti tagant."}
+];
+
+function renderProfiles(filter=""){
+  const box=document.getElementById("profiles");
+  const q=filter.trim().toLowerCase();
+  const list=PROFILES.filter(p=>!q||(p.name+" "+p.region+" "+p.text).toLowerCase().includes(q));
+  box.innerHTML=list.length?list.map(p=>
+    `<article class="card"><h3>${p.name}</h3><p class="meta">${p.region} · ${p.years}</p><p>${p.text}</p></article>`
+  ).join(""):"<p>Ühtki profiili ei leitud — proovi teist sõna.</p>";
+}
+function renderNews(){
+  document.getElementById("news").innerHTML=NEWS.map(n=>
+    `<article class="news-item"><time>${n.date}</time><h3>${n.title}</h3><p>${n.text}</p></article>`
+  ).join("");
+}
+function showTab(name){
+  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===name));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="tab-"+name));
+  history.replaceState(null,"","#"+name);
+}
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.tab)));
+document.getElementById("profile-search").addEventListener("input",e=>renderProfiles(e.target.value));
+renderProfiles(); renderNews();
+const start=(location.hash||"#avaleht").slice(1);
+if(document.getElementById("tab-"+start)) showTab(start);
+document.documentElement.classList.add("ready");
