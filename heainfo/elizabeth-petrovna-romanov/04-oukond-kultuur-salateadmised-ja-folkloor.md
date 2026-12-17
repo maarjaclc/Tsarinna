@@ -131,7 +131,7 @@ Siiski oli muutus ajastu kohta erakordne: Euroopas, kus avalikud hukkamised olid
 
 ## 4. „Salateadmised ja oskused“: mida õukond tegelikult varjas
 
-Maarja küsimus õukonna salateadmistest väärib ausat vastust. Jelizaveta õukonna kohta ei ole usaldusväärseid tõendeid okultsetest ordudest, maagilistest rituaalidest või varjatud vaimsetest õpetustest, mis oleksid riiki juhtinud. Küll aga oli õukonnal väga arenenud **salajase teabe süsteem**: soosikute ligipääs keisrinnale, diplomaatiliste kirjade avamine ja dešifreerimine, välissaadikute raportid, salapolitsei uurimised ja kuulujuttude kasutamine relvana. Need olid tema ajastu tegelikud „salateadmised“.
+:maarja küsimus õukonna salateadmistest väärib ausat vastust. Jelizaveta õukonna kohta ei ole usaldusväärseid tõendeid okultsetest ordudest, maagilistest rituaalidest või varjatud vaimsetest õpetustest, mis oleksid riiki juhtinud. Küll aga oli õukonnal väga arenenud **salajase teabe süsteem**: soosikute ligipääs keisrinnale, diplomaatiliste kirjade avamine ja dešifreerimine, välissaadikute raportid, salapolitsei uurimised ja kuulujuttude kasutamine relvana. Need olid tema ajastu tegelikud „salateadmised“.
 
 ### 4.1 Soosikud: Razumovski ja Šuvalovid
 

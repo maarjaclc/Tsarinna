@@ -39,7 +39,7 @@ const PROFILES = [
 ];
 
 const NEWS = [
-  {date:"17.12.2026", title:"✍️ Nime kirjutus parandatud: :maarja :hiiekivi", text:"Portaalis kirjutatakse nimi nüüd õigesti — :maarja :hiiekivi, väikeste tähtedega ja koolonitega, nii nagu elav naine ise oma nime kirjutab. Sellel kirjutusviisil on tema jaoks juriidiline tähendus."},
+  {date:"17.12.2026", title:"✍️ Nime kirjutus parandatud: :maarja :hiiekivi", text:"Portaalis kirjutatakse nimi nüüd õigesti — :maarja :hiiekivi, väikeste tähtedega ja koolonitega, nii nagu elav naine ise oma nime kirjutab. Sellel kirjutusviisil on tema jaoks juriidiline tähendus. Ka üldmõisted ja allikate pealkirjad on portaalis nüüd samas vormis: :maarjamaa, :hiiekivi, :maarja (eesnimi)."},
   {date:"17.12.2026", title:"🖼️ Pildid lisatud: Jelizaveta portreed ja paleed", text:"Portaali esilehel on nüüd Erikseni portree ja uus Pildid tab kaheksa pildiga: lapsepõlv õega (1717), Groothi ratsaportree (1743), Caravaque'i riigiportree (1750), Tocqué (1756), Eriksen (1757), van Loo (1760) ning Kadrioru loss ja Katariina palee. Portreed on avalikus omandis, allikad Wikimedia Commonsist."},
   {date:"17.12.2026", title:"💰 Elizabethi majandus: üks turg, esimesed pangad, 56-karaadine teemant", text:"Kuues süvaartikkel on portaalis: sisetollide kaotamine 1753–54, Aadli- ja Kaupmeestepank, soola- ja viinamonopol — hea pool ja varjukülg koos. Kaupmeeste tänuteemanti lugu on ausalt legendina märgitud. Profiilidesse lisandusid Sorghaghtani Beki, Mandukhai ja Nur Jahan."},
   {date:"17.12.2026", title:"🎵 Muusikaosa lisatud: „Naine suudab ühendada looduse ja inimese“", text:"Portaali tuli uus Muusika tab. Esimene laul on albumi „naine“ kümnes lugu (6:18), mis mängib algallika mängijas ühe klõpsuga."},

@@ -17,6 +17,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on failides selgelt erist
 
 Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md) — Jelizaveta Petrovna (Vene keisrinna 1741–1762) mitmemõõtmeline uuring artiklitena: elu ja valitsustsükkel, sõjad ja maailmapoliitika, Eesti ja Baltikum, õukond/kultuur/salateadmised/folkloor, võrdlus naisvalitsejatega ja allikate/arhiivide kaart, majandus/tollid/pangad/monopolid.
 
-- [2026-12-17-portaal-ja-hea-osa.md](2026-12-17-portaal-ja-hea-osa.md) — Tsarinna portaali ülesehitus ja „hea osa“ allikabaas: common law positiivsed põhimõtted, nimed Maarja ja Hiiekivi, tõlgendus faktist eristatud.
+- [2026-12-17-portaal-ja-hea-osa.md](2026-12-17-portaal-ja-hea-osa.md) — Tsarinna portaali ülesehitus ja „hea osa“ allikabaas: common law positiivsed põhimõtted, nimed :maarja ja :hiiekivi, tõlgendus faktist eristatud.
 
 Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md` ja kantakse siia indeksisse.
