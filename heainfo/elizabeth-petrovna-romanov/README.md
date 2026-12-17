@@ -19,4 +19,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [09-seadused-arm-ja-rahvaloendus.md](09-seadused-arm-ja-rahvaloendus.md) — surmanuhtluse peatamine ja tõotuse legend, Lopuhhina asi varjuküljena, 1754. aasta seadustekogu komisjon („seadused kõigile selged“), maa mõõtmise katsed, revisjonid: naised loenduses nähtamatud kuni 1761. aasta ukaasini.
 
+- [10-merevaigutuba-ja-laanemere-kuld.md](10-merevaigutuba-ja-laanemere-kuld.md) — Merevaigutuba: Peeter I kingitus 1716 kastides, Jelizaveta paneb üles 1743, kätel Tsarskoje Selosse 1755, Katariina II lõpetab 1770, rööv 1941, kadumine ja taasloomine 2003; Läänemere ühendus ausalt.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
