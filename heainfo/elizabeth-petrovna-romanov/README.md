@@ -37,4 +37,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [18-aiad-vesi-ja-jaht-loodus-kui-oukond.md](18-aiad-vesi-ja-jaht-loodus-kui-oukond.md) — aiad, vesi ja jaht: tsaarevna kullijaht ja Baini hüäänilugu kontrolliga, Tsarskoje Selo hollandi aed ja Lamberti ennustus, Hermitage'i kuiv kraav, zverinetsi kivimüür 1751, Monbijou jahipaviljon ja 46 jahimaali, Peterhofi pumbata purskkaevud, Kadrioru nädal 1746, korrapärane aed vs Katariina II inglise park.
 
+- [19-meri-laevastik-ja-tallinna-reid.md](19-meri-laevastik-ja-tallinna-reid.md) — meri ja laevastik: lagunev pärandus, galeerid sõjas Rootsiga 1741–1743, „Ioann“ → „Püha Peeter“, Tallinna reid ja Rogervik 1746 (32 laeva, Hollandi kipparite anekdoot), Kroonlinna Peetri kanal 1752, Kolberg 1760–1761, meeskondade puudus ausalt.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
