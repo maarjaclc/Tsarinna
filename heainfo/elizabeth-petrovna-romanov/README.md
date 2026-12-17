@@ -35,4 +35,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [17-mundid-medalid-ja-nao-rahal.md](17-mundid-medalid-ja-nao-rahal.md) — mündid ja medalid: portreerubla ja ülelöödud Ivan VI rublad, 1755. aasta „Jelizaveta kuld“ (üks eksemplar Ermitaažis), barokk-kopikas ja E/P monogramm, Sestroretski kahurmetallist kopikad, medalid arm 1741 / kroon 1742 / Turu rahu 1743.
 
+- [18-aiad-vesi-ja-jaht-loodus-kui-oukond.md](18-aiad-vesi-ja-jaht-loodus-kui-oukond.md) — aiad, vesi ja jaht: tsaarevna kullijaht ja Baini hüäänilugu kontrolliga, Tsarskoje Selo hollandi aed ja Lamberti ennustus, Hermitage'i kuiv kraav, zverinetsi kivimüür 1751, Monbijou jahipaviljon ja 46 jahimaali, Peterhofi pumbata purskkaevud, Kadrioru nädal 1746, korrapärane aed vs Katariina II inglise park.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
