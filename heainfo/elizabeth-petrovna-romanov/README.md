@@ -27,4 +27,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [13-kroonimisalbum-ja-moskva-pidustused.md](13-kroonimisalbum-ja-moskva-pidustused.md) — kroonimine Moskvas 25.04.1742 ja enda kroonimise žest, pidustused 28.02.–07.06.1742, kroonimisalbum 1744 (49 tahvlit, neli keelt), triumfiväravad ja veinifontäänid, Punased väravad 1742–1927, „kõigi venelaste ema“ kujund.
 
+- [14-garderoob-metamorfoosiballid-ja-roivas-kui-voim.md](14-garderoob-metamorfoosiballid-ja-roivas-kui-voim.md) — garderoob ja „15 000 kleiti“ (legend vs tuum), kaks balli nädalas, metamorfoosiballid ilma maskideta alates u 1744, kasakas/madrus Mihhailova, Kadrioru audiogiid: kleitidest kirikurüüd.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
