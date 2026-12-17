@@ -21,4 +21,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [10-merevaigutuba-ja-laanemere-kuld.md](10-merevaigutuba-ja-laanemere-kuld.md) — Merevaigutuba: Peeter I kingitus 1716 kastides, Jelizaveta paneb üles 1743, kätel Tsarskoje Selosse 1755, Katariina II lõpetab 1770, rööv 1941, kadumine ja taasloomine 2003; Läänemere ühendus ausalt.
 
+- [11-saladiplomaatia-ja-chevalier-deon.md](11-saladiplomaatia-ja-chevalier-deon.md) — saladiplomaatia: Louis XV *Secret du Roi*, Douglas ja chevalier d'Éon Peterburis 1756–1760, Bestužev-Rjumini ja Vorontsovi kaks suunda, liit Prantsusmaaga 31.12.1756, „Lia de Beaumont'i“ ettelugeja-legend tõendite kontrolliga.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
