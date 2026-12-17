@@ -11,10 +11,4 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on failides selgelt erist
 - [03-aafrika-ja-lahisida-naisvalitsejad.md](03-aafrika-ja-lahisida-naisvalitsejad.md) — Hatshepsut, Makeda, Amanirenas, Kleopatra VII, Zenobia, Dihya, Arwa al-Sulayhi, Amina Zazzau, Nzinga, Yaa Asantewaa, Shajar al-Durr, Hürrem Sultan.
 - [04-ameerika-ookeania-ja-rahvalood.md](04-ameerika-ookeania-ja-rahvalood.md) — Leedi Kuus Taevast, Leedi K'abel, Eréndira, Malintzin, Sacagawea, Wilma Mankiller, Liliʻuokalani, Te Puea Hērangi, Whina Cooper, Inanna, Louhi, Linda ja Salme.
 
-- [2026-12-17-0620-aethelflaed-ja-salote.md](2026-12-17-0620-aethelflaed-ja-salote.md) — Æthelflæd, mertslaste leedi (911–918), ja Sālote Tupou III, Tonga kuninganna (1918–1965): lühike ja pikk valitsustsükkel kõrvuti.
-
-## Elizabeth Petrovna Romanov — süvauuring
-
-Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md) — Jelizaveta Petrovna (Vene keisrinna 1741–1762) mitmemõõtmeline uuring viie artiklina: elu ja valitsustsükkel, sõjad ja maailmapoliitika, Eesti ja Baltikum, õukond/kultuur/salateadmised/folkloor, võrdlus naisvalitsejatega ja allikate/arhiivide kaart.
-
 Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md` ja kantakse siia indeksisse.
