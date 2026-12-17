@@ -17,4 +17,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [08-kirik-piibel-ja-usupoliitika.md](08-kirik-piibel-ja-usupoliitika.md) — Jelizaveta Piibel 1751 ja selle tänane kasutus, palverännakud Kolmainu-Sergi laurasse, Smolnõi klooster 1748, usupoliitika varjukülg: juutide väljasaatmine 1742, vanausulised, vennastekogudused.
 
+- [09-seadused-arm-ja-rahvaloendus.md](09-seadused-arm-ja-rahvaloendus.md) — surmanuhtluse peatamine ja tõotuse legend, Lopuhhina asi varjuküljena, 1754. aasta seadustekogu komisjon („seadused kõigile selged“), maa mõõtmise katsed, revisjonid: naised loenduses nähtamatud kuni 1761. aasta ukaasini.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
