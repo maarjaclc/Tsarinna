@@ -48,5 +48,7 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:500;color:var(--wine);margin:0
 .news-item time{color:var(--muted);font-size:.88rem;letter-spacing:.05em;text-transform:uppercase}
 .news-item h3{margin:6px 0 8px;color:var(--wine)}
 .news-item p{margin:0;line-height:1.6}
+.music-card .play-button{display:inline-block;background:linear-gradient(180deg,var(--wine2),var(--wine));color:#f7ecd2;text-decoration:none;font-weight:bold;border:1px solid var(--gold2);border-radius:999px;padding:12px 26px;box-shadow:0 8px 22px rgba(94,18,36,.35);transition:.2s}
+.music-card .play-button:hover{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2b1c05}
 footer{text-align:center;color:var(--muted);padding:36px 20px 48px;line-height:1.7}
 @media(max-width:640px){.stats div{min-width:calc(50% - 14px)}main{padding-top:26px}}

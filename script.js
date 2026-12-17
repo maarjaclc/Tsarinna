@@ -36,6 +36,7 @@ const PROFILES = [
 ];
 
 const NEWS = [
+  {date:"17.12.2026", title:"🎵 Muusikaosa lisatud: „Naine suudab ühendada looduse ja inimese“", text:"Portaali tuli uus Muusika tab. Esimene laul on albumi „naine“ kümnes lugu (6:18), mis mängib algallika mängijas ühe klõpsuga."},
   {date:"17.12.2026", title:"👑 Portaal sündis: Elizabeth Petrovna Romanov keskmes", text:"Tsarinna leht muutus suursuguseks portaaliks — tabid, profiilid, uudistevoog, ajaloomoodulid ja hea osa common law, Maarja ja Hiiekivi nimedega. Sisu tuleb heainfo uuringust ja uuendatakse iga käiguga."},
   {date:"17.12.2026", title:"Viis Elizabethi süvaartiklit GitHubis", text:"Elu ja valitsustsükkel, sõjad, Eesti ja Baltikum, õukond ja folkloor, võrdlus ja allikate kaart — kokku umbes 25 000 sõna kaustas heainfo/elizabeth-petrovna-romanov."},
   {date:"17.12.2026", title:"Eesti leid: Kadriorg 1746 ja tollipiiri täpsustus", text:"Keisrinna visiit Kadriorgu kestis üle nädala. Sisetollide kaotamine ei kaotanud Balti tollipiiri — see jäi kuni 1782. aastani."},
