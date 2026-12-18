@@ -63,4 +63,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [31-post-teed-ja-johvi-rist.md](31-post-teed-ja-johvi-rist.md) — post, teed ja Jõhvi rist: Perspektiivtee avamine 1746, Riigiteede Ehituse Kantselei 1755, 16 000–17 000 km postiteid, teede atlas 1748, Eesti kaks trakti ja rist Vokal, Jõhvi kivijaam 1782 ausalt Katariina ajast, voorimeeste laulud ja teokohustuse varjukülg.
 
+- [32-tulevark-valgustus-ja-oo-paevaks.md](32-tulevark-valgustus-ja-oo-paevaks.md) — tulevärk ja illuminatsioon: esimene sünnipäevatuli 1741, rahu tuvi 1743, tuhanded rasvakausid ja majaomanike kulu, Neeva jää kui lava, Akadeemia „leiutajad“ Stählin/Lomonossov, Šuvalovi ja Sarti pööre 1755, roheline tuli ja tulepalmid, Minerva ja hiiglased 1758, Moskva linn naisena 1749, kolm tulevärvi ja Berliini võtmed 1761.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
