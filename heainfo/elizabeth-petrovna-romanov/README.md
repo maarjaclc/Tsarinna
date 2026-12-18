@@ -65,4 +65,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [32-tulevark-valgustus-ja-oo-paevaks.md](32-tulevark-valgustus-ja-oo-paevaks.md) — tulevärk ja illuminatsioon: esimene sünnipäevatuli 1741, rahu tuvi 1743, tuhanded rasvakausid ja majaomanike kulu, Neeva jää kui lava, Akadeemia „leiutajad“ Stählin/Lomonossov, Šuvalovi ja Sarti pööre 1755, roheline tuli ja tulepalmid, Minerva ja hiiglased 1758, Moskva linn naisena 1749, kolm tulevärvi ja Berliini võtmed 1761.
 
+- [33-laud-blinid-ja-tousvad-lauad.md](33-laud-blinid-ja-tousvad-lauad.md) — laud ja söök: vene köögi tagasitulek ja keisrinna maitse tõenäolisena, Maslenitsa blinid kui väikesed päikesed ja andekspalumise pühapäev, paastu rütm, Tsarskoje Selo Ermitaaži tõusvad lauad ja kaksteist sõdurit allkorrusel, oranžeriide ananassid, Eesti niit Vabaõhumuuseumi Maslenitsa kaudu.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
