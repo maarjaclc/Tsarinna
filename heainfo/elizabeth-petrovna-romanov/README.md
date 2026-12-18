@@ -72,4 +72,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [36-raamatukogu-ja-kuussada-prantsuse-koide.md](36-raamatukogu-ja-kuussada-prantsuse-koide.md) — raamatukogu ja kuussada prantsuse köidet: prantsuse guvernant ja keeled, kabinetiraamatukogu pealdis 1750. aastatel, Kopanevi „diplomaadi teatmik“, 1745/1750 liigutatud kuussada köidet osutusid Anna Leopoldovna omadeks ja Jelizaveta kinkis need Šuvalovile, Voltaire'i Peeter Suure ajalugu 1757–1759, Tartusse jõudnud ärapõlatud keiserlik õpperaamatukogu ausalt hilisema loona.
 
+- [37-elevandid-slonovaja-ja-tsuhnaa-kula.md](37-elevandid-slonovaja-ja-tsuhnaa-kula.md) — elevandid ja Slonovaja tänav: Nadir-šahhi 14 elevanti 1741, üks Jelizavetale mõeldud ja üle andmata, Anitškovi silla remont, põgenemine ja tšuhnaa küla Vassili saarel, „Tema Keiserliku Majesteedi elevandijaht“ 1744, gobelään „Elevant ja hobune“ EP monogrammiga.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
