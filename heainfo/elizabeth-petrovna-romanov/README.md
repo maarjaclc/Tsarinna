@@ -74,4 +74,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [37-elevandid-slonovaja-ja-tsuhnaa-kula.md](37-elevandid-slonovaja-ja-tsuhnaa-kula.md) — elevandid ja Slonovaja tänav: Nadir-šahhi 14 elevanti 1741, üks Jelizavetale mõeldud ja üle andmata, Anitškovi silla remont, põgenemine ja tšuhnaa küla Vassili saarel, „Tema Keiserliku Majesteedi elevandijaht“ 1744, gobelään „Elevant ja hobune“ EP monogrammiga.
 
+- [38-pehme-kuld-soobel-ja-vana-soobli-raud.md](38-pehme-kuld-soobel-ja-vana-soobli-raud.md) — pehme kuld: soobel raha/maksu/kingitusena, jassak ja vasted (1 soobel = 100 oravat), pantvangide varjukülg, Demidovite „Vana soobli“ raud Euroopasse ja Ameerikasse, monopoli lõpp 1762.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
