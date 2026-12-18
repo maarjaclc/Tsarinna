@@ -68,4 +68,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 - [33-laud-blinid-ja-tousvad-lauad.md](33-laud-blinid-ja-tousvad-lauad.md) — laud ja söök: vene köögi tagasitulek ja keisrinna maitse tõenäolisena, Maslenitsa blinid kui väikesed päikesed ja andekspalumise pühapäev, paastu rütm, Tsarskoje Selo Ermitaaži tõusvad lauad ja kaksteist sõdurit allkorrusel, oranžeriide ananassid, Eesti niit Vabaõhumuuseumi Maslenitsa kaudu.
 - [34-jaamaed-grande-glisade-ja-pikk-liug.md](34-jaamaed-grande-glisade-ja-pikk-liug.md) — jäämäed ja Grande Glisade: rahva Maslenitsa-liug ja „lendavad mäed“, Tsarskoje Selo paviljon 1754–1757, Nartovi vankrikesed ja hobuste ülesvedamine, viis lainet ja sõit saarele, Katariina Oranienbaumi suurem mägi, *montagnes russes* keelejälg ning Eesti vastlaliug „pikk liug, pikk lina“.
 
+- [35-koolid-kaasan-ja-lugeja-laps.md](35-koolid-kaasan-ja-lugeja-laps.md) — koolid ja lugeja laps: 1744 algkoolide ukaas, Moskva kaks gümnaasiumi 1755, koduõpetajate eksam 1757, Kaasani esimene provintsigümnaasium 1758–1759 ja Deržavin, Šuvalovi koolitrepp 1760, merekadetid 1752, sõdurilaste koolid, tüdrukute ja pärisorjade uks suletud, Eesti külakooli niit.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
