@@ -76,4 +76,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [38-pehme-kuld-soobel-ja-vana-soobli-raud.md](38-pehme-kuld-soobel-ja-vana-soobli-raud.md) — pehme kuld: soobel raha/maksu/kingitusena, jassak ja vasted (1 soobel = 100 oravat), pantvangide varjukülg, Demidovite „Vana soobli“ raud Euroopasse ja Ameerikasse, monopoli lõpp 1762.
 
+- [39-linn-tema-nimega-jelizavetgrad.md](39-linn-tema-nimega-jelizavetgrad.md) — linn tema nimega: ukaas 4.01.1752 ja Püha Jelizaveta kindlus, kuueharuline mullatäht 1754, Jelizavetgrad kuni 1924, Ukraina teatri sünd 1882, ümbernimetamine Kropõvnõtskõiks 2016 ja monogramm tänasel vapil.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
