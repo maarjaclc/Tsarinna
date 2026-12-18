@@ -53,6 +53,7 @@ const PROFILES = [
 ];
 
 const NEWS = [
+  {date:"18.12.2026", title:"♿ Portaal sai ligipääsetavamaks: klaviatuur, ekraanilugeja ja nutikam otsing", text:"Portaali tabid töötavad nüüd ka klaviatuuriga — nooleklahvid liiguvad osade vahel, Home ja End viivad esimese ja viimase osa juurde — ning ekraanilugeja kuuleb, milline osa on valitud. Lehe alguses on vahelejätmislink otse sisu juurde. Profiilide otsing leiab nüüd ka täpitähtedeta kirjutades: „oukond“ ja „jelizaveta“ töötavad samuti, ja otsing ütleb, mitu profiili 48-st leiti. Sisu ei muutunud — uks sai laiemaks."},
   {date:"18.12.2026", title:"🩰 Keisrinna, kes ise tantsis: artikkel 28 portaalis", text:"Õukond & folkloor tabis on neli uut kaarti balletist ja ajajoonel kolm punkti 1742–1759. Kõige huvitavam: Jelizaveta ei tellinud ainult kunsti, ta tantsis ise — kaasaegsed pidasid teda erakordselt heaks tantsijaks ja veel 1755 tantsis ta halva tervise kiuste Briti saadikuga menuetti. Tema ajal ärkas 1738 asutatud tantsukool uuesti ellu, õukonnas töötas korraga kolm balletimeistrit ja esimestest vene tantsijatest — Sergejeva, Timofejeva, Zorina, Nesterov — kasvas esimene vene trupp. 1759 jõuti esimese vene balletini „Vooruse pelgupaik“, mille lõpus tantsiti vene meeste ja naiste tantsu. Ausalt juures: kuupäevad 1742/1744 lahknevad, kasvandikud olid riigi teenistusse kasvatatud lapsed ja ballett sündis sõja keskel võidupidustuste osana. Artiklite kaardil on nüüd 28 Elizabethi artiklit."},
   {date:"18.12.2026", title:"🐱 Kolmkümmend kassi Kaasanist: artikkel 27 portaalis", text:"Õukond & folkloor tabis on neli uut kaarti keisrinna kõige väiksemast kaardiväest ja ajajoonel 1745. aasta ukaas. Kõige huvitavam: 1745 käskis Jelizaveta tuua Kaasanist kolmkümmend suurt hiirepüüdjat kassi õukonda — kolme päeva jooksul tuli sellisest kassist teatada, muidu trahv, ja kassid sõitsid vankrite, toiduraha ja saatjaga. Sellest väikesest korraldusest kasvas Ermitaaži kasside traditsioon: tänapäeval elab Talvepalee keldrites umbes 50 kassi, igalühel nimi ja pass. Ausalt juures: ukaas ütleb 30, lood ütlevad 5 ja 300; tänased kassid ei ole Kaasani kasside järeltulijad, vaid ameti jätkajad — ja kassid võeti omanikelt trahvi ähvardusel. Kaasani kass tsaarina rahvapildil ja kass Vassili on legendina märgitud. Artiklite kaardil on nüüd 27 Elizabethi artiklit."},
   {date:"18.12.2026", title:"🏙️ Eesti süveneb: Tartu ilma ülikoolita, Tallinna pööre ja Roseni viis väidet", text:"Eesti tabis on kolm uut kaarti heainfo artiklist 03. Kõige huvitavam: samal ajal, kui Jelizaveta asutas Moskva ülikooli (1755) ja Kunstide Akadeemia (1757), oli Tartu ilma ülikoolita — Academia Gustaviana suleti 1710 ja ülikool taasavati alles 1802; linn oli vaikne puidust turulinn. Kõrval Tallinna üleminek ekspordisadamast impordisadamaks ja kaupmehe Thomas Clayhillsi raamatupidamine ning Roseni deklaratsiooni viis väidet sõna-sõnalt — aus varjukülg, sest pärisorjust Jelizaveta ajal ei leevendatud."},
@@ -90,25 +91,39 @@ const NEWS = [
   {date:"17.12.2026", title:"Uuring käib: iga 8 minuti tagant", text:"Intensiivne faas kestab täna kella 10-ni, seejärel tunniajase sammuga. Portaali uuendatakse uuringu tulemustega umbes iga 40 minuti tagant."}
 ];
 
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/õ/g,"o").replace(/æ/g,"ae").replace(/ø/g,"o");
 function renderProfiles(filter=""){
   const box=document.getElementById("profiles");
-  const q=filter.trim().toLowerCase();
-  const list=PROFILES.filter(p=>!q||(p.name+" "+p.region+" "+p.text).toLowerCase().includes(q));
+  const q=fold(filter.trim());
+  const list=PROFILES.filter(p=>!q||fold(p.name+" "+p.region+" "+p.text).includes(q));
+  const cnt=document.getElementById("profile-count");
+  if(cnt)cnt.textContent=q?`Leitud ${list.length} profiili ${PROFILES.length}-st.`:`Kokku ${PROFILES.length} profiili — otsi nime, piirkonna või sõna järgi.`;
   box.innerHTML=list.length?list.map(p=>
     `<article class="card"><h3>${p.name}</h3><p class="meta">${p.region} · ${p.years}</p><p>${p.text}</p></article>`
   ).join(""):"<p>Ühtki profiili ei leitud — proovi teist sõna.</p>";
 }
 function renderNews(){
   document.getElementById("news").innerHTML=NEWS.map(n=>
-    `<article class="news-item"><time>${n.date}</time><h3>${n.title}</h3><p>${n.text}</p></article>`
+    `<article class="news-item"><time datetime="${n.date.split(".").reverse().join("-")}">${n.date}</time><h3>${n.title}</h3><p>${n.text}</p></article>`
   ).join("");
 }
 function showTab(name){
-  document.querySelectorAll(".tabs button").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
-  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="tab-"+name));
+  document.querySelectorAll(".tabs button").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false");b.tabIndex=on?0:-1;});
+  document.querySelectorAll(".panel").forEach(p=>{const on=p.id==="tab-"+name;p.classList.toggle("active",on);p.hidden=!on;});
   history.replaceState(null,"","#"+name);
 }
-document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.tab)));
+const tabBtns=[...document.querySelectorAll(".tabs button")];
+tabBtns.forEach((b,i)=>{
+  b.addEventListener("click",()=>showTab(b.dataset.tab));
+  b.addEventListener("keydown",e=>{
+    let j=null;
+    if(e.key==="ArrowRight")j=(i+1)%tabBtns.length;
+    else if(e.key==="ArrowLeft")j=(i-1+tabBtns.length)%tabBtns.length;
+    else if(e.key==="Home")j=0;
+    else if(e.key==="End")j=tabBtns.length-1;
+    if(j!==null){e.preventDefault();showTab(tabBtns[j].dataset.tab);tabBtns[j].focus();}
+  });
+});
 document.getElementById("profile-search").addEventListener("input",e=>renderProfiles(e.target.value));
 renderProfiles(); renderNews();
 const start=(location.hash||"#avaleht").slice(1);

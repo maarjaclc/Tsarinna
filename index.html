@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#sisu">Jäta päis vahele, mine sisu juurde</a>
   <header class="hero">
     <div class="hero-inner">
       <p class="eyebrow">👑 Tsarinna portaal · heainfo uuring</p>
@@ -38,25 +39,25 @@
         <div><strong>1755</strong><small>Moskva ülikool</small></div>
         <div><strong>1746</strong><small>visiit Kadriorgu</small></div>
       </div>
-      <nav class="tabs" aria-label="Portaali osad">
-        <button data-tab="avaleht" class="active">Avaleht</button>
-        <button data-tab="elizabeth">Elizabeth</button>
-        <button data-tab="pildid">Pildid</button>
-        <button data-tab="ajalugu">Ajalugu</button>
-        <button data-tab="sojad">Sõjad</button>
-        <button data-tab="eesti">Eesti</button>
-        <button data-tab="oukond">Õukond &amp; folkloor</button>
-        <button data-tab="naised">Naisvalitsejad</button>
-        <button data-tab="uudised">Uudised</button>
-        <button data-tab="hea">Hea &amp; nimed</button>
-        <button data-tab="muusika">Muusika</button>
-        <button data-tab="allikad">Allikad</button>
+      <nav class="tabs" role="tablist" aria-label="Portaali osad">
+        <button type="button" role="tab" id="tabbtn-avaleht" data-tab="avaleht" class="active" aria-selected="true" aria-controls="tab-avaleht">Avaleht</button>
+        <button type="button" role="tab" id="tabbtn-elizabeth" data-tab="elizabeth" aria-selected="false" aria-controls="tab-elizabeth">Elizabeth</button>
+        <button type="button" role="tab" id="tabbtn-pildid" data-tab="pildid" aria-selected="false" aria-controls="tab-pildid">Pildid</button>
+        <button type="button" role="tab" id="tabbtn-ajalugu" data-tab="ajalugu" aria-selected="false" aria-controls="tab-ajalugu">Ajalugu</button>
+        <button type="button" role="tab" id="tabbtn-sojad" data-tab="sojad" aria-selected="false" aria-controls="tab-sojad">Sõjad</button>
+        <button type="button" role="tab" id="tabbtn-eesti" data-tab="eesti" aria-selected="false" aria-controls="tab-eesti">Eesti</button>
+        <button type="button" role="tab" id="tabbtn-oukond" data-tab="oukond" aria-selected="false" aria-controls="tab-oukond">Õukond &amp; folkloor</button>
+        <button type="button" role="tab" id="tabbtn-naised" data-tab="naised" aria-selected="false" aria-controls="tab-naised">Naisvalitsejad</button>
+        <button type="button" role="tab" id="tabbtn-uudised" data-tab="uudised" aria-selected="false" aria-controls="tab-uudised">Uudised</button>
+        <button type="button" role="tab" id="tabbtn-hea" data-tab="hea" aria-selected="false" aria-controls="tab-hea">Hea &amp; nimed</button>
+        <button type="button" role="tab" id="tabbtn-muusika" data-tab="muusika" aria-selected="false" aria-controls="tab-muusika">Muusika</button>
+        <button type="button" role="tab" id="tabbtn-allikad" data-tab="allikad" aria-selected="false" aria-controls="tab-allikad">Allikad</button>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section id="tab-avaleht" class="panel active">
+  <main id="sisu" tabindex="-1">
+    <section id="tab-avaleht" class="panel active" role="tabpanel" aria-labelledby="tabbtn-avaleht" tabindex="0">
       <h2>Tere tulemast keisrinna portaali</h2>
       <p class="lead">Siin on koos püsiv ajalugu ja uuenev uuring. <strong>Püsivad moodulid</strong> — elu, sõjad, Eesti, õukond — jäävad paigale ja süvenevad. <strong>Uuenevad moodulid</strong> — uudistevoog ja profiilid — täienevad iga uuringukäiguga <em>heainfo</em> kaustast.</p>
       <div class="grid">
@@ -70,7 +71,7 @@
       </div>
     </section>
 
-    <section id="tab-elizabeth" class="panel">
+    <section id="tab-elizabeth" class="panel" role="tabpanel" aria-labelledby="tabbtn-elizabeth" tabindex="0" hidden>
       <h2>Elizabeth — profiil</h2>
       <div class="grid two">
         <article class="card"><h3>Päritolu</h3><p>Sündis 29. detsembril 1709 (vkj 18. dets) Kolomenskojes, Peeter Suure ja Katariina I tütrena — enne vanemate avalikku abielu 1712, mis heitis varju nii abielu- kui trooniplaanidele. Prantsuse guvernant, vaba prantsuse, saksa ja itaalia keel; süsteemset haridust ei olnud, tugevus oli karisma ja inimeste tundmine.</p></article>
@@ -101,7 +102,7 @@
       <p class="more">Täispikad artiklid: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/01-elu-voimuletous-ja-valitsustsykkel.md">Elu, võimuletous ja valitsustsükkel</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/06-majandus-tollid-pangad-ja-monopolid.md">Majandus: tollid, pangad ja monopolid</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/08-kirik-piibel-ja-usupoliitika.md">Kirik ja Jelizaveta Piibel</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/09-seadused-arm-ja-rahvaloendus.md">Seadused, arm ja rahvaloendus</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/10-merevaigutuba-ja-laanemere-kuld.md">Merevaigutuba ja Läänemere kuld</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/11-saladiplomaatia-ja-chevalier-deon.md">Saladiplomaatia ja chevalier d'Éon</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/12-parilus-peeter-iii-ja-katariina.md">Pärilus: Peeter III, Katariina ja Paul</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/13-kroonimisalbum-ja-moskva-pidustused.md">Kroonimisalbum ja Moskva pidustused</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/17-mundid-medalid-ja-nao-rahal.md">Mündid, medalid ja nägu rahal</a></p>
     </section>
 
-    <section id="tab-pildid" class="panel">
+    <section id="tab-pildid" class="panel" role="tabpanel" aria-labelledby="tabbtn-pildid" tabindex="0" hidden>
       <h2>Pildid — Jelizaveta läbi portreede</h2>
       <p class="lead">Keisrinna nägu läbi elu: lapsest õega koos kuni hilise riigiportreeni, kõrval tema paleed Kadriorus ja Tsarskoje Selos. Portreed on avalikus omandis; pildid tulevad Wikimedia Commonsist ja iga pildi juures on allikas.</p>
       <div class="gallery">
@@ -141,7 +142,7 @@
       <p class="more">Rohkem portreid: <a href="https://commons.wikimedia.org/wiki/Category:Portraits_of_Elizabeth_of_Russia" target="_blank" rel="noopener">Wikimedia Commons: Portraits of Elizabeth of Russia</a></p>
     </section>
 
-    <section id="tab-ajalugu" class="panel">
+    <section id="tab-ajalugu" class="panel" role="tabpanel" aria-labelledby="tabbtn-ajalugu" tabindex="0" hidden>
       <h2>Ajalugu — ajajoon</h2>
       <ol class="timeline">
         <li><strong>1709</strong> Sünd Kolomenskojes, Peeter Suure ja Katariina I tütar.</li>
@@ -200,7 +201,7 @@
       </ol>
     </section>
 
-    <section id="tab-sojad" class="panel">
+    <section id="tab-sojad" class="panel" role="tabpanel" aria-labelledby="tabbtn-sojad" tabindex="0" hidden>
       <h2>Sõjad ja maailmapoliitika</h2>
       <div class="grid">
         <article class="card"><h3>Rootsi sõda 1741–43</h3><p>Jelizaveta manifest soomlastele, „väike viha“ ja Turu rahu: Venemaa sai Lõuna-Soome osa Kymijoki jõest ida pool.</p></article>
@@ -217,7 +218,7 @@
       <p class="more">Täispikad artiklid: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/02-sojad-ja-maailmapoliitika.md">Sõjad ja maailmapoliitika</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/19-meri-laevastik-ja-tallinna-reid.md">Meri, laevastik ja Tallinna reid</a></p>
     </section>
 
-    <section id="tab-eesti" class="panel">
+    <section id="tab-eesti" class="panel" role="tabpanel" aria-labelledby="tabbtn-eesti" tabindex="0" hidden>
       <h2>Eesti ja Baltikum</h2>
       <div class="grid">
         <article class="card gold"><h3>Kadriorg, juuli 1746</h3><p>Üle nädala kestnud pidulik visiit; ruumid sisustati merepoolses tiivas ja siseviimistlus lõpetati tema tulekuks. Loss kannab ema Katariina I nime — tütar tuli ema lossi keisrinnana.</p></article>
@@ -245,7 +246,7 @@
       <p class="more">Täispikad artiklid: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/03-eesti-ja-baltikum.md">Eesti ja Baltikum</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/19-meri-laevastik-ja-tallinna-reid.md">Meri, laevastik ja Tallinna reid</a> · <a href="https://kadriorumuuseum.ekm.ee/kadrioru-kunstimuuseum/ajalugu-ja-hoone/">Kadrioru kunstimuuseum</a></p>
     </section>
 
-    <section id="tab-oukond" class="panel">
+    <section id="tab-oukond" class="panel" role="tabpanel" aria-labelledby="tabbtn-oukond" tabindex="0" hidden>
       <h2>Õukond, salateadmised ja folkloor</h2>
       <div class="grid">
         <article class="card gold"><h3>👩‍👧 Naised õukonnas: uksed, mida hoidsid naised</h3><p>Jelizaveta õukonda mäletatakse meeste nimede järgi, aga uksed, mille taga otsused sündisid, hoidsid lahti ja kinni naised. Statsdaamid kandsid rinnal keisrinna portreed teemantidega krooni all — märk ütles kogu õukonnale: keisrinna juurde pääseb selle naise kaudu. Esimesed statsdaamid nimetati kohe pärast trooniletõusu, kroonimise päeval 25. aprillil 1742 teiste seas Anna Vorontsova, Maria Tšoglokova ja Mavra Šuvalova. Naised ei olnud kaunistus — portree, salong, sõbranna uks ja valvuri pilk olid võimu tööriistad.</p><span class="tag fact">kindel fakt + tõlgendus</span></article>
@@ -310,21 +311,22 @@
       <p class="more">Täispikk artikkel: <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/04-oukond-kultuur-salateadmised-ja-folkloor.md">Õukond, kultuur, salateadmised ja folkloor</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/07-razumovski-salajane-abielu-ja-ukraina-oukond.md">Razumovski, salajane abielu ja Ukraina õukond</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/11-saladiplomaatia-ja-chevalier-deon.md">Saladiplomaatia ja chevalier d'Éon</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/12-parilus-peeter-iii-ja-katariina.md">Pärilus ja noor õukond</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/14-garderoob-metamorfoosiballid-ja-roivas-kui-voim.md">Garderoob ja metamorfoosiballid</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/15-muusika-ooper-ja-laulude-sajand.md">Muusika, ooper ja laulude sajand</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/16-arhitektuur-jelizaveta-barokk-ja-ehitamata-torn.md">Arhitektuur, Jelizaveta barokk ja ehitamata torn</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/18-aiad-vesi-ja-jaht-loodus-kui-oukond.md">Aiad, vesi ja jaht — loodus kui õukond</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/20-naised-oukonnas-ja-ristitytar-daskova.md">Naised õukonnas ja ristitytar Daškova</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/21-portselan-valge-kuld-ja-oma-serviis.md">Portselan: valge kuld ja oma serviis</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/22-taevas-venus-atlas-ja-lomonossov.md">Taevas, Veenus ja atlas — Lomonossov</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/23-teater-volkov-ja-esimesed-naitlejannad.md">Teater: Volkov ja esimesed näitlejannad</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/24-altai-hobe-ja-maa-sugavus.md">Altai hõbe ja maa sügavus</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/25-kamtshatka-alaska-ja-merisaarma-kuld.md">Kamtšatka, Alaska ja merisaarma kuld</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/26-kjahta-hiina-karavanid-ja-tee.md">Kjahta, Hiina karavanid ja tee</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/27-kassid-kaasanist-ja-ermitaazi-valvurid.md">Kassid Kaasanist ja Ermitaaži valvurid</a> · <a href="https://github.com/maarjaclc/Tsarinna/blob/main/heainfo/elizabeth-petrovna-romanov/28-ballett-tants-ja-esimene-vene-trupp.md">Ballett, tants ja esimene vene trupp</a></p>
     </section>
 
-    <section id="tab-naised" class="panel">
+    <section id="tab-naised" class="panel" role="tabpanel" aria-labelledby="tabbtn-naised" tabindex="0" hidden>
       <h2>Naisvalitsejate profiilid</h2>
       <p class="lead">Elizabethi kaaslased ja eeskujud kõigist kultuuridest — tema „sõbrannad“ läbi sajandite. Kokku <strong>48 profiili</strong>. Otsi nime või piirkonda.</p>
+      <p id="profile-count" class="meta" role="status" aria-live="polite"></p>
       <input id="profile-search" type="search" placeholder="Otsi profiili… nt Maria, Aafrika, Olga" aria-label="Otsi profiili">
       <div id="profiles" class="grid"></div>
       <p class="more">Kõik profiilid täispikkuses: <a href="https://github.com/maarjaclc/Tsarinna/tree/main/heainfo">heainfo kaust GitHubis</a></p>
     </section>
 
-    <section id="tab-uudised" class="panel">
+    <section id="tab-uudised" class="panel" role="tabpanel" aria-labelledby="tabbtn-uudised" tabindex="0" hidden>
       <h2>Uudistevoog — uuringu käik</h2>
       <p class="lead">Uuenev moodul: iga uuringukäik lisab siia uue teate. Värskemad eespool.</p>
       <div id="news"></div>
     </section>
 
-    <section id="tab-hea" class="panel">
+    <section id="tab-hea" class="panel" role="tabpanel" aria-labelledby="tabbtn-hea" tabindex="0" hidden>
       <h2>Hea osa — common law, :maarja :hiiekivi</h2>
       <p class="lead">Positiivsed elemendid ja nimede tähendused. See osa on <strong>inspiratsioon ja tõlgendus</strong>, mitte ajalooline fakt ega õigusnõuanne — ausus ennekõike. Nimi kirjutatakse <strong>:maarja :hiiekivi</strong> — nii, nagu elav naine ise oma nime kirjutab; sellel kirjutusviisil on tema jaoks juriidiline tähendus.</p>
       <div class="grid">
@@ -339,7 +341,7 @@
       </div>
     </section>
 
-    <section id="tab-muusika" class="panel">
+    <section id="tab-muusika" class="panel" role="tabpanel" aria-labelledby="tabbtn-muusika" tabindex="0" hidden>
       <h2>Muusika — naise laul</h2>
       <p class="lead">Portaali muusikaosa: laulud, mis kannavad sama mõtet nagu Elizabethi ja naisvalitsejate lood — naine kui ühendaja, ehitaja ja hoidja.</p>
       <div class="grid">
@@ -363,7 +365,7 @@
       </div>
     </section>
 
-    <section id="tab-allikad" class="panel">
+    <section id="tab-allikad" class="panel" role="tabpanel" aria-labelledby="tabbtn-allikad" tabindex="0" hidden>
       <h2>Allikad ja arhiivid</h2>
       <div class="grid">
         <article class="card"><h3>📚 Uuringu artiklid</h3><p>Kakskümmend kaheksa Elizabethi süvaartiklit ja neli piirkondlikku osa koos viidetega.</p><p><a href="https://github.com/maarjaclc/Tsarinna/tree/main/heainfo/elizabeth-petrovna-romanov">Elizabethi kaust</a> · <a href="https://github.com/maarjaclc/Tsarinna/tree/main/heainfo">Kogu heainfo</a></p></article>

@@ -71,3 +71,8 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 48px;line-height:1
 .article-list li:last-child{border-bottom:none;padding-bottom:0}
 .tabs button:focus-visible,a:focus-visible,#profile-search:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.panel{animation:none}.tabs button{transition:none}}
+
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--wine);color:#f7ecd2;padding:12px 20px;border-radius:0 0 14px 0;z-index:10}
+.skip-link:focus{left:0;color:#fff}
+.panel[hidden]{display:none}
+#profile-count{color:var(--muted);margin:14px 0 0}
