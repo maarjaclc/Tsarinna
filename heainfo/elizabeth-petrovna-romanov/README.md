@@ -45,4 +45,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [22-taevas-venus-atlas-ja-lomonossov.md](22-taevas-venus-atlas-ja-lomonossov.md) — taevas, Veenus ja atlas: Lomonossovi soosingutrepp 1742–1755, esimene kogu impeeriumi atlas 1745, Moskva ülikool ja grammatika 1755, värvilise klaasi tehas Ust-Ruditsas 1753, Veenuse ülekäik 26.05.1761 ja õhukesta järeldus koos vaidlusaluse tõendiga (Šiltsev vs Pasachoff–Sheehan), akadeemia varjukülg.
 
+- [23-teater-volkov-ja-esimesed-naitlejannad.md](23-teater-volkov-ja-esimesed-naitlejannad.md) — teater: Volkovi Jaroslavli trupp ja nahaparkla legend 1750, kutsumine Peterburi 1752, ukaas 30.08.1756 (vene professionaalse teatri sünnipäev), Sumarokov direktorina, viis esimest vene näitlejannat nimega (Avdotja Mihhailova jt), üks ukaas ja kolm „vanimat teatrit“.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
