@@ -57,4 +57,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [28-ballett-tants-ja-esimene-vene-trupp.md](28-ballett-tants-ja-esimene-vene-trupp.md) — ballett ja tants: keisrinna ise tantsis menuetti, tantsukool 1738 ja elluäratamine 1741, kolm balletimeistrit korraga (Landé/Fossano/Lebrun), esimesed vene tantsijad nimega (Sergejeva, Timofejeva, Zorina, Nesterov), esimene trupp 1742/1744, Hilverding Viinist 1758 ja esimene vene ballett „Vooruse pelgupaik“ 1759.
 
+- [29-maal-portree-ja-sadade-naistepeade-saal.md](29-maal-portree-ja-sadade-naistepeade-saal.md) — maal ja portree: Caravaque'i kaheksa saatkonnaportreed, Groothi ratsaportree mundris 1743 ja must domino 1748, Tocqué ametlik mudel 1758, Rotari 360 naist ja Peterhofi sadade peade saal (Katariina lõplik kuju ausalt), Višnjakov/Antropov ja pärisori Argunov.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
