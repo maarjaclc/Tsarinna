@@ -41,4 +41,8 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [20-naised-oukonnas-ja-ristitytar-daskova.md](20-naised-oukonnas-ja-ristitytar-daskova.md) — naised õukonnas: statsdaamid ja keisrinna portree rinnal, Mavra Šuvalova sõprus ja kadunud komöödia, Anna Vorontsova salong, Maria Tšoglokova kui Katariina valvur, Vorontsova õed ja ristitytar Daškova mälestused.
 
+- [21-portselan-valge-kuld-ja-oma-serviis.md](21-portselan-valge-kuld-ja-oma-serviis.md) — portselan kui „valge kuld“: Neeva manufaktuur 1744 (Euroopa kolmas), Hungeri salajane toomine Rootsist, Vinogradov ja „esimene Venemaal ja Vene mullast“, kahepäine kotkas märgina, lihavõttemunad, suur ahi 1756 ja keisrinna oma serviis, Meisseni Andrease serviis 1745, Koobaltvõrgu eeskuju.
+
+- [22-taevas-venus-atlas-ja-lomonossov.md](22-taevas-venus-atlas-ja-lomonossov.md) — taevas, Veenus ja atlas: Lomonossovi soosingutrepp 1742–1755, esimene kogu impeeriumi atlas 1745, Moskva ülikool ja grammatika 1755, värvilise klaasi tehas Ust-Ruditsas 1753, Veenuse ülekäik 26.05.1761 ja õhukesta järeldus koos vaidlusaluse tõendiga (Šiltsev vs Pasachoff–Sheehan), akadeemia varjukülg.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
