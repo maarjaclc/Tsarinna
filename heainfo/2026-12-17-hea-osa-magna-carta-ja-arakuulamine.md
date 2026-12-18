@@ -8,8 +8,8 @@ põhimõtete tutvustus ja tõlgendus, mitte õigusnõuanne.
 - **Magna Carta (1215), punkt 39:** ühtki vaba meest ei tohi kinni võtta,
   vangistada, varast ilma jätta, lindpriiks kuulutada ega pagendada muidu
   kui tema seisusekaaslaste seadusliku otsuse või maa seaduse järgi.
-- **Punkt 40:** „Kellelegi ei müü, kellelegi ei keela ega viivita me õigust
-  ega õiglust.“ Punktid 39–40 ühendati 1225. aasta väljaandes üheks
+- **Punkt 40:** „Kellelegi ei müü me õigust ega õiglust; kelleltki ei
+  keela me seda ära ega viivita sellega.“ Punktid 39–40 ühendati 1225. aasta väljaandes üheks
   peatükiks (29); 1297. aastal kinnitas Edward I harta seaduste kogusse.
 - Aus lisandus: 1215. aastal kaitses harta eelkõige vabu mehi ja
   paruneid, mitte kõiki inimesi tänapäevases mõttes; selle laiem tähendus
@@ -30,7 +30,7 @@ põhimõtete tutvustus ja tõlgendus, mitte õigusnõuanne.
 ## Tõlgendus portaali jaoks
 
 Need kolm on common law hea tuuma nähtav kuju: võim peab põhjendama,
-inimene peab saama vastata ja õiglust ei müüda ega viivitata. Elizabethi
+inimene peab saama vastata ja õiglust ei müüda ega sellega ei viivitata. Elizabethi
 loo kõrval — keisrinna, kelle ajal ei viidud täide ühtki surmaotsust —
 on see portaali väärtuskompass: võim, mis kuulab, ehitab ja ei hukka.
 See on tõlgendus, mitte väide, et Jelizaveta oleks neid põhimõtteid
