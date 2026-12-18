@@ -47,4 +47,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [23-teater-volkov-ja-esimesed-naitlejannad.md](23-teater-volkov-ja-esimesed-naitlejannad.md) — teater: Volkovi Jaroslavli trupp ja nahaparkla legend 1750, kutsumine Peterburi 1752, ukaas 30.08.1756 (vene professionaalse teatri sünnipäev), Sumarokov direktorina, viis esimest vene näitlejannat nimega (Avdotja Mihhailova jt), üks ukaas ja kolm „vanimat teatrit“.
 
+- [24-altai-hobe-ja-maa-sugavus.md](24-altai-hobe-ja-maa-sugavus.md) — Altai hõbe ja maa sügavus: Demidov ja tšuudi kaevandused, Mao mägi/Zmeinogorsk 1736, Mäekolleegium ja „mäevabadus“ 1742, Uurali raud Euroopa esikohal, komisjon 1744 ja ukaas 1.05.1747 — Altai keisrinna Kabineti isiklikuks valduseks kuni 1917, Suur Poloz ja seitsmepealine madu legendina, sunnitöö varjukülg kuni 1861/1893.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
