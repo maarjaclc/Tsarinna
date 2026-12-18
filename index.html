@@ -12,6 +12,10 @@
   <header class="hero">
     <div class="hero-inner">
       <p class="eyebrow">👑 Tsarinna portaal · heainfo uuring</p>
+      <div class="langbar" style="display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0;">
+        <span>🌐 Keel / Language / Язык:</span>
+        <span id="google_translate_element"></span>
+      </div>
       <figure class="hero-portrait">
         <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%20of%20Russia%20by%20V.Eriksen.jpg?width=700" alt="Keisrinna Jelizaveta Petrovna portree, Vigilius Eriksen, 1757" width="557" height="700">
         <figcaption>Jelizaveta Petrovna · Vigilius Eriksen, 1757</figcaption>
@@ -388,5 +392,16 @@
   </footer>
 
   <script src="script.js"></script>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'et',
+        includedLanguages: 'et,en,ru,de,fi,fr,es,uk,lv,lt,sv,pl',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
