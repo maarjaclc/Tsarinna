@@ -78,4 +78,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [39-linn-tema-nimega-jelizavetgrad.md](39-linn-tema-nimega-jelizavetgrad.md) — linn tema nimega: ukaas 4.01.1752 ja Püha Jelizaveta kindlus, kuueharuline mullatäht 1754, Jelizavetgrad kuni 1924, Ukraina teatri sünd 1882, ümbernimetamine Kropõvnõtskõiks 2016 ja monogramm tänasel vapil.
 
+- [40-oo-keisrinna-uni-ja-oine-oukond.md](40-oo-keisrinna-uni-ja-oine-oukond.md) — öö keisrinna: öine pööre 1741, ebaregulaarne režiim ja õukonna „ööstumine“, 1748. aasta maskiball kella kolmeni, muusikud öisel tänaval, jalataldade sügamine ja Jelizaveta Šuvalova „tegeliku välisministrina“, eri magamistuba legendi ja tuumaga, Katariina II hommikune kell vastandina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
