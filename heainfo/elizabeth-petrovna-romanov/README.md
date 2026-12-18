@@ -61,4 +61,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [30-trukisona-ajakirjad-ja-lugeja-sund.md](30-trukisona-ajakirjad-ja-lugeja-sund.md) — trükisõna ja lugeja sünd: esimene venekeelne ajakiri 1755 (tiraaž kuni 2000, Sumarokovi 44 luuletust), Moskva leht 26.04.1756 (600 eksemplari, ilmus kuni 1917), esimene eraajakiri „Töökas mesilane“ 1759 ja kriitika ametnike/pärisorjuse vastu, tsensuuri jagamine Sinodi/Senati/Akadeemia/ülikooli vahel, Tallinna gümnaasiumi trükikoda ja eestikeelne piibel 1739.
 
+- [31-post-teed-ja-johvi-rist.md](31-post-teed-ja-johvi-rist.md) — post, teed ja Jõhvi rist: Perspektiivtee avamine 1746, Riigiteede Ehituse Kantselei 1755, 16 000–17 000 km postiteid, teede atlas 1748, Eesti kaks trakti ja rist Vokal, Jõhvi kivijaam 1782 ausalt Katariina ajast, voorimeeste laulud ja teokohustuse varjukülg.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
