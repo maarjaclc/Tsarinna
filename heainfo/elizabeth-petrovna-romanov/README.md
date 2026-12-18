@@ -53,4 +53,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [26-kjahta-hiina-karavanid-ja-tee.md](26-kjahta-hiina-karavanid-ja-tee.md) — Kjahta, Hiina karavanid ja tee: kaks piirilinna Kjahta/Maimaicheng, kolm karavani Jelizaveta ajal ja viimane Vladykin 1753–1755, piirikaubanduse kasv (1755–1762 keskmiselt ~1 mln rubla aastas), karusnahk siidi/puuvilla/tee vastu, rabarbri monopol, Pekingi missioon 1745 ja 1755, džungaarid ja Amuuri keeldumine 1756, karavanitee maitse legend.
 
+- [27-kassid-kaasanist-ja-ermitaazi-valvurid.md](27-kassid-kaasanist-ja-ermitaazi-valvurid.md) — kassid Kaasanist: ukaas 1745 (30 kastreeritud hiirepüüdjat, kolm päeva ja trahv), Katariina II galeriivalvurid, blokaadi katkemine, umbes 50 passiga kassi ja kassipäev täna, Kaasani kassi rahvapilt ja monument 2009, Vassili ja ermitid legendina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
