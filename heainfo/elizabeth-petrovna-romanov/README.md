@@ -51,4 +51,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [25-kamtshatka-alaska-ja-merisaarma-kuld.md](25-kamtshatka-alaska-ja-merisaarma-kuld.md) — Kamtšatka, Alaska ja merisaarma „kuld“: Bering ja Tširikov 1741, Beringi surm samal kuul kui Jelizaveta trooniletõus, Bassov 1743 ja Nevodtšikov 1745, karusnahamaks 1750, Mülleri kaart 1754, Gama maa legend, Stelleri merilehm 1741–1768, unanganite ja alutiiqide varjukülg ausalt.
 
+- [26-kjahta-hiina-karavanid-ja-tee.md](26-kjahta-hiina-karavanid-ja-tee.md) — Kjahta, Hiina karavanid ja tee: kaks piirilinna Kjahta/Maimaicheng, kolm karavani Jelizaveta ajal ja viimane Vladykin 1753–1755, piirikaubanduse kasv (1755–1762 keskmiselt ~1 mln rubla aastas), karusnahk siidi/puuvilla/tee vastu, rabarbri monopol, Pekingi missioon 1745 ja 1755, džungaarid ja Amuuri keeldumine 1756, karavanitee maitse legend.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
