@@ -448,8 +448,16 @@
     </p>
     <p><a href="https://mantra-entsuklopeedia.vercel.app/">🕉️ Mantra entsüklopeedia — sanskriti mantrad lauludega</a></p>
     <p><a href="https://ko-fi.com/tsarinna" target="_blank" rel="noopener" style="display:inline-block;padding:10px 22px;border-radius:999px;background:#C9A227;color:#1a1405;font-weight:700;text-decoration:none;">☕ Toeta portaali</a></p>
-    <p><img id="kylastajateLoendur" src="https://countapi.mileshilliard.com/api/v1/hit/tsarinna-vercel-app-kylastused/shield?text=k%C3%BClastusi&amp;bgcolor=C9A227&amp;textcolor=1a1405&amp;style=flat" alt="Külastajate loendur"></p>
-<script>if(new URLSearchParams(location.search).get('loendur')==='ei'){var e=document.getElementById('kylastajateLoendur');if(e)e.src=e.src.replace('/hit/','/get/');}</script>
+    <p style="font-size:1.3rem;">👀 Külastusi: <strong id="kylastajateArv" style="font-size:1.8rem;color:#C9A227;">…</strong></p>
+<script>
+(function(){
+  var loe = new URLSearchParams(location.search).get('loendur')==='ei' ? 'get' : 'hit';
+  fetch('https://countapi.mileshilliard.com/api/v1/'+loe+'/tsarinna-vercel-app-kylastused')
+    .then(function(r){return r.json();})
+    .then(function(d){var e=document.getElementById('kylastajateArv'); if(e&&d) e.textContent=(d.value!==undefined?d.value:(d.count!==undefined?d.count:'0'));})
+    .catch(function(){var e=document.getElementById('kylastajateArv'); if(e) e.textContent='—';});
+})();
+</script>
   </footer>
 
   <script src="script.js"></script>
