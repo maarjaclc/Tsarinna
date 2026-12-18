@@ -49,4 +49,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [24-altai-hobe-ja-maa-sugavus.md](24-altai-hobe-ja-maa-sugavus.md) — Altai hõbe ja maa sügavus: Demidov ja tšuudi kaevandused, Mao mägi/Zmeinogorsk 1736, Mäekolleegium ja „mäevabadus“ 1742, Uurali raud Euroopa esikohal, komisjon 1744 ja ukaas 1.05.1747 — Altai keisrinna Kabineti isiklikuks valduseks kuni 1917, Suur Poloz ja seitsmepealine madu legendina, sunnitöö varjukülg kuni 1861/1893.
 
+- [25-kamtshatka-alaska-ja-merisaarma-kuld.md](25-kamtshatka-alaska-ja-merisaarma-kuld.md) — Kamtšatka, Alaska ja merisaarma „kuld“: Bering ja Tširikov 1741, Beringi surm samal kuul kui Jelizaveta trooniletõus, Bassov 1743 ja Nevodtšikov 1745, karusnahamaks 1750, Mülleri kaart 1754, Gama maa legend, Stelleri merilehm 1741–1768, unanganite ja alutiiqide varjukülg ausalt.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
