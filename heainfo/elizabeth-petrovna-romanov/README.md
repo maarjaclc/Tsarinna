@@ -70,4 +70,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [35-koolid-kaasan-ja-lugeja-laps.md](35-koolid-kaasan-ja-lugeja-laps.md) — koolid ja lugeja laps: 1744 algkoolide ukaas, Moskva kaks gümnaasiumi 1755, koduõpetajate eksam 1757, Kaasani esimene provintsigümnaasium 1758–1759 ja Deržavin, Šuvalovi koolitrepp 1760, merekadetid 1752, sõdurilaste koolid, tüdrukute ja pärisorjade uks suletud, Eesti külakooli niit.
 
+- [36-raamatukogu-ja-kuussada-prantsuse-koide.md](36-raamatukogu-ja-kuussada-prantsuse-koide.md) — raamatukogu ja kuussada prantsuse köidet: prantsuse guvernant ja keeled, kabinetiraamatukogu pealdis 1750. aastatel, Kopanevi „diplomaadi teatmik“, 1745/1750 liigutatud kuussada köidet osutusid Anna Leopoldovna omadeks ja Jelizaveta kinkis need Šuvalovile, Voltaire'i Peeter Suure ajalugu 1757–1759, Tartusse jõudnud ärapõlatud keiserlik õpperaamatukogu ausalt hilisema loona.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
