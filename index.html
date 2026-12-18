@@ -503,6 +503,7 @@
     <p><a href="https://mantra-entsuklopeedia.vercel.app/">🕉️ Mantra entsüklopeedia — sanskriti mantrad lauludega</a></p>
     <p><a href="https://ko-fi.com/tsarinna" target="_blank" rel="noopener" style="display:inline-block;padding:10px 22px;border-radius:999px;background:#C9A227;color:#1a1405;font-weight:700;text-decoration:none;">☕ Toeta portaali</a></p>
     <p style="font-size:1.3rem;">👀 Külastusi: <strong id="kylastajateArv" style="font-size:1.8rem;color:#C9A227;">…</strong></p>
+    <p style="font-size:1.3rem;">🇪🇪 Eestist: <strong id="eestiArv" style="font-size:1.8rem;color:#C9A227;">…</strong></p>
 <script>
 (function(){
   var loe = new URLSearchParams(location.search).get('loendur')==='ei' ? 'get' : 'hit';
@@ -510,6 +511,17 @@
     .then(function(r){return r.json();})
     .then(function(d){var e=document.getElementById('kylastajateArv'); if(e&&d) e.textContent=(d.value!==undefined?d.value:(d.count!==undefined?d.count:'0'));})
     .catch(function(){var e=document.getElementById('kylastajateArv'); if(e) e.textContent='—';});
+  function naitaEesti(v){var e=document.getElementById('eestiArv'); if(e) e.textContent=v;}
+  fetch('https://countapi.mileshilliard.com/api/v1/get/tsarinna-riik-EE')
+    .then(function(r){return r.ok?r.json():{value:0};})
+    .then(function(d){naitaEesti(d&&d.value!==undefined?d.value:0);})
+    .catch(function(){naitaEesti('—');});
+  if(loe==='hit'){
+    fetch('/api/riik')
+      .then(function(r){return r.json();})
+      .then(function(d){if(d&&d.country==='EE'&&d.value!==null&&d.value!==undefined) naitaEesti(d.value);})
+      .catch(function(){});
+  }
 })();
 </script>
   </footer>
