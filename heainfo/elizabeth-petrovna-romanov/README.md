@@ -59,4 +59,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [29-maal-portree-ja-sadade-naistepeade-saal.md](29-maal-portree-ja-sadade-naistepeade-saal.md) — maal ja portree: Caravaque'i kaheksa saatkonnaportreed, Groothi ratsaportree mundris 1743 ja must domino 1748, Tocqué ametlik mudel 1758, Rotari 360 naist ja Peterhofi sadade peade saal (Katariina lõplik kuju ausalt), Višnjakov/Antropov ja pärisori Argunov.
 
+- [30-trukisona-ajakirjad-ja-lugeja-sund.md](30-trukisona-ajakirjad-ja-lugeja-sund.md) — trükisõna ja lugeja sünd: esimene venekeelne ajakiri 1755 (tiraaž kuni 2000, Sumarokovi 44 luuletust), Moskva leht 26.04.1756 (600 eksemplari, ilmus kuni 1917), esimene eraajakiri „Töökas mesilane“ 1759 ja kriitika ametnike/pärisorjuse vastu, tsensuuri jagamine Sinodi/Senati/Akadeemia/ülikooli vahel, Tallinna gümnaasiumi trükikoda ja eestikeelne piibel 1739.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
