@@ -80,4 +80,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [40-oo-keisrinna-uni-ja-oine-oukond.md](40-oo-keisrinna-uni-ja-oine-oukond.md) — öö keisrinna: öine pööre 1741, ebaregulaarne režiim ja õukonna „ööstumine“, 1748. aasta maskiball kella kolmeni, muusikud öisel tänaval, jalataldade sügamine ja Jelizaveta Šuvalova „tegeliku välisministrina“, eri magamistuba legendi ja tuumaga, Katariina II hommikune kell vastandina.
 
+- [41-viimane-joulupaev-matus-ja-euroopa-poore.md](41-viimane-joulupaev-matus-ja-euroopa-poore.md) — viimane jõulupäev ja matus: surm 25.12.1761 kell 15 Katariina kirje järgi, hõbedane kleit ja krooni kiri, rahvas kaks korda päevas hüvasti jätmas, rongkäik 25.01.1762 ja matus 5.02.1762, Stählini leinaprogramm, „ilma muude korraldusteta“, Friedrichi „Morta la bestia“ ja Brandenburgi koja teine ime.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
