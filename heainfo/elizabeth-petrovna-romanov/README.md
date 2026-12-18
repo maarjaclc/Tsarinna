@@ -82,4 +82,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [41-viimane-joulupaev-matus-ja-euroopa-poore.md](41-viimane-joulupaev-matus-ja-euroopa-poore.md) — viimane jõulupäev ja matus: surm 25.12.1761 kell 15 Katariina kirje järgi, hõbedane kleit ja krooni kiri, rahvas kaks korda päevas hüvasti jätmas, rongkäik 25.01.1762 ja matus 5.02.1762, Stählini leinaprogramm, „ilma muude korraldusteta“, Friedrichi „Morta la bestia“ ja Brandenburgi koja teine ime.
 
+- [42-tolge-kasu-ja-lobu-koos.md](42-tolge-kasu-ja-lobu-koos.md) — tõlge ja „kasu ja lõbu koos“: Vene koosolek 1735–1742 ja Trediakovski avakõne, Jelizaveta ukaas 27.01.1748 ilmalike raamatute tõlkimisest, Akadeemia üleskutse aadlikele ja teistele seisustele, „Télémaque“ ja tõenäoliselt „Argenis“, Vorontsov tõlkijate kaitsjana, poliitiliste sõnade sünd, tsensuuri ja pärisorjuse varjukülg.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
