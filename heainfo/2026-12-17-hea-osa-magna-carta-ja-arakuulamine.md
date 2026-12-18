@@ -8,8 +8,8 @@ põhimõtete tutvustus ja tõlgendus, mitte õigusnõuanne.
 - **Magna Carta (1215), punkt 39:** ühtki vaba meest ei tohi kinni võtta,
   vangistada, varast ilma jätta, lindpriiks kuulutada ega pagendada muidu
   kui tema seisusekaaslaste seadusliku otsuse või maa seaduse järgi.
-- **Punkt 40:** „Kellelegi ei müü me õigust ega õiglust; kelleltki ei
-  keela me seda ära ega viivita sellega.“ Punktid 39–40 ühendati 1225. aasta väljaandes üheks
+- **Punkt 40:** „Kellelegi ei müü me õigust ega õiglust, kellelegi ei
+  keela me seda ega viivita sellega.“ Punktid 39–40 ühendati 1225. aasta väljaandes üheks
   peatükiks (29); 1297. aastal kinnitas Edward I harta seaduste kogusse.
 - Aus lisandus: 1215. aastal kaitses harta eelkõige vabu mehi ja
   paruneid, mitte kõiki inimesi tänapäevases mõttes; selle laiem tähendus
