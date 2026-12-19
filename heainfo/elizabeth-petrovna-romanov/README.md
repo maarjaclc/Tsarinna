@@ -86,4 +86,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [43-hobused-ratsutaja-ja-kiire-saan.md](43-hobused-ratsutaja-ja-kiire-saan.md) — hobused: suurepärane ratsutaja ja jahinaine, jaht Peeter II-ga ja Serovi maal 1900, Groothi ratsaportree mundris, maneežid ja kadetikorpuse maneež 1757–1759, Moskva kiirsõidu ukaas 1742, kroonimissõidu 19 000 hobust ja kolme päeva saani legend Casanova naljaga, sõjaväelise hobusekasvatuse nõrgenemine ausalt, eesti hobuse niit.
 
+- [44-koerad-hurtad-ja-hagijad.md](44-koerad-hurtad-ja-hagijad.md) — koerad: nimetatud lemmikkoera ei leitud, jahikoerte süsteem hurtade ja hagijatega, Peeter II kasvanduse sajad koerad, Razumovski ülemjahimeistriks 1742 ja jahikantselei 1744–1745, Kuramaa kloki Balti veri borzois 1750. aastatel, Serovi jahimaalid, eesti hagija ja Kaagvere 1750.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
