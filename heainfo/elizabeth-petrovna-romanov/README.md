@@ -84,4 +84,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [42-tolge-kasu-ja-lobu-koos.md](42-tolge-kasu-ja-lobu-koos.md) — tõlge ja „kasu ja lõbu koos“: Vene koosolek 1735–1742 ja Trediakovski avakõne, Jelizaveta ukaas 27.01.1748 ilmalike raamatute tõlkimisest, Akadeemia üleskutse aadlikele ja teistele seisustele, „Télémaque“ ja tõenäoliselt „Argenis“, Vorontsov tõlkijate kaitsjana, poliitiliste sõnade sünd, tsensuuri ja pärisorjuse varjukülg.
 
+- [43-hobused-ratsutaja-ja-kiire-saan.md](43-hobused-ratsutaja-ja-kiire-saan.md) — hobused: suurepärane ratsutaja ja jahinaine, jaht Peeter II-ga ja Serovi maal 1900, Groothi ratsaportree mundris, maneežid ja kadetikorpuse maneež 1757–1759, Moskva kiirsõidu ukaas 1742, kroonimissõidu 19 000 hobust ja kolme päeva saani legend Casanova naljaga, sõjaväelise hobusekasvatuse nõrgenemine ausalt, eesti hobuse niit.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
