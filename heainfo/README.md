@@ -22,3 +22,5 @@ Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md)
 Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md` ja kantakse siia indeksisse.
 
 - Elizabethi artikkel 54: Voltaire ja isa ajalugu (1746 auliige, 1757 tellimus, köited 1759/1763) — vt [elizabeth-petrovna-romanov/54-voltaire-ja-isa-ajalugu.md](elizabeth-petrovna-romanov/54-voltaire-ja-isa-ajalugu.md).
+
+- Elizabethi artikkel 55: mets, keelatud puud ja hiis (1741 isa ukaasid tagasi, 1744/1748/1755 Moskva korraldused, soolavabrikud 1753, Narva raiearvud, 1782 vabaks laskmine, hiis peeglina) — vt [elizabeth-petrovna-romanov/55-mets-keelatud-puud-ja-hiis.md](elizabeth-petrovna-romanov/55-mets-keelatud-puud-ja-hiis.md).

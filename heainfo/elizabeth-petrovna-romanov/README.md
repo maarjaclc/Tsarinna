@@ -108,4 +108,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [54-voltaire-ja-isa-ajalugu.md](54-voltaire-ja-isa-ajalugu.md) — Voltaire ja isa ajalugu: Peterburi Akadeemia auliige 1746, Šuvalovi tellimus 1757, arhiiv saadeti Ferneysse, esimene köide 1759 hoiti aasta kinni, teine 1763 pärast Jelizaveta surma, Mülleri parandused, Liivimaa ja Tallinna kubermang esimeses peatükis, Katariina kirjavahetus alles 1763 ausalt eristatud.
 
+- [55-mets-keelatud-puud-ja-hiis.md](55-mets-keelatud-puud-ja-hiis.md) — mets ja keelatud puud: Peetri 1703. aasta *zapovednõje* jõemetsad (50/20 versta, tamm ja jäme mänd), Jelizaveta taastas isa ukaasid 1741, Moskva puumajade keeld 1744, tehased 200 versta kaugusele 1748/1755, tõrv ainult Tšernigov/Starodub/Brjansk, soolavabrikud ja Staraja Russa suleti 1753, Narva/Luuga raiearvud 1736, valdmeistrid vaesuses ausalt, Katariina II 1782 lasi erametsa vabaks, Dali *zapovedat* tava ja Eesti hiis peeglina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
