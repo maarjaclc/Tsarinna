@@ -26,3 +26,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 55: mets, keelatud puud ja hiis (1741 isa ukaasid tagasi, 1744/1748/1755 Moskva korraldused, soolavabrikud 1753, Narva raiearvud, 1782 vabaks laskmine, hiis peeglina) — vt [elizabeth-petrovna-romanov/55-mets-keelatud-puud-ja-hiis.md](elizabeth-petrovna-romanov/55-mets-keelatud-puud-ja-hiis.md).
 
 - Elizabethi artikkel 56: kivi, roosa marmor ja Eesti paas (Putilovo paas ja Balti klint, Tiivdija 1757 vs 1768 vaidlus, Ruskeala Katariina II oma, hiiekivi) — vt [elizabeth-petrovna-romanov/56-kivi-roosa-marmor-ja-eesti-paas.md](elizabeth-petrovna-romanov/56-kivi-roosa-marmor-ja-eesti-paas.md).
+
+- Elizabethi artikkel 57: sool, leib ja kuldne põhi (ühtne hind 35 kopikat puud 1749/1750, Eltoni järv, soolavedajate slobodaad, Staraja Russa 1753, Tallinn soolale ehitatud) — vt [elizabeth-petrovna-romanov/57-sool-leib-ja-kuldne-pohi.md](elizabeth-petrovna-romanov/57-sool-leib-ja-kuldne-pohi.md).
