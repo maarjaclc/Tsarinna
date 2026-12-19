@@ -100,4 +100,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [50-sillad-ujuv-neeva-ja-rohelised-varvid.md](50-sillad-ujuv-neeva-ja-rohelised-varvid.md) — sillad ja ujuv Neeva: pealinn ilma püsisillata, ujuvsild 1727 ja 26 pargast, sillaraha 1/2/5 kopikat ja kaotamine 1754 Pauli sünni puhul, 1752. aasta käsk värvida Punane/Roheline/Sinine roheliseks ja kujud kullata, Anitškovi sild 1749 graniidimaalinguga, püsisild alles 1850, Tartu Kivisild 1784 peeglina.
 
+- [51-tuli-puitlinn-ja-hinnakeeld.md](51-tuli-puitlinn-ja-hinnakeeld.md) — tuli ja puitlinn: põlengud 1736–1737 ja ehituskomisjon, õukonna tuletõrjeüksus 1741, kaupmeeste tulevalvurid, hinnakeeld aasta aega pärast põlengut 1753, Golovini palee kolme tunniga ja neli tuhat kleiti, sõdurite õpe 1754, välk Peeter-Pauli tornis 1756, Tallinna Peetripäeva tulekahju 29.06.1757.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
