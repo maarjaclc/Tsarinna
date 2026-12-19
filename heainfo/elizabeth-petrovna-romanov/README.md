@@ -102,4 +102,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [51-tuli-puitlinn-ja-hinnakeeld.md](51-tuli-puitlinn-ja-hinnakeeld.md) — tuli ja puitlinn: põlengud 1736–1737 ja ehituskomisjon, õukonna tuletõrjeüksus 1741, kaupmeeste tulevalvurid, hinnakeeld aasta aega pärast põlengut 1753, Golovini palee kolme tunniga ja neli tuhat kleiti, sõdurite õpe 1754, välk Peeter-Pauli tornis 1756, Tallinna Peetripäeva tulekahju 29.06.1757.
 
+- [52-raud-ukssarvik-ja-salahaubits.md](52-raud-ukssarvik-ja-salahaubits.md) — raud ja suurtükid: Uurali tehased kahekordistusid ja raud Inglismaale, Tula 1749 terarelvad ja 1751 Razumovski komplekt, Šuvalovi Ükssarvik 1757 ja ovaalse rauaga salahaubits 1753 (kaas torul, surmanuhtlus saladuse eest, Zorndorf 1758), Nevjanski torni mündikoja legend, Kiek in de Kök peeglina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
