@@ -30,3 +30,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 57: sool, leib ja kuldne põhi (ühtne hind 35 kopikat puud 1749/1750, Eltoni järv, soolavedajate slobodaad, Staraja Russa 1753, Tallinn soolale ehitatud) — vt [elizabeth-petrovna-romanov/57-sool-leib-ja-kuldne-pohi.md](elizabeth-petrovna-romanov/57-sool-leib-ja-kuldne-pohi.md).
 
 - Elizabethi artikkel 58: mesilane, mesi ja vaha (Campense 1523, Peetri maksud 1704/1709, vaha 8,50 rubla puud — kallim kui suhkur, baškiiride tarupuud ja tamga, Eesti peremärk ja 1783 keeld, ilmalind) — vt [elizabeth-petrovna-romanov/58-mesilane-mesi-ja-vaha.md](elizabeth-petrovna-romanov/58-mesilane-mesi-ja-vaha.md).
+
+- Elizabethi artikkel 59: paber, kalts ja vesimärk (Goncharov ja ukaas 6.09.1742, kolmandik riigi paberist, Kabineti veskid, Tobolsk 1744, Räpina 1734, Puškini ajakiri samal paberil) — vt [elizabeth-petrovna-romanov/59-paber-kalts-ja-vesimark.md](elizabeth-petrovna-romanov/59-paber-kalts-ja-vesimark.md).

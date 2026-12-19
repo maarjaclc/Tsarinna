@@ -117,3 +117,5 @@ Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantaks
 - [57-sool-leib-ja-kuldne-pohi.md](57-sool-leib-ja-kuldne-pohi.md) — sool: Peetri monopol 1705, ühtne hind 35 kopikat puud 1749/1750 ja miljon keisrinna erikäskudeks, Eltoni järv ja ukrainlaste soolavedajate slobodaad Volgal, Staraja Russa suleti 1753, Tallinn ehitatud soolale, leib-sool ja „koos puud soola".
 
 - [58-mesilane-mesi-ja-vaha.md](58-mesilane-mesi-ja-vaha.md) — mesilane, mesi ja vaha: Campense 1523 „Moskva on meest rikas“, Peetri maksud 1704/1709, vaha puud 8,50 rubla kallim kui suhkur, baškiiride tarupuud ja Rõtškov 1767, Eesti peremärk ja 1783. aasta keeld, „Mesilane, ilmalind“.
+
+- [59-paber-kalts-ja-vesimark.md](59-paber-kalts-ja-vesimark.md) — paber, kalts ja vesimärk: kaltsupaber vanadest särkidest, Peetri 1714 käsk ja 1723 Vene paberi nõue, Goncharovi manufaktuur ja Jelizaveta ukaas 6.09.1742, kolmandik riigi paberist, vesimärk „М Ф А Г", Kabineti Peterhofi/Tsarskoje Selo veskid, Tobolsk 1744 Siberi ainus veski, Räpina 1734 ja „Keiser ehitas" legend, Puškini „Sovremennik" samal paberil 1836.
