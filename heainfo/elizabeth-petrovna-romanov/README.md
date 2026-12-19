@@ -115,3 +115,5 @@ Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantaks
 - [56-kivi-roosa-marmor-ja-eesti-paas.md](56-kivi-roosa-marmor-ja-eesti-paas.md) — kivi: Putilovo paas alates 1710 ja sama Balti klint Eestiga, Tiivdija roosa marmor 30+ sorti ja alguse vaidlus 1757 vs 1768, Ruskeala ausalt Katariina II 1765/1768, 80 hobusega saan, kolm tuhat kinnistatud talupoega, hiiekivi peegel.
 
 - [57-sool-leib-ja-kuldne-pohi.md](57-sool-leib-ja-kuldne-pohi.md) — sool: Peetri monopol 1705, ühtne hind 35 kopikat puud 1749/1750 ja miljon keisrinna erikäskudeks, Eltoni järv ja ukrainlaste soolavedajate slobodaad Volgal, Staraja Russa suleti 1753, Tallinn ehitatud soolale, leib-sool ja „koos puud soola".
+
+- [58-mesilane-mesi-ja-vaha.md](58-mesilane-mesi-ja-vaha.md) — mesilane, mesi ja vaha: Campense 1523 „Moskva on meest rikas“, Peetri maksud 1704/1709, vaha puud 8,50 rubla kallim kui suhkur, baškiiride tarupuud ja Rõtškov 1767, Eesti peremärk ja 1783. aasta keeld, „Mesilane, ilmalind“.
