@@ -104,4 +104,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [52-raud-ukssarvik-ja-salahaubits.md](52-raud-ukssarvik-ja-salahaubits.md) — raud ja suurtükid: Uurali tehased kahekordistusid ja raud Inglismaale, Tula 1749 terarelvad ja 1751 Razumovski komplekt, Šuvalovi Ükssarvik 1757 ja ovaalse rauaga salahaubits 1753 (kaas torul, surmanuhtlus saladuse eest, Zorndorf 1758), Nevjanski torni mündikoja legend, Kiek in de Kök peeglina.
 
+- [53-rahvad-impeeriumis-serblased-kalmukid-bashkiirid.md](53-rahvad-impeeriumis-serblased-kalmukid-bashkiirid.md) — rahvad impeeriumis: Uus-Serbia 1751–1752 ja Horvat, kalmuki ratsanikud Groß-Jägersdorfis 1757, baškiiride ülestõus 1755–1756 ja Batõrša kiri keisrinnale, juutide väljaajamine 1742–1744 ja Riia palve tagasilükkamine ausalt, Eesti peegel.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
