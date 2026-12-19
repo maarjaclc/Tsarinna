@@ -90,4 +90,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [45-kellad-kalender-ja-kaks-kuupaeeva.md](45-kellad-kalender-ja-kaks-kuupaeeva.md) — kellad ja kalender: 11-päevane kalendrivahe ja kaks kuupäeva, trükitud õukonnakalender alates umbes 1746, kaks kohustuslikku maskeraadi nädalas 1744, Peeter-Pauli kellamäng 1720/1756/1761, Tallinna visiidi järjestus 1746 ja populaarne päevakava legendina.
 
+- [46-lohn-puuder-ja-pariisi-tosin.md](46-lohn-puuder-ja-pariisi-tosin.md) — lõhn ja puuder: Pariisi tosin 1756 (bergamott, jasmiin, kannike, nartsiss, apelsiniõis), kuldne lavendlivee pudel 58 rubla, puudri juustesse sattumise legend, Kadrioru parukad ja Eesti suitsusauna lõhn vastandina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
