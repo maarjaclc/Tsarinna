@@ -94,4 +94,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [47-ordenid-juveelid-ja-teemantlilled.md](47-ordenid-juveelid-ja-teemantlilled.md) — ordenid ja juveelid: sinine Andrease lint ja punane Katariina lint „Armastuse ja isamaa eest“, 12 + 94 daami, Menšikov ainusa mehena 1727, õuedaamide teemantportree, Pauzié teemantlilled putukaga smaragdist oksal, värviline foolium, 805 teemandiga mantlisõlg, tema punane spinell Katariina kroonis 1762 ausalt, Eesti kuhiksõlg ja helmete kaitseuskumus.
 
+- [48-kaardimang-keelud-ja-keisrinna-laud.md](48-kaardimang-keelud-ja-keisrinna-laud.md) — kaardimäng: Peetri keeld 1717, ukaasid 1743/1747, Vorontsovi mängumaja ja Šuvalovi kaotused, Razumovski pank, Katariina pärastlõunad Tšoglokovite juures 1750, ukaas 16.06.1761 (faaro keelatud, kvadrill/pikett lubatud, paleed erandina), „Poti emand“ legendina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
