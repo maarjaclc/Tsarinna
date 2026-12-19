@@ -24,3 +24,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 54: Voltaire ja isa ajalugu (1746 auliige, 1757 tellimus, köited 1759/1763) — vt [elizabeth-petrovna-romanov/54-voltaire-ja-isa-ajalugu.md](elizabeth-petrovna-romanov/54-voltaire-ja-isa-ajalugu.md).
 
 - Elizabethi artikkel 55: mets, keelatud puud ja hiis (1741 isa ukaasid tagasi, 1744/1748/1755 Moskva korraldused, soolavabrikud 1753, Narva raiearvud, 1782 vabaks laskmine, hiis peeglina) — vt [elizabeth-petrovna-romanov/55-mets-keelatud-puud-ja-hiis.md](elizabeth-petrovna-romanov/55-mets-keelatud-puud-ja-hiis.md).
+
+- Elizabethi artikkel 56: kivi, roosa marmor ja Eesti paas (Putilovo paas ja Balti klint, Tiivdija 1757 vs 1768 vaidlus, Ruskeala Katariina II oma, hiiekivi) — vt [elizabeth-petrovna-romanov/56-kivi-roosa-marmor-ja-eesti-paas.md](elizabeth-petrovna-romanov/56-kivi-roosa-marmor-ja-eesti-paas.md).

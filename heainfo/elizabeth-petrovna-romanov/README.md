@@ -111,3 +111,5 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 - [55-mets-keelatud-puud-ja-hiis.md](55-mets-keelatud-puud-ja-hiis.md) — mets ja keelatud puud: Peetri 1703. aasta *zapovednõje* jõemetsad (50/20 versta, tamm ja jäme mänd), Jelizaveta taastas isa ukaasid 1741, Moskva puumajade keeld 1744, tehased 200 versta kaugusele 1748/1755, tõrv ainult Tšernigov/Starodub/Brjansk, soolavabrikud ja Staraja Russa suleti 1753, Narva/Luuga raiearvud 1736, valdmeistrid vaesuses ausalt, Katariina II 1782 lasi erametsa vabaks, Dali *zapovedat* tava ja Eesti hiis peeglina.
 
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
+
+- [56-kivi-roosa-marmor-ja-eesti-paas.md](56-kivi-roosa-marmor-ja-eesti-paas.md) — kivi: Putilovo paas alates 1710 ja sama Balti klint Eestiga, Tiivdija roosa marmor 30+ sorti ja alguse vaidlus 1757 vs 1768, Ruskeala ausalt Katariina II 1765/1768, 80 hobusega saan, kolm tuhat kinnistatud talupoega, hiiekivi peegel.
