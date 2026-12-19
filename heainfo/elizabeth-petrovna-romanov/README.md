@@ -88,4 +88,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [44-koerad-hurtad-ja-hagijad.md](44-koerad-hurtad-ja-hagijad.md) — koerad: nimetatud lemmikkoera ei leitud, jahikoerte süsteem hurtade ja hagijatega, Peeter II kasvanduse sajad koerad, Razumovski ülemjahimeistriks 1742 ja jahikantselei 1744–1745, Kuramaa kloki Balti veri borzois 1750. aastatel, Serovi jahimaalid, eesti hagija ja Kaagvere 1750.
 
+- [45-kellad-kalender-ja-kaks-kuupaeeva.md](45-kellad-kalender-ja-kaks-kuupaeeva.md) — kellad ja kalender: 11-päevane kalendrivahe ja kaks kuupäeva, trükitud õukonnakalender alates umbes 1746, kaks kohustuslikku maskeraadi nädalas 1744, Peeter-Pauli kellamäng 1720/1756/1761, Tallinna visiidi järjestus 1746 ja populaarne päevakava legendina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
