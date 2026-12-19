@@ -98,4 +98,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [49-palverand-jalgsi-ja-tootuse-tee.md](49-palverand-jalgsi-ja-tootuse-tee.md) — palveränd jalgsi: vanaisa Aleksei tava taastamine, 5–10 km päevas, telgid ja ballid vahepeal, samast kohast jätkamine tõotuse pärast, esimene teekond 25.07.–03.08.1742 Mõtištši ja Bratovštšina kaudu, seminar 1742 ja laura tiitli kuupäeva lahknevus, Kiiev 1744 jalgsi risti järel, Vastseliina 1353 Eesti peeglina.
 
+- [50-sillad-ujuv-neeva-ja-rohelised-varvid.md](50-sillad-ujuv-neeva-ja-rohelised-varvid.md) — sillad ja ujuv Neeva: pealinn ilma püsisillata, ujuvsild 1727 ja 26 pargast, sillaraha 1/2/5 kopikat ja kaotamine 1754 Pauli sünni puhul, 1752. aasta käsk värvida Punane/Roheline/Sinine roheliseks ja kujud kullata, Anitškovi sild 1749 graniidimaalinguga, püsisild alles 1850, Tartu Kivisild 1784 peeglina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
