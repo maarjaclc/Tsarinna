@@ -92,4 +92,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [46-lohn-puuder-ja-pariisi-tosin.md](46-lohn-puuder-ja-pariisi-tosin.md) — lõhn ja puuder: Pariisi tosin 1756 (bergamott, jasmiin, kannike, nartsiss, apelsiniõis), kuldne lavendlivee pudel 58 rubla, puudri juustesse sattumise legend, Kadrioru parukad ja Eesti suitsusauna lõhn vastandina.
 
+- [47-ordenid-juveelid-ja-teemantlilled.md](47-ordenid-juveelid-ja-teemantlilled.md) — ordenid ja juveelid: sinine Andrease lint ja punane Katariina lint „Armastuse ja isamaa eest“, 12 + 94 daami, Menšikov ainusa mehena 1727, õuedaamide teemantportree, Pauzié teemantlilled putukaga smaragdist oksal, värviline foolium, 805 teemandiga mantlisõlg, tema punane spinell Katariina kroonis 1762 ausalt, Eesti kuhiksõlg ja helmete kaitseuskumus.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
