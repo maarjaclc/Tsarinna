@@ -20,3 +20,5 @@ Eraldi kaust [elizabeth-petrovna-romanov/](elizabeth-petrovna-romanov/README.md)
 - [2026-12-17-portaal-ja-hea-osa.md](2026-12-17-portaal-ja-hea-osa.md) — Tsarinna portaali ülesehitus ja „hea osa“ allikabaas: common law positiivsed põhimõtted, nimed :maarja ja :hiiekivi, tõlgendus faktist eristatud.
 
 Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md` ja kantakse siia indeksisse.
+
+- Elizabethi artikkel 54: Voltaire ja isa ajalugu (1746 auliige, 1757 tellimus, köited 1759/1763) — vt [elizabeth-petrovna-romanov/54-voltaire-ja-isa-ajalugu.md](elizabeth-petrovna-romanov/54-voltaire-ja-isa-ajalugu.md).

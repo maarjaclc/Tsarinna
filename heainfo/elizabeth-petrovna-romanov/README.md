@@ -106,4 +106,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [53-rahvad-impeeriumis-serblased-kalmukid-bashkiirid.md](53-rahvad-impeeriumis-serblased-kalmukid-bashkiirid.md) — rahvad impeeriumis: Uus-Serbia 1751–1752 ja Horvat, kalmuki ratsanikud Groß-Jägersdorfis 1757, baškiiride ülestõus 1755–1756 ja Batõrša kiri keisrinnale, juutide väljaajamine 1742–1744 ja Riia palve tagasilükkamine ausalt, Eesti peegel.
 
+- [54-voltaire-ja-isa-ajalugu.md](54-voltaire-ja-isa-ajalugu.md) — Voltaire ja isa ajalugu: Peterburi Akadeemia auliige 1746, Šuvalovi tellimus 1757, arhiiv saadeti Ferneysse, esimene köide 1759 hoiti aasta kinni, teine 1763 pärast Jelizaveta surma, Mülleri parandused, Liivimaa ja Tallinna kubermang esimeses peatükis, Katariina kirjavahetus alles 1763 ausalt eristatud.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
