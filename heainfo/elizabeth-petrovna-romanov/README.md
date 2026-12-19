@@ -96,4 +96,6 @@ Kindel fakt, tõenäoline teadmine ja legend/rahvalugu on igas failis selgelt er
 
 - [48-kaardimang-keelud-ja-keisrinna-laud.md](48-kaardimang-keelud-ja-keisrinna-laud.md) — kaardimäng: Peetri keeld 1717, ukaasid 1743/1747, Vorontsovi mängumaja ja Šuvalovi kaotused, Razumovski pank, Katariina pärastlõunad Tšoglokovite juures 1750, ukaas 16.06.1761 (faaro keelatud, kvadrill/pikett lubatud, paleed erandina), „Poti emand“ legendina.
 
+- [49-palverand-jalgsi-ja-tootuse-tee.md](49-palverand-jalgsi-ja-tootuse-tee.md) — palveränd jalgsi: vanaisa Aleksei tava taastamine, 5–10 km päevas, telgid ja ballid vahepeal, samast kohast jätkamine tõotuse pärast, esimene teekond 25.07.–03.08.1742 Mõtištši ja Bratovštšina kaudu, seminar 1742 ja laura tiitli kuupäeva lahknevus, Kiiev 1744 jalgsi risti järel, Vastseliina 1353 Eesti peeglina.
+
 Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantakse siia indeksisse.
