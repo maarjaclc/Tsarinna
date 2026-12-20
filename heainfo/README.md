@@ -48,3 +48,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 66: vili, ait ja magasiait (Šuvalovi kolm viljahoidlat 1754, ukaas 14.02.1761 aasta varu kohta, Eesti magasiait 548 aidaga 1802 peeglina) — vt [elizabeth-petrovna-romanov/66-vili-ait-ja-magasiait.md](elizabeth-petrovna-romanov/66-vili-ait-ja-magasiait.md).
 
 - Elizabethi artikkel 67: tubakas, nuusktoos ja keisrinna portree (keeld 1634, Peetri luba 1697, monopol lõppes 1762, esimene Vene portselan nuusktoosina 1752, portree toosi kaanel, Eesti piip peeglina) — vt [elizabeth-petrovna-romanov/67-tubakas-nuusktoos-ja-keisrinna-portree.md](elizabeth-petrovna-romanov/67-tubakas-nuusktoos-ja-keisrinna-portree.md).
+
+- Elizabethi artikkel 68: siid, samet ja keisrinna tarnijad (Ivkov/Vodilov auaste ja taimemustriline samet, Lazarevid Fryanovo 1735 ainu-tarnijateks, 39→145 manufaktuuri, Eesti pottmüts siidkattega) — vt [elizabeth-petrovna-romanov/68-siid-samet-ja-keisrinna-tarnijad.md](elizabeth-petrovna-romanov/68-siid-samet-ja-keisrinna-tarnijad.md).
