@@ -67,3 +67,4 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 
 - Elizabethi artikkel 76: lubi, lubjaahi ja valge sein (ahi 1000–1300 kraadi, kustutamine kuid, sein kivistub 100–200 aastat, Eestis 304 lubjaahju 1867, Hundikuristiku legend) — vt [elizabeth-petrovna-romanov/76-lubi-lubjaahi-ja-valge-sein.md](elizabeth-petrovna-romanov/76-lubi-lubjaahi-ja-valge-sein.md).
 - Elizabethi artikkel 77: tina, plii ja õnnevalamine (Mäekolleegium 1742, Nertšinski plii, tinapeekrid õukonnas, Eesti õnnevalamine) — vt [elizabeth-petrovna-romanov/77-tina-plii-ja-onnevalamine.md](elizabeth-petrovna-romanov/77-tina-plii-ja-onnevalamine.md).
+- Elizabethi artikkel 78: seep, leheline ja saun (ukaas 21.12.1743, potas monopol kuni 1773, Šuja seebivapp, Eesti leheline ja suitsusaun) — vt [elizabeth-petrovna-romanov/78-seep-leheline-ja-saun.md](elizabeth-petrovna-romanov/78-seep-leheline-ja-saun.md).
