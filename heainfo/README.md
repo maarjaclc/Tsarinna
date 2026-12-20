@@ -32,3 +32,7 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 58: mesilane, mesi ja vaha (Campense 1523, Peetri maksud 1704/1709, vaha 8,50 rubla puud — kallim kui suhkur, baškiiride tarupuud ja tamga, Eesti peremärk ja 1783 keeld, ilmalind) — vt [elizabeth-petrovna-romanov/58-mesilane-mesi-ja-vaha.md](elizabeth-petrovna-romanov/58-mesilane-mesi-ja-vaha.md).
 
 - Elizabethi artikkel 59: paber, kalts ja vesimärk (Goncharov ja ukaas 6.09.1742, kolmandik riigi paberist, Kabineti veskid, Tobolsk 1744, Räpina 1734, Puškini ajakiri samal paberil) — vt [elizabeth-petrovna-romanov/59-paber-kalts-ja-vesimark.md](elizabeth-petrovna-romanov/59-paber-kalts-ja-vesimark.md).
+
+- Elizabethi artikkel 60: klaas, peegel ja värviline mosaiik (karikad portree ja monogrammiga, Vatikani mosaiikportree, Ust-Ruditsa 1753, Eesti peegel 1782/1792) — vt [elizabeth-petrovna-romanov/60-klaas-peegel-ja-varviline-mosaiik.md](elizabeth-petrovna-romanov/60-klaas-peegel-ja-varviline-mosaiik.md).
+
+- Elizabethi artikkel 61: lina, purjeriie ja sits (sisetollid ja sitsi algus 1753, Cozens/Chamberlen Krasnoje Selo, monopol lõppes 1762, 1757 tariif, märg purjeriie, Kihnu sitsijakk ja Narva Parusinka peeglina) — vt [elizabeth-petrovna-romanov/61-lina-purjeriie-ja-sits.md](elizabeth-petrovna-romanov/61-lina-purjeriie-ja-sits.md).
