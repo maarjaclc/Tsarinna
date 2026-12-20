@@ -40,3 +40,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 62: Tokaji vein ja keisrinna kelder (Vene komisjon Tokajis, Erzsébet Pince kelder, kaks Elizabethi 250 aasta vahega, kasakavalve legendina, mõdu peeglina) — vt [elizabeth-petrovna-romanov/62-tokaji-vein-ja-keisrinna-kelder.md](elizabeth-petrovna-romanov/62-tokaji-vein-ja-keisrinna-kelder.md).
 
 - Elizabethi artikkel 63: suhkur, suhkruparter ja Suhkrumägi (Rastrelli lauakujundus, hind 2,50 rubla puud, Marggraf 1747, Tallinna Suhkrumägi 1811 → :maarja mägi) — vt [elizabeth-petrovna-romanov/63-suhkur-suhkruparter-ja-suhkrumagi.md](elizabeth-petrovna-romanov/63-suhkur-suhkruparter-ja-suhkrumagi.md).
+
+- Elizabethi artikkel 64: kohv, tee, šokolaad ja 25 herbergi (ukaas 1745, viis järku 500–100 rubla, kohvipaksu ennustamine 1747 rahvaloona, Narva 1697 ja Tallinn 1702 peeglina) — vt [elizabeth-petrovna-romanov/64-kohv-tee-sokolaad-ja-25-herbergi.md](elizabeth-petrovna-romanov/64-kohv-tee-sokolaad-ja-25-herbergi.md).
