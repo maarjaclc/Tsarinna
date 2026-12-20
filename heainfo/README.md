@@ -60,3 +60,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 72: tõrv, pigi ja kolme tuhande tünni monopol (valmistamine ainult Tšernigov/Starodub/Brjansk, Narõškini rent, 1752 Arhangelsk, Inglismaa laevastiku eluaine, Tõrva linn ja Tõnis tõrvamees) — vt [elizabeth-petrovna-romanov/72-torv-pigi-ja-kolmetuhande-tunni-monopol.md](elizabeth-petrovna-romanov/72-torv-pigi-ja-kolmetuhande-tunni-monopol.md).
 
 - Elizabethi artikkel 73: potas, tuhk ja leheline (monopol kuni 1773, 22 vs 70 kopikat, 700 kg puitu kilo kohta, Piirsalu klaasikoda ja tuhapõletaja, leheline kasetuhast) — vt [elizabeth-petrovna-romanov/73-potas-tuhk-ja-leheline.md](elizabeth-petrovna-romanov/73-potas-tuhk-ja-leheline.md).
+
+- Elizabethi artikkel 74: kanep, köis ja kanepiõli (üle 90% Briti kanepist Venemaalt, 1759 25 000 tonni, laev 50–100 tonni, kaheaastane leotus, Riia sort, Kanepi vald) — vt [elizabeth-petrovna-romanov/74-kanep-kois-ja-kanepioli.md](elizabeth-petrovna-romanov/74-kanep-kois-ja-kanepioli.md).
