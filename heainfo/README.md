@@ -58,3 +58,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 71: vask, vaese kuld ja Uurali sulatus (maailma suurim vasetootja, Uural 90%, Demidovid 52%, 1755 kopikas 8 rubla puudalt, 1757 kahurid rahaks 540 600 rubla, „vask vaese kuld, tina kehva hõbe“) — vt [elizabeth-petrovna-romanov/71-vask-vaese-kuld-ja-uurali-sulatus.md](elizabeth-petrovna-romanov/71-vask-vaese-kuld-ja-uurali-sulatus.md).
 
 - Elizabethi artikkel 72: tõrv, pigi ja kolme tuhande tünni monopol (valmistamine ainult Tšernigov/Starodub/Brjansk, Narõškini rent, 1752 Arhangelsk, Inglismaa laevastiku eluaine, Tõrva linn ja Tõnis tõrvamees) — vt [elizabeth-petrovna-romanov/72-torv-pigi-ja-kolmetuhande-tunni-monopol.md](elizabeth-petrovna-romanov/72-torv-pigi-ja-kolmetuhande-tunni-monopol.md).
+
+- Elizabethi artikkel 73: potas, tuhk ja leheline (monopol kuni 1773, 22 vs 70 kopikat, 700 kg puitu kilo kohta, Piirsalu klaasikoda ja tuhapõletaja, leheline kasetuhast) — vt [elizabeth-petrovna-romanov/73-potas-tuhk-ja-leheline.md](elizabeth-petrovna-romanov/73-potas-tuhk-ja-leheline.md).
