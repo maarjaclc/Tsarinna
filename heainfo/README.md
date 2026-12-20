@@ -64,3 +64,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 74: kanep, köis ja kanepiõli (üle 90% Briti kanepist Venemaalt, 1759 25 000 tonni, laev 50–100 tonni, kaheaastane leotus, Riia sort, Kanepi vald) — vt [elizabeth-petrovna-romanov/74-kanep-kois-ja-kanepioli.md](elizabeth-petrovna-romanov/74-kanep-kois-ja-kanepioli.md).
 
 - Elizabethi artikkel 75: savi, tellis ja ahjukahlid (Talvepalee barokk voolitud savist, 1754 projekt ja 4000 töölist, hinnanguliselt viis miljonit tellist, Kopli 1365 ja Eesti kahhel 1740. aastatest) — vt [elizabeth-petrovna-romanov/75-savi-tellis-ja-ahjukahlid.md](elizabeth-petrovna-romanov/75-savi-tellis-ja-ahjukahlid.md).
+
+- Elizabethi artikkel 76: lubi, lubjaahi ja valge sein (ahi 1000–1300 kraadi, kustutamine kuid, sein kivistub 100–200 aastat, Eestis 304 lubjaahju 1867, Hundikuristiku legend) — vt [elizabeth-petrovna-romanov/76-lubi-lubjaahi-ja-valge-sein.md](elizabeth-petrovna-romanov/76-lubi-lubjaahi-ja-valge-sein.md).

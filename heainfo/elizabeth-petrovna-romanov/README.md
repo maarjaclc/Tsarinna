@@ -151,3 +151,5 @@ Uuring jätkub: uued alateemad lisatakse siia kausta eraldi failidena ja kantaks
 - [74-kanep-kois-ja-kanepioli.md](74-kanep-kois-ja-kanepioli.md) — kanep ja köis: üle 90 protsendi Briti kanepist Venemaalt, 1759. aastal 25 000 tonni ja pool miljonit naela, üks sõjalaev 50–100 tonni iga 1–2 aasta tagant, kaks aastat voolavas vees leotust, Riia kanep parim sort, kanepiõli paastuõlina ja Kanepi valla hõbedane leht peeglina.
 
 - [75-savi-tellis-ja-ahjukahlid.md](75-savi-tellis-ja-ahjukahlid.md) — savi ja tellis: Talvepalee barokk on voolitud savi ja krohv tellise peal, projekt 16.06.1754 ja kõrgus 14→22 meetrit, üle 4000 töölist ühe rublaga kuus, hinnanguliselt viis miljonit tellist, krohv purustatud tellisest ilma šabloonideta, 1837 tuli jättis telliskarkassi, Kopli telliselööv 1365 ja Eesti barokne kahhel 1740. aastatest peeglina.
+
+- [76-lubi-lubjaahi-ja-valge-sein.md](76-lubi-lubjaahi-ja-valge-sein.md) — lubi ja lubjaahi: ahi 1000–1300 kraadi kuni nädal, kivi kaks korda kergem, kustutamine kolm kuud kuni aasta, sein hingab 100–200 aastat tagasi kiviks, Smeaton 1756, Eestis 304 lubjaahju 1867 ja põletamine koormisena, Hundikuristiku Uuslinna legend.
