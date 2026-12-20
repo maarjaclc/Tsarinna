@@ -46,3 +46,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 65: laadad, Makarjev, Irbit ja Tartu saksa laat (1627/1641/1648, Irbit 1643, sisetollid kadusid 1753, 1755 riigi omand ühe allika järgi, Tartu kolm nädalat) — vt [elizabeth-petrovna-romanov/65-laadad-makarjev-irbit-ja-tartu-saksa-laat.md](elizabeth-petrovna-romanov/65-laadad-makarjev-irbit-ja-tartu-saksa-laat.md).
 
 - Elizabethi artikkel 66: vili, ait ja magasiait (Šuvalovi kolm viljahoidlat 1754, ukaas 14.02.1761 aasta varu kohta, Eesti magasiait 548 aidaga 1802 peeglina) — vt [elizabeth-petrovna-romanov/66-vili-ait-ja-magasiait.md](elizabeth-petrovna-romanov/66-vili-ait-ja-magasiait.md).
+
+- Elizabethi artikkel 67: tubakas, nuusktoos ja keisrinna portree (keeld 1634, Peetri luba 1697, monopol lõppes 1762, esimene Vene portselan nuusktoosina 1752, portree toosi kaanel, Eesti piip peeglina) — vt [elizabeth-petrovna-romanov/67-tubakas-nuusktoos-ja-keisrinna-portree.md](elizabeth-petrovna-romanov/67-tubakas-nuusktoos-ja-keisrinna-portree.md).
