@@ -62,3 +62,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 73: potas, tuhk ja leheline (monopol kuni 1773, 22 vs 70 kopikat, 700 kg puitu kilo kohta, Piirsalu klaasikoda ja tuhapõletaja, leheline kasetuhast) — vt [elizabeth-petrovna-romanov/73-potas-tuhk-ja-leheline.md](elizabeth-petrovna-romanov/73-potas-tuhk-ja-leheline.md).
 
 - Elizabethi artikkel 74: kanep, köis ja kanepiõli (üle 90% Briti kanepist Venemaalt, 1759 25 000 tonni, laev 50–100 tonni, kaheaastane leotus, Riia sort, Kanepi vald) — vt [elizabeth-petrovna-romanov/74-kanep-kois-ja-kanepioli.md](elizabeth-petrovna-romanov/74-kanep-kois-ja-kanepioli.md).
+
+- Elizabethi artikkel 75: savi, tellis ja ahjukahlid (Talvepalee barokk voolitud savist, 1754 projekt ja 4000 töölist, hinnanguliselt viis miljonit tellist, Kopli 1365 ja Eesti kahhel 1740. aastatest) — vt [elizabeth-petrovna-romanov/75-savi-tellis-ja-ahjukahlid.md](elizabeth-petrovna-romanov/75-savi-tellis-ja-ahjukahlid.md).
