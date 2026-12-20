@@ -50,3 +50,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 67: tubakas, nuusktoos ja keisrinna portree (keeld 1634, Peetri luba 1697, monopol lõppes 1762, esimene Vene portselan nuusktoosina 1752, portree toosi kaanel, Eesti piip peeglina) — vt [elizabeth-petrovna-romanov/67-tubakas-nuusktoos-ja-keisrinna-portree.md](elizabeth-petrovna-romanov/67-tubakas-nuusktoos-ja-keisrinna-portree.md).
 
 - Elizabethi artikkel 68: siid, samet ja keisrinna tarnijad (Ivkov/Vodilov auaste ja taimemustriline samet, Lazarevid Fryanovo 1735 ainu-tarnijateks, 39→145 manufaktuuri, Eesti pottmüts siidkattega) — vt [elizabeth-petrovna-romanov/68-siid-samet-ja-keisrinna-tarnijad.md](elizabeth-petrovna-romanov/68-siid-samet-ja-keisrinna-tarnijad.md).
+
+- Elizabethi artikkel 69: nahk, juft ja kasetõrv (nimi „paar", kasetõrva saladus, 1713 Peterburi käsk, 1747 kompanii Konstantinoopolisse, „Metta Catharina" 1786, Eesti jahuparkimine) — vt [elizabeth-petrovna-romanov/69-nahk-juft-ja-kasetorv.md](elizabeth-petrovna-romanov/69-nahk-juft-ja-kasetorv.md).
