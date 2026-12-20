@@ -36,3 +36,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 60: klaas, peegel ja värviline mosaiik (karikad portree ja monogrammiga, Vatikani mosaiikportree, Ust-Ruditsa 1753, Eesti peegel 1782/1792) — vt [elizabeth-petrovna-romanov/60-klaas-peegel-ja-varviline-mosaiik.md](elizabeth-petrovna-romanov/60-klaas-peegel-ja-varviline-mosaiik.md).
 
 - Elizabethi artikkel 61: lina, purjeriie ja sits (sisetollid ja sitsi algus 1753, Cozens/Chamberlen Krasnoje Selo, monopol lõppes 1762, 1757 tariif, märg purjeriie, Kihnu sitsijakk ja Narva Parusinka peeglina) — vt [elizabeth-petrovna-romanov/61-lina-purjeriie-ja-sits.md](elizabeth-petrovna-romanov/61-lina-purjeriie-ja-sits.md).
+
+- Elizabethi artikkel 62: Tokaji vein ja keisrinna kelder (Vene komisjon Tokajis, Erzsébet Pince kelder, kaks Elizabethi 250 aasta vahega, kasakavalve legendina, mõdu peeglina) — vt [elizabeth-petrovna-romanov/62-tokaji-vein-ja-keisrinna-kelder.md](elizabeth-petrovna-romanov/62-tokaji-vein-ja-keisrinna-kelder.md).
