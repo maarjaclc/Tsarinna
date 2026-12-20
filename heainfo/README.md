@@ -52,3 +52,5 @@ Uued uuringufailid lisatakse siia kausta nimega kujul `YYYY-MM-DD-HHMM-teema.md`
 - Elizabethi artikkel 68: siid, samet ja keisrinna tarnijad (Ivkov/Vodilov auaste ja taimemustriline samet, Lazarevid Fryanovo 1735 ainu-tarnijateks, 39→145 manufaktuuri, Eesti pottmüts siidkattega) — vt [elizabeth-petrovna-romanov/68-siid-samet-ja-keisrinna-tarnijad.md](elizabeth-petrovna-romanov/68-siid-samet-ja-keisrinna-tarnijad.md).
 
 - Elizabethi artikkel 69: nahk, juft ja kasetõrv (nimi „paar", kasetõrva saladus, 1713 Peterburi käsk, 1747 kompanii Konstantinoopolisse, „Metta Catharina" 1786, Eesti jahuparkimine) — vt [elizabeth-petrovna-romanov/69-nahk-juft-ja-kasetorv.md](elizabeth-petrovna-romanov/69-nahk-juft-ja-kasetorv.md).
+
+- Elizabethi artikkel 70: vill, lammas ja sõdurikalev (lambaid ei lastud riigist välja, isa Sleesia lamburid 1716, mundrid Vene kalevist 1718, Postovalov Voronežis 30 000 rubla kalevit aastas, nekrut kaleviga 100 rubla, 1188/1940 poolkalevit ei vastanud näidisele, Eesti urbepäeva lambapesu ja Joala 1780) — vt [elizabeth-petrovna-romanov/70-vill-lammas-ja-sodurikalev.md](elizabeth-petrovna-romanov/70-vill-lammas-ja-sodurikalev.md).
