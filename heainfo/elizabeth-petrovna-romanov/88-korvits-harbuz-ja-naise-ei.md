@@ -1,4 +1,4 @@
-# Kõrvits, harbuz ja naise „ei“
+# Kõrvits (ukraina keeles harbuz) ja naise „ei“
 
 Elizabeth Petrovna Romanov, valitsusaastad 1741–1761. Eelmine artikkel rääkis kapsast (87) — põlisest, tuhandeaastasest toidust. See artikkel räägib vastupidisest: kõrvitsast, Ameerikast tulnud uustulnukast, kes Jelizaveta ajal alles õppis põhjamaal elama. Ükski allikas ei seo kõrvitsat otseselt Jelizaveta lauga ja portaalis seda välja ei mõelda. Aga kõrvitsal on oma lugu: kloostri seemneost 1646. aastal, soojad lõunapõllud ja tsaari kasvuhooned, hirsipuder kõrvitsaga — ja Ukrainas sai kõrvitsast naise vaikne, sõnadeta „ei“ kosilasele. Suur kuldne mari, millega naine ütles ära nii, et kõik said aru.
 
@@ -13,7 +13,7 @@ Elizabeth Petrovna Romanov, valitsusaastad 1741–1761. Eelmine artikkel rääki
 
 ## Ootamatu, salajane, huvitav
 
-- **Naise vaikne „ei“.** Ukrainas tähendas kõrvits sajandeid üht: „Ei, ma ei abiellu sinuga.“ Kui kosilane koos kosjavanematega naise koju tuli ja vastus oli jaatav, toodi välja tikitud rätik ja peeti pidu; kui eitav, anti mehele sõnatult kõrvits — *harbuz*. Sõnu polnud vaja, kõik said aru. Räägitakse, et mehed käisid kosjas öösel, et keegi ei näeks neid kõrvitsaga koju minemas.
+- **Naise vaikne „ei“.** Ukrainas tähendas kõrvits sajandeid üht: „Ei, ma ei abiellu sinuga.“ Kui kosilane koos kosjavanematega naise koju tuli ja vastus oli jaatav, toodi välja tikitud rätik ja peeti pidu; kui eitav, anti mehele sõnatult kõrvits — ukraina keeles *harbuz* (mitte arbuus: arbuus on teine vili). Sõnu polnud vaja, kõik said aru. Räägitakse, et mehed käisid kosjas öösel, et keegi ei näeks neid kõrvitsaga koju minemas.
 - **Kõrvits jäi keelde.** Kuigi komme on hääbunud, elab väljend edasi: „kõrvitsat andma“ tähendab ukrainlaste kõnes tänini äraütlemist — kellele tahes, ka presidendile. Nii sai aedviljast naise otsuse märk, mida ei saanud vaidlustada ega valesti mõista.
 - **Kaks Elizabethi ja kõrvitsapõld.** Kõrvits on sügise ja saagi sümbol: suur, kuldne, raske vili, mis valmib siis, kui muu aed juba puhkab. Portaali keeles on kõrvitsapõld külluse märk — töö, mis kannab suurt vilja. See on tõlgendus, mitte fakt, ja nii portaalis ka märgitakse.
 - **Seeme kui varandus.** Kõrvitsaseemneid osteti kloostrile juba 1646 — seeme oli kaup ja varandus, mida hoiti ja vahetati. Üks vili annab sadu seemneid: kõrvits on taim, kes ise oma järgmise aasta kaasa pakib.
