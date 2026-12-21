@@ -1,0 +1,59 @@
+# Õun, kuldõunad ja Venuse aed: vili, mida enne püha ei söödud
+
+Elizabeth Petrovna Romanov, valitsusaastad 1741–1761. Õun oli Jelizaveta riigis korraga kolm asja: keisri aia vili, mille puu kasvas Peterhofi Venuse aias ja Tsarskoje Selo muruplatsidel bosketite vahel; rahva püha vili, mida idaslaavlased enne Õuna-Päästja päeva (6./19. august) uue saagina ei söönud, vaid viisid kirikusse õnnistada; ja muinasjutu vili — kuldõun hõbedaste lehtedega puul, mis andis nooruse tagasi ja mida Tulelind öösel tsaari aiast varastas. Üks vili, kolm maailma: õukond, kirikukalender ja muinasjutt.
+
+## Kindlad faktid
+
+- **Venuse aed Peterhofis.** Peterhofi alumises pargis asub Venuse aed — Peeter I viljapuuaed kirsi- ja õunapuudega, mida kaitsesid Marly tiikide kaevamisel saadud muldvall ja kolmemeetrine kivimüür mere tuulte eest. Aed rajati koos Marly lossiga ja valmis 1724. aastal, Jelizaveta lapsepõlves. Kõrval algas Bakchose aed, mida täiendati kogu 18. sajandi jooksul. Jelizaveta jätkas Peterhofis isa tööd pärast enam kui kümnendit kestnud hooletussejätmist: ülemised aiad suurlossi lõunas kujundati tema ajal, aastatel 1745–1755 laiendati lossi ja aedu Rastrelli käe all.
+- **Õunapuud Tsarskoje Selos.** Tsarskoje Selo regulaaraed rajati 1710. aastal Peeter I ajal, Jelizaveta ajal juhtis maastikukujundust Rastrelli ning puude välismaalt ostmist, ümberistutamist ja hooldust aednikemeistrid M. Kandakov ja J. Rehlin. Vana aia laiendatud alal istutati uute alleede äärde sihvakaid pärnasid puukoolist ning bosketite vahel muruplatsidel kasvasid õunapuud; lossi fassaadide ette seati pottides välismaalt tellitud loorberi- ja jugapuid. Varasema, Katariina I aegse aia alumise terrassi bosketid olid istutatud viljapuudega — õuna- ja kirsipuudega — koos karusmarja- ja sõstrapõõsaste ning maasikatega. Jelizaveta andis ka korralduse: „Aeda mitte kedagi lasta ja panna valve" — õunapuude aed oli keisrinna suletud ruum.
+- **Peterburi kliima tegi õuna poolkõvaks viljaks.** 19. sajandi alguse aianduskirjeldus ütleb, et Peterburi ümbruses peeti õuna, pirni, kirssi ja ploomi ainult poolkülmakindlateks viljadeks: need valmisid avamaal harva lauaviljaks kõlblikuks ja neid kasvatati sageli kasvuhoonetes või müüride ääres klaasi all. Õunapuud jäid Peterburi ümbruses üldiselt avamaale katmata, kuid väga karmidel talvedel said nad tugeva pakase käes kahjustada. Moskva ümbruses, kus kliima oli leebem, valmisid kõvemad viljad avamaal paremini. Ukraina õun oli seevastu külluslik ja seda saadeti Moskvasse ülemkihi lauale. Jelizaveta õun tuli seega kahest ilmast: lõuna küllusest ja põhja klaasi alt.
+- **Hollandi ja Saksa viljad isa kaudu.** Hollandi ja Saksa puuviljad toodi Venemaale Hollandi ja Prantsuse aiandusmaitsega koos Peeter Suure ajal; Peterhofi istutamiseks toodi laevatäite kaupa puid — Venemaa sisemaalt jalakaid ja vahtraid, Lääne-Euroopast pööke, pärnasid ja viljapuid. Jelizaveta päris isa aia koos selle viljapuudega ja laiendas seda oma baroki mõõtu.
+- **Õuna-Päästja püha.** Õuna-Päästja (vene *Jablotšnõi Spas*) on slaavlaste rahvakalendri päev 6. (19.) augustil, Issanda Muutmise püha, üks esimesi saagipühasid: rahvausu järgi pöördus loodus sel päeval suvest sügise ja talve poole. Idaslaavlastel lubati alles Õuna-Päästjast alates süüa õunu ja uue saagi viljadest tehtud toite; sel päeval õnnistati õunad kirikus, küpsetati õunapirukaid ja -kooke, kostitati lähedasi ja vaeseid ning saadeti päikeseloojangut põllul lauludega ära. Jelizaveta igal valitsusaastal kordus see augustipäev: keisrinna aedades valmisid õunad samal ajal, kui rahvas viis oma õunad õnnistada.
+
+## Ootamatu, salajane, huvitav
+
+- **Õun, mida ei tohtinud enne püha süüa.** Idaslaavlastel oli uskumus, et teises ilmas jagatakse lastele, kelle vanemad enne Õuna-Päästjat õunu ei söö, kostitusi — nende seas ka paradiisiõunu; aga lastele, kelle vanemad õunu maitsesid, mitte. Seepärast pidasid paljud vanemad, eriti need, kelle lapsed olid surnud, suureks patuks süüa õuna enne teist Päästjat. Naised, kes olid lapsi kaotanud, pidid sel hommikul viima kirikusse mõned õunad, need õnnistada laskma ja surnud laste haudadele panema. Õun oli siin ema ja surnud lapse vahelise sideme vili.
+- **Tüdrukud ja peigmees.** Vene külades ütlesid tüdrukud õuntega paastu lõpetades ja peigmeestele mõeldes: „Mis on soovitud — see on mõeldud! Mis on mõeldud — see täitub! Mis täitub — see ei jää täitumata!" Esimese uue saagi õuna hammustades sooviti soovi. Õun oli nii saagipüha kui ka armastuse ennustamise vili.
+- **Kuldõun ja Tulelind.** Slaavi muinasjuttudes kasvab tsaari aias puu, mis kannab kuldõunu; igal hommikul on üks õun kadunud. Valvurid jäävad magama, noorim poeg Ivan Tsarevitš jääb ärkvele ja näeb varast: Tulelind laskub leegitsevas hiilguses, nopib nokaga õuna ja kaob öötaevasse. Afanasjevi kogutud loos on see tüüp 550. Kuldõun ei ole lihtsalt kollane õun — see helendab pimedas ja selle sööja saab nooreks tagasi.
+- **Nooruse õunad ja eluvesi.** Teises Afanasjevi loos kuuleb vana kuningas, kelle silmanägemine nõrgenes, aiast, kus õunad teevad mehe nooreks ja vesi taastab nägemise. Noorim prints leiab aia, kus seisab õunapuu hõbedaste lehtede ja kuldõuntega ning kaev puu all; ta nopib kolm õuna — mitte ühtki rohkem — ja täidab kannu eluveega. Aeda valvab vägilanna Sineglazka. See on tüüp 551, mille paralleele on otsitud nii Kreeka Hesperiidide aiast kui ka Osseedi Nartide lugudest.
+- **Kolm õuna, mitte rohkem.** Muinasjutu reegel on täpne: võta kolm õuna, mitte ühtki rohkem. Õuna lugu õpetab mõõtu — sama mõõtu, mida nõudis Õuna-Päästja komme: enne püha mitte ühtki, pärast püha jaga kõigiga.
+
+## Rahvalugu ja mütoloogiline jälg
+
+- **Paradiisiõun.** Õuna-Päästja uskumus paradiisiõuntest, mida jagatakse surnud lastele, seob õuna paradiisi aiaga. Rahvas nägi õunapuus puud, mille vili ulatub teise ilma.
+- **Kuldõun kui noorus.** Kuldõunade söömine teeb nooreks, eluvesi taastab nägemise ja elu. Slaavi muinasjutus on õun aja tagasipööramise vili — tsaar, kelle aias kuldõunad kasvavad, ei valitse ainult maad, vaid ka aega, kuni Tulelind õuna varastab.
+- **Eesti õun on vanim puuvili.** Õun oli ainus puuvili, mida muistsed eestlased tundsid juba enne sakslaste sissetungi 13. sajandil. Metsõunapuu on Eesti loodusliku floora puuliik, omane läänesaartele — Saaremaale, Lõuna-Hiiumaale ja Muhumaale. Harju-Jaani kihelkonnas Perilas esinenud küla nimi Aunapo (õunapuu) on märgitud Taani Hindamisraamatusse 1241. aastal. Eesti rahvalauludes on õunapuu õue puu: „Meie õues õunapuu" ja „Kelle õues õunapuu?" on regilaulude pealkirjad.
+
+## Eesti peegel
+
+- **Mõisaaia õunapuud.** Eestis on teateid viljapuude kasvatamisest 16. sajandist Saare, Kudina ja Rääbise mõisas; järgmisel sajandil oli Kolga mõisas 418 kirsipuu kõrval 72 õuna- ja 5 pirnipuud ning Läänemaal Pühalepa mõisas 147 noort ja vana õunapuud. Jelizaveta ajal kasvasid õunapuud Eesti mõisaaedades samamoodi nagu Tsarskoje Selo bosketites — korrastatud aia osana.
+- **Eesti oma sordid sündisid Jelizaveta sajandil.** Kohaliku sordiaretuse algust tähistab 18. sajand, kuhu ulatuvad sortide 'Tallinna pirnõun' ja 'Suislepp' saamislood; 'Liivi sibulõuna' ja 'Valge klaarõuna' aretuslugu seostatakse rohkem Lätimaaga, kuigi 'Valge klaarõuna' ühes prantsuskeelses nimevariandis esineb Tallinna tolleaegne nimi Reval. Hupel kirjeldas 1777. aastal siinseid ilusaid klaare õunu, mis täisküpselt on läbini mahlased. Aedõunapuu sordid, mida Eestis kasvatati, olid kõik sisse toodud — oma sordid sündisid alles Jelizaveta sajandil.
+- **Metsõun ja siga.** Muhu kohta on 18. sajandist teada, et metsõunu kasutati just sigade söötmiseks. August Kitzbergi lapsepõlves 1860ndail lasti metsõunapuu kibe-mõrudad viljad talvel aidas kivikõvaks külmuda; kui nad sulasid, olid nad magusat vett täis, mis maitses nagu magushapu vein. Eesti metsõun oli talve vili — külm tegi kibeda magusaks.
+- **Õunapuu aasta puu.** Õunapuu oli Eestis 2012. aastal aasta puu. Aed-õunapuu on Eestis levinuim ja kõige külmakindlam viljapuu; kloostrite juures kasvatati õunapuid juba keskajal, sealt levisid sordid mõisa- ja taluaedadesse ning 17. sajandist on teada juba umbes 60 sorti.
+
+## Aus varjukülg
+
+Õunalugu ei ole ainult kuld ja püha. Õuna-Päästja komme, et enne püha õuna söömine jätab surnud lapse teises ilmas paradiisiõunata, pani leinavale emale süükoorma: tema hammustus võis lapsele teises ilmas kahju teha. See on rahvausk, mitte kiriku õpetus, ja portaalis tuleb see esitada uskumusena, mitte tõena. Peterhofi ja Tsarskoje Selo õunapuud kasvasid aedades, kuhu rahvas ei pääsenud — Jelizaveta ise käskis aeda mitte kedagi lasta ja valve panna; keisrinna õun ja talupoja õun olid sama vili kahes suletud maailmas. Peterburi õun oli poolkõva vili, mis vajas klaasi ja müüri, Ukraina õun saadeti Moskvasse ülemkihile — õuna küllus ei olnud kõigile ühesugune. Ja ausalt: ühtki kindlat teadet Jelizaveta enda õunalembusest allikatest ei leitud — portaalis kuulub õun tema aedade, augustipüha ja muinasjuttude juurde, mitte keisrinna isikliku laua juurde. Kuldõunad ja nooruse õunad on muinasjutt, mitte ajalugu.
+
+## Kuidas portaalis kasutada
+
+- **Kolme maailma kaart:** Venuse aed Peterhofis ja Tsarskoje Selo bosketid, Õuna-Päästja 6./19. august, kuldõun ja Tulelind — üks vili, kolm maailma.
+- **Õun, mida ei söödud:** Õuna-Päästja komme, paradiisiõunad surnud lastele ja ema õun haual — uskumusena, ausalt nimetatuna.
+- **Kolm õuna, mitte rohkem:** nooruse õunad, eluvesi ja vägilanna Sineglazka aed; mõõdu reegel muinasjutus ja pühas.
+- **Poolkõva vili:** Peterburi klaas ja müür, Ukraina küllus Moskvasse, karm talv õunapuudele.
+- **Eesti peegel:** vanim puuvili, Aunapo küla 1241, Kolga 72 õunapuud, 'Tallinna pirnõun' ja 'Suislepp' 18. sajandil, metsõun külmas magusaks.
+
+## Allikad
+
+- Peterhofi Venuse aed: Peetri viljapuuaed kirsi- ja õunapuudega, muldvall ja kivimüür, valmis 1724; Jelizaveta jätkas isa tööd, ülemised aiad tema ajal: http://www.saint-petersburg.com/peterhof/peterhof-park-and-gardens/
+- Peterhofi laiendamine Jelizaveta ajal 1745–1755 Rastrelli käe all: https://www.eghn.org/en/peterhof-st-petersburg/
+- Tsarskoje Selo park: regulaaraed Katariina I ja Jelizaveta ajal, Rastrelli, Kandakov ja Rehlin, õunapuud muruplatsidel bosketite vahel, Jelizaveta käsk aeda mitte kedagi lasta: https://info.wikireading.ru/281764
+- Tsarskoje Selo varasem aed: alumise terrassi bosketid õuna- ja kirsipuude, karusmarja, sõstra ja maasikaga: https://olymp.in/en/news/1-5-regulyarnye-sady-rossii-regulyarnye-sady-g-pushkina/681
+- Peterburi õun poolkõva viljana, klaas ja müür, Ukraina õun Moskvasse, Hollandi ja Saksa viljad Peetri ajal: https://www.gardenvisit.com/book/history_of_garden_design_and_gardening/chapter_3_european_gardens_(500ad-1850)/russian_horticulture_gardens
+- Õuna-Päästja: 6. (19.) august, enne püha õunu ei söödud, õnnistamine, paradiisiõunad surnud lastele, tüdrukute soov, päikeseloojangu ärasaatmine: https://ru.wikipedia.org/wiki/Яблочный_Спас
+- Kuldõunad ja Tulelind, Afanasjevi tüüp 550: https://www.darkslaviclore.com/myths/golden-apples
+- Nooruse õunad ja eluvesi, Afanasjevi tüüp 551, Sineglazka, kolm õuna: https://en.wikipedia.org/wiki/The_Bold_Knight,_the_Apples_of_Youth,_and_the_Water_of_Life
+- Nooruse õunte muinasjutu tekst: hõbedaste lehtede ja kuldõuntega puu, kaev puu all: https://spellbinders.org/the-apples-of-youth-and-living-water/?utm_source=rss&utm_medium=rss&utm_campaign=the-apples-of-youth-and-living-water
+- Eesti õunasordid: vanim puuvili, metsõunapuu saartel, Aunapo 1241, Kolga 72 õunapuud, Pühalepa 147, 'Tallinna pirnõun' ja 'Suislepp' 18. sajandil, Hupel 1777, Muhu metsõunad sigadele: https://agrt.emu.ee/pdf/1995_4_kask.pdf
+- Õunapuu Eestis: kloostrid keskajal, umbes 60 sorti 17. sajandil, levinuim ja külmakindlaim viljapuu: https://et.wikipedia.org/wiki/%C3%95unapuu
+- Õunapuu aasta puu 2012, metsõunapuu pärismaine liik: https://et.wikipedia.org/wiki/%C3%95unapuu_(perekond)
