@@ -1,0 +1,58 @@
+# Maasikas, spioon ja ananassi lõhn: mari, mis sündis Jelizaveta valitsusajal
+
+Elizabeth Petrovna Romanov, valitsusaastad 1741–1761. See on uuringu sajas artikkel ja teema on valitud selle järgi: tänapäeva aedmaasikas — suur punane mari, mida iga laps tunneb — sündis täpselt Jelizaveta valitsusajal. 1750. aastatel ristusid Bretagne'i aedades kaks Ameerika liiki, mis looduses kunagi ei kohtu: Tšiili maasikas Vaikse ookeani rannikult ja virgiinia maasikas Põhja-Ameerika idast. Nende laps sai nime ananassi lõhna järgi — *Fragaria × ananassa*. Kui Jelizaveta Peterburis valitses, sündis Prantsusmaal mari, mis vallutas hiljem kogu maailma, ka Eesti aiad. Aga ausalt: Jelizaveta ise seda marja vaevalt maitses — tema Venemaal oli maasikas veel metsmaasikas ja muskusmaasikas ehk „klubnika", ja suur aedmaasikas jõudis Venemaale alles 19. sajandil. Sada artiklit, üks mari: see on lugu sellest, kuidas keisrinna sajand sünnitas vilja, mida keisrinna ise ei tundnud.
+
+## Kindlad faktid
+
+- **Aedmaasikas sündis 1750. aastatel Bretagne'is.** Tänapäeva aedmaasikas (*Fragaria × ananassa*) on ristand: virgiinia maasikas (*F. virginiana*) Põhja-Ameerika idast ja tšiili maasikas (*F. chiloensis*) Tšiilist. Virgiinia maasikas jõudis Euroopasse 17. sajandi alguses; tšiili maasika tõi 1714. aastal Prantsuse insener ja luuraja Amédée-François Frézier, kes oli Tšiilis Hispaania kindlustusi uurimas. Kaks liiki, mis looduses elavad tuhandete kilomeetrite kaugusel, kohtusid ainult inimese aias.
+- **Tšiili mari ei kandnud algul vilja.** Frézier' toodud taimed kasvasid Euroopas jõudsalt, aga marju ei andnud: Bretagne'i aednikud märkasid 1750. aastatel, et taimedel on ainult emased õied. Nad istutasid kõrvale teisi maasikaid tolmeldamiseks ja tšiili taimed hakkasid rikkalikult kandma. Samas aias sündis ristand — juhuslikult, aednike silme all, aga keegi ei teadnud veel, mis täpselt juhtus.
+- **1759: „ananassmaasikas" Chelseas, Jelizaveta eluajal.** Philip Miller kirjeldas 1759. aastal Londoni Chelsea aias „pine strawberry't" ehk ananassmaasikat — see oli juba uus ristand. Nimi *ananassa* tähendab ananassi: 18. sajandi aednikke üllatas marja lõhn. Jelizaveta suri 1761. aasta lõpus; kaks aastat enne seda oli uus mari Londonis juba kirjas.
+- **1766: teismeline lahendas mõistatuse.** Versailles' aedades töötanud Antoine Nicolas Duchesne näitas 1766. aastal — viis aastat pärast Jelizaveta surma —, et aedmaasikas on tšiili ja virgiinia maasika ristand. Ta oli siis üheksateistkümneaastane. Tema maasikaraamat sisaldas üht esimestest sugupuudest loodusteaduses: mari sai perekonna ja ajaloo.
+- **Enne ristandit oli Euroopa maasikas väike.** Kuni 17. sajandini korjati Euroopas metsmaasikaid ja istutati metsast toodud taimi aeda; paljundati võsunditega, mis juurdusid maapinda. Suur mari oli tundmatu: Jelizaveta sajandi alguse Euroopa maasikas oli sõrmeküüne suurune, lõhnas tugevasti ja kadus suust ühe ampsuga.
+- **Venemaa maasikas oli „klubnika" — muskusmaasikas.** Vene aedades kasvatati 17. sajandist muskusmaasikat (*F. moschata*), mida kutsuti klubnikaks; metsas kasvas metsmaasikas ehk zemljanika — „maapinna mari". Suur aedmaasikas jõudis Venemaale massiliselt alles 19. sajandi lõpus ja päris vana nime endale: rahvas hakkas teda klubnikaks kutsuma, kuigi botaaniliselt on ta zemljanika. Teine nimi oli „viktoria" — ühe varase sordi järgi; külades öeldi: „Klubnika on põllul, aias on viktoria."
+- **Peeter I käsk 1703: klubnika juured Azovisse.** Jelizaveta isa Peeter I andis 1703. aastal käsu: Izmailovo külast saata sügisel Azovisse „kõiksugu juuri, eriti klubnika omi, ja kaks aednikku, et neid paljundada". See on üks varasemaid riiklikke maasikateateid Venemaal — isa käskis marja riigi lõunapiirile istutada, tütar valitses ajal, mil maailma uus mari sündis, aga tema riiki see veel ei jõudnud.
+- **Aleksei Mihhailovitš ja aednik Trifon — pärimus.** Ühe loo järgi kostitas Izmailovo aednik Trifon 1678. aasta suvel väikest Peeter Aleksejevitšit suure magusa maasikaga ja tsaar käskis marja edaspidi tsaari lauale tuua. See on hilisem jutustus, mitte dokumenteeritud fakt — portaalis märkida pärimuseks. Izmailovo aed ise oli aga tõeline: sama aed, kust tuli ka ploom (artikkel 99).
+
+## Ootamatu, salajane, huvitav
+
+- **Spioon tõi marja.** Frézier ei olnud aednik, vaid sõjaväeinsener, kes saadeti Tšiilisse Hispaania sadamaid ja kindlustusi salaja kaardistama. Tagasi tõi ta kaasa tšiili maasika taimed — kohalike rahvaste kasvatatud suure marja. Luuremissiooni kõrvalsaadus muutus maailma kõige armastatumaks marjaks. Portaali jaoks ilus niit: Jelizaveta sajandi saladiplomaatia (artikkel 11, Chevalier d'Éon) ja maasika lugu on sama sajandi kaks poolt — spioonid liigutasid nii kirju kui taimi.
+- **„Kuninganna Elizabeth" maasikas ei ole Jelizaveta.** Tänapäeval müüakse sorte „Koroleva Elizaveta" ja „Elizaveta 2" — need on 1990. aastate lõpu Inglismaa aretused, nimetatud Elizabeth II järgi, mitte Jelizaveta Petrovna järgi. Portaalis tuleb see ausalt välja öelda, et keegi ei arvaks, et sort on keisrinna oma. Nimi on kokkusattumus — aga näitab, kuidas kuninganna nimi marjale ikka külge jääb, nagu renklodile (artikkel 99).
+- **Mari, mis ei ole mari.** Maasika punane „mari" ei ole botaaniliselt vili, vaid paisunud õiepõhi; päris viljad on pinnal olevad väikesed pähklikesed. Jelizaveta sajandi aednikud seda ei teadnud, Duchesne hakkas asja selgitama. Portaalis tasub seda näidata lihtsalt: sööme õiepõhja, seemned on peal.
+- **Suvetsaarinnaks kutsuti teda hiljem.** Vene ajakirjandus on maasikat nimetanud „suve tsaarinnaks" (*tsaritsa leta*) — luuletajate antud tiitel, mitte Jelizaveta ajastu nimi. Aga portaali jaoks sobib see pealkirjaks, kui ausalt öelda, et tiitel on hilisem.
+
+## Rahvalugu ja mütoloogiline jälg
+
+- **Maasikas kui armastuse ja puhtuse märk.** Euroopa keskaegses kunstis maaliti maasikat Neitsi Maarja ja paradiisiaia juurde: valge õis tähendas puhtust, punane mari õiglust ja armastust. Kolmetine leht seostus kolmainsusega. Jelizaveta sajandi õukonnas, kus barokkmaali iga lill tähendas midagi (artikkel 29), oli maasikas pildikeeles tuttav märk — isegi kui suur mari veel tundmatu oli.
+- **Metsmaasika lõhn kui nimi.** Ladina *Fragaria* tuleb sõnast *fragare* — lõhnama. Eesti keeles on maasikas „maa" mari: kasvab maapinnal, peidab end lehtede alla. Kaks nime, kaks tähelepanekut: lõunapoolne rahvas märkas lõhna, põhjapoolne kohta. Portaalis kõrvuti näidata.
+
+## Eesti peegel
+
+- **Esimesed marjad kõrre peal.** Eesti vanarahva marjandusest: kõige esimesed marjad, mida metsast korjati, olid maasikad. Kui marju oli veel vähe, lükkisid lapsed need kõrre peale nagu helmed — rukkipõllu peenardelt korjatud marju kutsuti rukkiõie-maasikateks. Kui marju sai rohkem, läksid küla tüdrukud pühapäeval rühmas marjule; poisid tegid neile kasetohust torbikud marjade jaoks. See on Jelizaveta sajandi Eesti suvi: mari, kõrred ja kasetohust nõu.
+- **Vaesed müüsid mõisale.** Maasikaid korjati ka teenimise mõttes: müüa sai lähima mõisa sakstele või kiriku juures kaupmehe emandale. Vanasti ei saadud raha, hea kui mõisaproua andis tüki leiba või saia. Üks jutustaja meenutab, kuidas ta lapsena õega Puhatu mõisa maasikaid viis ja vanaproua andis vastu sitsiriide tüki. Puhatu on Jõhvi lähedal — sama maa, kus :maarja :hiiekivi elab. Mari rändas vaese lapse käest mõisaproua lauale; hind oli riidetükk.
+- **Raiesmiku kolm suve.** Maasikad kasvavad kõige rohkem raiesmikus: esimesel suvel pärast metsa maharaiumist marju peaaegu pole, teisel on juba palju, kolmandal „maa punetab maasikatest", siis jääb neid aast-aastalt vähemaks. Mõisa metsades, kust talvel ehituspuud võeti, oli seepärast alati maasikaid leida. Mari järgnes kirvele — metsa langetamine sünnitas marjamaa.
+- **Muulukas ja kõrge maasikas.** Eestis kasvab pärismaisena kaks maasikaliiki: metsmaasikas kõikjal ja muulukas (*F. viridis*) rohkem Põhja- ja Lääne-Eestis — väike, rohekasvalge, hapukas mari, mida venelased kutsuvad polunitsaks ja mis on üks „klubnika" nime kandjaid. Kolmas liik, kõrge maasikas (*F. moschata*) — sama muskusmaasikas, mida Vene aedades klubnikaks kutsuti — on Eestis naturaliseerunud mõisaaedadest. Nii et Jelizaveta Venemaa aiamari kasvab Eestis tänini metsistunult, enamik inimesi teda ei tunne.
+- **Maasikarõuged.** Mõni inimene ei kannata maasikaid: ihule tulevad rõugete sarnased vistrad, mis sügelevad ja ise ära kaovad — rahvas kutsus neid maasikarõugeteks. Mari, mis ühele on suve rõõm, on teisele keelu all. Ausalt ja lühidalt, ilma pikema seletuseta.
+
+## Aus varjukülg
+
+Maasika lugu ei ole ainult magus. Frézier' taimed tulid Tšiili põlisrahvaste aedadest — rahvaste, kelle maad Hispaania koloonia surus; mari rändas Euroopasse luuraja pagasis, ilma et selle kasvatajad oleksid midagi saanud. Bretagne'i ristand sündis aednike tööst, kelle nimesid ei teata; kuulsaks said Miller ja Duchesne. Venemaal oli maasikas tsaari aia ja mõisa laua mari: Peeter käskis juured Azovisse viia nagu sõjaväevarustust. Eestis korjasid marju lapsed ja vaesed naised, müüsid mõisale leiva või riidetüki eest ja sõid ise seda, mis üle jäi. Ja ausalt: ühtki kindlat teadet Jelizaveta enda maasikalembusest allikatest ei leitud; aedmaasikas sündis tema valitsusajal, aga mitte tema riigis ega tema laual. „Kuninganna Elizabeth" sort on Elizabeth II, mitte tema. Trifoni ja väikese Peetri lugu on pärimus. Suvetsaarinnaks kutsuti marja hiljem. Need piirid teevad loo tugevamaks, mitte nõrgemaks: sajas artikkel ei pea midagi ilustama.
+
+## Kuidas portaalis kasutada
+
+- **Mari sündis keisrinna ajal:** Bretagne 1750. aastad, tšiili × virgiinia, Miller 1759 Chelseas, Duchesne 1766 Versailles's üheksateistkümneselt — ajajoon Jelizaveta valitsusaastate kõrval.
+- **Spioon ja taim:** Frézier 1714, luuremissioon Tšiilis, emased õied ja aednike lahendus — saladiplomaatia artikli kõrvale.
+- **Klubnika segadus:** muskusmaasikas 17. sajandist, Peetri käsk 1703 Azovisse, aedmaasikas alles 19. sajandil ja päris nime, viktoria külades — nimede lugu nagu renklodil.
+- **Eesti peegel:** esimesed marjad kõrrel, kasetohu torbikud, Puhatu mõisa riidetükk, raiesmiku kolm suve, muulukas ja metsistunud kõrge maasikas, maasikarõuged.
+- **Aus silt:** „Koroleva Elizaveta" on Elizabeth II sort, mitte Jelizaveta oma; Trifoni lugu pärimusena; suvetsaarinnaks kutsuti hiljem.
+
+## Allikad
+
+- Aedmaasikas Bretagne'is 1750. aastatel, Frézier 1714 Tšiilist, emased õied, Miller 1759 Chelsea, Duchesne 1766 Versailles: https://en.wikipedia.org/wiki/Strawberries
+- Ristandi sugupuu, 8851 isendit, Duchesne'i puu, Bretagne ja Versailles: https://academic.oup.com/g3journal/article/11/3/jkab015/6117203
+- Virgiinia maasikas 1600. aastate alguses, Frézier luurajana, Bretagne 1750, Miller Chelsea aias 1740. aastatel: https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/ef/Fragaria
+- Klubnika ja zemljanika nimed, muskusmaasikas Vene aedades 17. sajandist, aedmaasikas 19. sajandi lõpus, viktoria: https://sakurakrsk.ru/yagody/klubnika-elizaveta-remontantnaya.html
+- Izmailovo aed, aednik Trifon 1678 pärimusena, 18. sajandi levik Venemaal: https://www.gastronom.ru/product/zemljanika-1425
+- Peeter I käsk 1703 klubnika juured Azovisse, „suve tsaarinna": https://spbvedomosti.ru/news/country_and_world/tsaritsa_leta_kak_v_lenoblasti_vyrashchivayut_klubniku/?amp=y
+- Eesti marjandus: esimesed marjad kõrrel, rukkiõie-maasikad, kasetohu torbikud, Puhatu mõis, raiesmiku kolm suve, maasikarõuged: https://www.folklore.ee/rl/pubte/ee/eluolu/elu2/12.html
+- Metsmaasikas Eestis, muulukas, kõrge maasikas naturaliseerununa, koguvili õiepõhjast: https://et.wikipedia.org/wiki/Metsmaasikas
+- Maasika perekond, liigid Eestis, kultuur 15.–16. sajandist: https://et.wikipedia.org/wiki/Maasikas
