@@ -43,3 +43,18 @@ Eesti tõlge: „Puhas allikas! Ilusam kõigist lilledest, armsam mulle kõigist
 
 - https://ru.wikisource.org/wiki/%D0%95%D0%BB%D0%B8%D1%81%D0%B0%D0%B2%D0%B5%D1%82%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BD%D0%B0
 - https://zolotajarucka.squarespace.com/zolotajarucka/2017/11/007.1-empress-elizaveta-petrovna.html
+
+## Temale kirjutatud luuletused
+
+:maarja :hiiekivi valis 2026-12-22 öösel: „Pane portaali ka temale kirjutatud luuletused“. Portaali Muusika tabis on nüüd kaheksa kaarti, iga juures autor ja aasta:
+
+1. Vassili Trediakovski, kroonimisoode, 25.04.1742 — „О! Матерь отчества российска…“ Allikas: https://rvb.ru/18vek/trediakovsky/01text/01versus/04varia/088.htm
+2. Mihhail Lomonossov, oode saabumisele Moskvast Peterburi pärast kroonimist, 1742 — „Какой приятной зефир веет…“ Allikas: https://ollam.ru/classic/rus/lomonosov-mihail/oda-na-pribytie-imperatricy-elisavety-petrovny-iz-moskvy-v
+3. Aleksandr Sumarokov, oode 25. novembrile 1743 — „Оставим брани и победы…“ Allikas: https://rvb.ru/18vek/sumarokov/01text/01versus/01odes/004.htm
+4. Mihhail Lomonossov, sünnipäevaoode 1746 — „В сей день, блаженная Россия…“ Allikas: https://rvb.ru/18vek/lomonosov/01text/01text/01ody_t/009.htm
+5. Mihhail Lomonossov, troonileasumise oode 1747 — „Царей и царств земных отрада…“ Allikas: https://rvb.ru/18vek/lomonosov/01text/01text/01ody_t/010.htm
+6. Aleksandr Sumarokov, sünnipäevaoode 18.12.1755 — „Благословенны наши лета…“ Allikas: https://rvb.ru/18vek/sumarokov/01text/01versus/01odes/005.htm
+7. Mihhail Lomonossov, oode 25.11.1761, valitsuse 20 aastat — „Владеешь нами двадцать лет…“ Allikas: https://rvb.ru/18vek/lomonosov/01text/01text/01ody_t/017.htm
+8. Aleksandr Sumarokov, matuseoode 1762 — „Россы! се ЕЛИСАВЕТА…“ ja „О Цари! творите милость; есть над вами Судия!“ Allikas: https://history.niv.ru/lit/text/108/176794/Sumarokov/oda-na-pogrebenie.htm
+
+Need ei ole Jelizaveta omad, need on temale kirjutatud. Kogu võib kasvada, kui materjali lisandub.
