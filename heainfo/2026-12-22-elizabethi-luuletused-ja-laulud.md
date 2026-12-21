@@ -58,3 +58,11 @@ Eesti tõlge: „Puhas allikas! Ilusam kõigist lilledest, armsam mulle kõigist
 8. Aleksandr Sumarokov, matuseoode 1762 — „Россы! се ЕЛИСАВЕТА…“ ja „О Цари! творите милость; есть над вами Судия!“ Allikas: https://history.niv.ru/lit/text/108/176794/Sumarokov/oda-na-pogrebenie.htm
 
 Need ei ole Jelizaveta omad, need on temale kirjutatud. Kogu võib kasvada, kui materjali lisandub.
+
+## „Puhas allikas“ eestikeelse lauluna
+
+:maarja :hiiekivi valis 2026-12-22 öösel: „Pane laul portaali muusikaossa“. Suno kaks versiooni portaali Muusika tabis suurte kuldsete nuppudega:
+- 1. versioon 2:20 https://suno.com/song/f5976d6c-2426-404f-9028-16c7b63f651c
+- 2. versioon 2:14 https://suno.com/song/6d1c1e07-2a34-4293-93a4-4a03e5ca6fb9
+
+Sõnad: „Puhas allikas, ilusam lilledest, / armsam mulle kõigist aasadest, / õnnelikum salust, mäest ja orust, / vaikselt voolad üle liiva sa. / Voolake nüüd vaiksemalt, puhtad nired, / ärge peske jälgi silmist mu, / peske maha ainult minu igatsus, / peske maha ainult igatsus.“ Originaali autorlus on pärimus.
