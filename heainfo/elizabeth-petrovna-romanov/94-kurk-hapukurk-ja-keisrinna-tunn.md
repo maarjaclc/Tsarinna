@@ -1,0 +1,65 @@
+# Kurk, hapukurk ja keisrinna tünn: toores vili, mis vallutas õukonnad
+
+Elizabeth Petrovna Romanov, valitsusaastad 1741–1761. Kurk on ainus vili, mille nimi ütleb otse välja, et ta süüakse toorelt ja valmimata: vene *ogurets* tuleb kreeka sõnast *agouros* — „ebaküps, toores“. Erinevalt arbuusist ja melonist, mis on head küpsena, on kurk hea ainult seni, kuni ta on roheline ja krõmpsuv. Jelizaveta riigis tehti sellest lühikese suve viljast talvine varandus: soolatud kurk tünnis, selle soolvesi supis ja krõmps, mis jõudis hiljem keisrinnade lauale. Ausalt tuleb kohe öelda: kuulsa Nižõni kurgi keisrinna-lugu ei kuulu Jelizavetale, vaid tema järglasele Katariina II-le 1787. aastal — ja 2004. aastal jõudis sama kurk veel ühe Elizabethi, Briti kuninganna Elizabeth II lauale. Üks kurk, kolm keisrinnade ajastut.
+
+## Kindlad faktid
+
+- **Nimi tähendab „toorest“.** Vene *ogurets* (varasem *ogur*) laenati kreeklastelt; kreeka *agouros* seostub sõnaga *aoros* — „ebaküps, valmimata“. Kurki hinnatakse ainult seni, kuni ta pole kollaseks läinud ega lõplikult küpsenud: teda süüaksegi „ebaküpsena“. Eesti sõna *kurk* tuli tõenäoliselt samast idapoolsest suunast: kurgi venekeelne nimi sarnaneb kõigi põhjamaade keelte omaga.
+- **Vana vili, pikk tee.** Kurk pärineb Indiast, kus teda kasvatati juba rohkem kui 5000 aastat tagasi; Egiptuses vähemalt 4000 aasta eest. Sealt levis ta Vahemere maadesse, kus kreeklased ja roomlased teda viljelesid, ja keskajal slaavlaste aladele. Slaavlased olid ühed esimesed Euroopa rahvad, kes kurki aktiivselt köögiviljana kasvatasid, samal ajal kui Lääne-Euroopas jäi ta pikaks ajaks delikatessiks. Kesk- ja Põhja-Euroopasse jõudis kurgikasvatus slaavlaste kaudu alles 17. sajandi lõpul — sellest ajast pärinevad ka esimesed kirjalikud viited kurgi kasvatamise kohta Eesti aladel.
+- **Soolamine on vana talvevaru.** Slaavlased hapendasid kapsast ja soolasid kurke juba 12. sajandil, ammu enne ühtset Venemaad. Klassikaline viis ei kasuta äädikat: kurk läheb soolvette ja hapneb ise, piimhappebakterite tööga. Kurke laoti tünni tilli, küüslaugu ning tamme-, kirsi- või sõstralehtedega, mis annavad maitset ja krõmpsu; peale pandi raskus, et kurk ei tõuseks. Tünne hoiti keldrites, aias kaevatud aukudes ja isegi jõe jää all — Moskva jõe silla juures Kremli lähedal olid 20. sajandi alguses kaupmeestel oma sillad, mille külge seotud tünnid tõmmati vajadusel poodi välja.
+- **Soolvesi oli omaette toit.** Kurgisoolveest (*rassol*) tehti suppe juba hiljemalt 15. sajandil. Tsaari köögi üleskirjutustes seisab *kalja* kohta: „Kurgisoolveega kaljale kana kõrvale pane kümme kurki“ — sidrunisoolveega versioonile piisas ühest sidrunist. *Rassolnik* ehk soolveesupp ilmub kokaraamatutes 18. sajandi keskpaigast, seega Jelizaveta valitsuse ajal, kuigi tänapäevase kujuni jõudis ta alles 19. sajandil. Kurgisoolvesi asendas supis sidrunit ja äädikat — hapu maitse tuli tünnist.
+- **Nižõni kreeklased.** Ukraina Nižõni linnas (Tšernigivi oblast) asusid 17. sajandi keskel kreeka kaupmehed. Hetman Bohdan Hmelnõtskõi andis neile 5. mai 1657. aasta universaaliga omavalitsuse ja vabastas nad maksudest ja riigikohustustest. Pärimuse järgi tõid kreeklased Kreekast kaasa miniatuursete kurkide seemned, mida Ukrainas varem ei tuntud, kasvatasid neid Osteri jõe lammil ja soolasid oma erilise retsepti järgi: puutünnid, idamaade turu vürtsid, kohalik allikavesi ja ühesuurused kurk — ei suured ega väikesed —, et soolumine oleks ühtlane ja krõmps eriline.
+- **Katariina II käsk 1787 — ausalt pärast Jelizavetat.** Potjomkinile maitsesid Nižõni kurgid nii, et ta saatis teise Vene-Türgi sõja ajal nende järele käskjalgu sadade verstade taha Otšakivi alt. 1787. aastal, kui Katariina II reisis läbi Ukraina Krimmi poole, maitses ta Potjomkini ettevalmistatud Nižõni kurke ja andis käsu, öeldes ajaloolise lause: „Edaspidi tuleb Nižõni kurke muutumatult tsaari lauale Peterburi tarnida.“ Jelizaveta ajal olid Nižõni kurgid ja kreeka retsept juba olemas, aga õukonna kuulsus tuli alles tema järglase ajal — portaalis tuleb see ausalt nii öelda.
+- **Sada vagunit ja 56 riiki.** 1850. aastal alustas Nižõni elanik Jaresko äädikakurkide müüki väikestes tünnides; tööstuslikuks muutsid asja 19. sajandi kolmandal veerandil ettevõtjad Goldenbergid. 1897. aastal soolati Nižõnis rekordilised 100 vagunit kurke ja neid veeti Kopenhaagenisse, Berliini, Pariisi, Londonisse ja Stockholmi — 1917. aastaks tarniti toodet 56 riiki. Nõukogude ajal eksportis Nižõni konservikombinaat (alustas 1927) soolatud kurke 70 riiki, aga kodumaal jäi Nižõni kurgipurk ikka defitsiidiks.
+- **Teine Elizabeth.** 2004. aastal saadeti esimene partii Nižõni kurke Briti kuninganna Elizabeth II lauale; kuninglik õukond hindas kvaliteeti ja otsustas neid pidevalt tellida. Nii jõudis kurk, mille kuulsuse algatas Katariina II, lõpuks ka Elizabethi nimelise kuninganna lauale — 243 aastat pärast Jelizaveta surma.
+- **Kurk sai ausamba.** 2005. aasta detsembris püstitati Nižõnis kurgile mälestusmärk, mis oli toonaste teadete järgi esimene köögivilja ausammas Ukrainas: 50 kilogrammi kaaluv rohelisest Itaalia graniidist kurk lamab soolamistünnil, mille alus on kujundatud soolakeldrina.
+
+## Ootamatu, salajane, huvitav
+
+- **Sort, mis kadus ja tuli tagasi.** Nižõni kurki peetakse soolamiseks parimaks: soolamisel ei teki temas tühimikke, vili on 9–13 cm pikk, 90–120 grammi, tumeroheline heledate triipudega ja võib tünnis säilida aastaid maitset kaotamata. Kuid vana sort peaaegu kadus: 1986. aastal hävitas ebajahukaste epifütootia suurema osa istandustest ja sort kuulutati kaotatuks ning eemaldati riiklikust sordiregistrist. Aretajad päästsid ta: Nižõni kurk tagastati registrisse 2016. aastal ja 2021. aastal teatati selle baasil aretatud uuest sordist „Olimp“.
+- **Hõbe mullas, kaltsium vees.** Kohalike uurijate järgi sisaldab Nižõni muld palju hõbeioone ja soolamiseks kasutatud allikavesi kaltsiumi — sellest krõmps. Seepärast ebaõnnestusid katsed teha „päris Nižõni kurke“ mujal, ka Odessas, kuhu kreeklased 1793. aastal kolisid ja oma tänava Nižõni tänavaks nimetasid. Pärimuse järgi kinkisid lahkuvad kreeklased linlastele tänuks külalislahkuse eest oma kurgi seemned ja avasid soolamise saladused — retsepti saladus anti üle nagu pärandus.
+- **Esimene kurk maeti maha.** Rahvakombe järgi külvati kurk salaja, võõra silma eest varjul, ja esimene valminud kurk maeti maasse ohvriks kurgi kaitsejatele Filippile ja Falaleile, et saak oleks rikkalik. Teise versiooni järgi tuli esimene kurk anda naabrile — tingimata mehele —, kes pidi selle ise ära sööma. Kui esimene kurk anti naisele, läks rikkalik saak ainult tema aeda.
+- **Kurgipäevad kalendris.** Rahvakalendris olid kurgi külvi päevad nimedega: 19. mai Iiob-kurgikasvataja („Suur kaste Iiobile — suur saak kurkidele“), 21. mai kevadine Ivan, 27. mai Isidor, 2. juuni Falalei-kurgikasvataja ja 5. juuni Leonti-kurgikasvataja. Külvata tuli siis, kui õunapuu õielehed langevad ja võililled massiliselt õitsevad. Kolmapäeval või reedel külvatud kurkide usuti kibedaks saavat ja soolata tuli noore kuu ajal.
+- **Akila-kurgikasvataja nukk.** Et kurgitünnis hallitust ei tekiks, oli olemas spetsiaalne nukk Akila-kurgikasvataja: tema pea täideti sinepiseemnetega, mistõttu pea oli kehast raskem ja nukk ujus soolvees pea alaspidi — sinep takistas hallituse kasvu. Tünnis valvas korda väike nukk, mitte kaas.
+- **„Nagu kurgike“.** Vene keeles öeldakse terve ja õhetava inimese kohta *kak ogurtšik* — „nagu kurgike“. Vanasõnad: „Mis mees see on, kui nina on nagu kurk?“ ja „Kurkki armastab korda“. Kurgipäeva ja krõmpsu kõrval sai kurk ka tervise võrdkujuks.
+
+## Rahvalugu ja mütoloogiline jälg
+
+- **Tare täis rahvast.** Eesti mõistatus: „Tare täis rahvast, ei ole ust ega akent ees?“ — kurk. Seemned kurgis on nagu rahvas suletud tares: kõik sees, uks puudub. Rahvas nägi kurgis maja, mille elanikud on nähtamatud.
+- **Suvel aias, talvel tünnis.** Vene mõistatus ütleb sama kahes aastaajas: „Suvel aias — värsked, rohelised, talvel tünnis — soolased.“ Kurgi elu oli kahene: lühike roheline suvi ja pikk soolane talv. Jelizaveta riigis, kus värskete kurkide hooaeg oli lühike ja sooje päevi vähe, oli tünn see, mis kurgi ellu jättis.
+- **Naiste öine jooks.** Vanasti kogunesid tüdrukud sügaval öösel kurgipeenardele ja jooksid alasti ümber peenarde, et kurke hädade eest kaitsta. See on rahvalugu ja viljakuskomme, mitte kindel fakt — aga see näitab, et kurk oli naiste aia ja naiste hoole taim, mille saaki valvati ka maagiaga.
+- **Kurk kui teine koht kapsa järel.** Venemaal oli kurk kaua rahva köögivili number kaks kapsa järel — kapsas oli esimene, kurk kohe tema kõrval. Šči ja hapukapsa kõrval seisis laual hapukurk: kaks hapendatud aiasaadust kandsid talve üle.
+
+## Eesti peegel
+
+- **Hiline külaline, kiire kodunemine.** Esimesed kirjalikud viited kurgi kasvatamise kohta Eesti aladel pärinevad 17. sajandi lõpust, Jelizaveta sünni eelõhtust. Kasvatati lühikese viljaga kurke; pikaviljalised sordid tekkisid hiljem. Kasvuhoonekurk sai alguse alles 19. sajandil Inglismaalt.
+- **Hapukurk leiva kõrvale.** 19. sajandil sai hapukurk Eesti talupojale maitsvaks leiva kõrvaseks ja 1920.–1930. aastateks oli hapukurk koos kartulisalati ja marineeritud kõrvitsaga Eestis hästi kodunenud toitude hulgas. See, mis Nižõnis oli keisrinna delikatess, sai Eestis argipäeva leivakõrvaseks.
+- **Mõistatus ja tare.** Eesti mõistatus „Tare täis rahvast, ei ole ust ega akent ees“ teeb kurgist maja — sama kodu, mille tünn talvel keldris valvas. Kurk on Eestis aia ja keldri taim: suvel peenar, talvel purk.
+
+## Aus varjukülg
+
+Kurgilugu ei ole ainult krõmps ja keisrinnad. Nižõni kreeklaste õitseng algas erandiga: 1657. aasta universaal vabastas nad maksudest ja riigikohustustest, mida teised maksid — ühe kogukonna eesõigus oli teiste koorem. Kurgi kasvatamine ja korjamine oli raske käsitsitöö: nõukogude ajal saadeti Nižõni põldudele saaki korjama inimesi käskudega pioneeridest pensionärideni, ja kombinaadi toodang läks ekspordiks 70 riiki, samal ajal kui kodumaal oli purk defitsiit. Sordi peaaegu kadumine 1986. aastal näitas, kui habras on üksainus kuulus sort haiguse ees. Ja ausalt: Jelizaveta enda laual Nižõni kurgi kuulsust veel ei olnud — see tuli Katariina II käsuga 1787. aastal, 26 aastat pärast Jelizaveta surma. Portaalis ei omistata Jelizavetale teise keisrinna käsku; tema ajastusse kuulub kurk kui rahva talvevaru, soolvesi supis ja Nižõni kreeklaste vaikne retsept, mis ootas oma keisrinnat.
+
+## Kuidas portaalis kasutada
+
+- **„Toores vili“ kaart:** nimi *agouros* — „ebaküps“ — ja kurk, mis on hea ainult valmimata; Eesti mõistatus tarest ilma ukseta.
+- **Kolme keisrinna kurk:** Jelizaveta ajal rahva tünn ja rassolnik, Katariina II käsk 1787, Elizabeth II laud 2004 — ausalt eristatud, kes mida tegi.
+- **Nižõni lugu:** kreeklased 1657, Osteri lamm, ühesuurused kurk, hõbe mullas ja kaltsium vees, 100 vagunit 1897, ausammas 2005.
+- **Salajane tünn:** esimene kurk maeti maha, külv salaja, Akila-nukk hallituse vastu, kurgipäevad kalendris — rahvaluguna.
+- **Eesti peegel:** esimesed viited 17. sajandi lõpust, hapukurk leiva kõrvale 19. sajandil, kodunenud toit 1920. aastatel.
+
+## Allikad
+
+- Nižõni kurgid: kreeklased ja 1657 universaal, Katariina II 1787 ja käsk, 100 vagunit 1897 ja 56 riiki, Elizabeth II 2004, ausammas 2005, hõbe mullas ja kaltsium vees: https://uk.wikipedia.org/wiki/%D0%9D%D1%96%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D0%BE%D0%B3%D1%96%D1%80%D0%BA%D0%B8
+- Nižõni hapukurgid: kreeka retsept, puutünnid, ühesuurused kurk, Katariina II, ausammas 2005: https://docs.voanews.eu/en-US-LEARN/2024/02/21/01000000-0a00-0242-c154-08dc331c8267.pdf
+- Kurk Ukraina köögis: päritolu, Nižõni eksport, hapendamine ja soolvesi: https://en.etnofood.pp.ua/articles/the-history-of-cucumbers-in-ukrainian-cuisine
+- Nižõni sordi kadumine 1986, registrisse tagastamine 2016, 50 miljonit 1913: https://adcore.ua/en/project/nizhynski-ohirky
+- Soolamise kunst: 12. sajand, tünnid jää all, soolveesupid: https://russianfoodie.com/the-art-of-pickling-and-salting-solenya/
+- Rassolnik ja kalja: kümme kurki, soolvesi 15. sajandist, kokaraamatud 18. sajandil: https://en.wikipedia.org/wiki/Russian_cuisine
+- Kurgikalender ja kombed: esimene kurk maasse, kurgipäevad, noor kuu: https://prazdnichnymir.ru/ogurechnyiy-kalendar-zagovoryi-i-primetyi/
+- Esimene kurk naabrile, Akila-nukk, salajane külv: https://www.novitnosti.com/nepiznane/primety-pro-ogurtsy-kogda-sazhat-i-pochemu-pervyj-zelenets-nuzhno-otdat-sosedu.html
+- Sõna *ogurets* päritolu „ebaküps“, vanasõnad, „nagu kurgike“: https://pedportal.net/attachments/000/672/269/672269.pptx?1427765084
+- Kurgiausammas: 50 kg roheline graniit, tünn ja kelder, 2005: https://www.promoteukraine.org/ukraine-amazes-what-unusual-monuments-do-we-have/
+- Kurk Eestis: esimesed viited 17. sajandi lõpust, päritolu ja levik: https://annaabi.ee/kiudainete-sisaldus-o.html
+- Hapukurk Eestis: leiva kõrvane 19. sajandil, kodunenud 1920.–1930. aastatel: https://annaabi.ee/talupoeg-uusajal-mx188133.html
+- Eesti mõistatus „Tare täis rahvast, ei ole ust ega akent ees“ — kurk: https://www.taskutark.ee/moistatused/
