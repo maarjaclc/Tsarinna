@@ -1,0 +1,53 @@
+# Kookos, Lakshmi vili ja Sina suu: pähkel, mis vaatas vastu
+
+Elizabeth Petrovna Romanov, valitsusaastad 1741–1761. Kookosega ei leitud Elizabethil otsest isiklikku seost — ükski leitud allikas ei ütle, et ta kookost sõi, kinkis või oma kasvuhoones kasvatas. Kuid kookos kuulub täpselt tema sajandi maailma: Linné andis talle teadusliku nime 1753. aastal, Elizabethi valitsuse keskel, ja nimi tuli Portugali meremeeste naljast — kolm tumedat auku koorel vaatasid neile vastu nagu nägu. Indias on sama vili *shriphala*, õnne- ja rikkusejumalanna Lakshmi vili, mida purustatakse iga uue alguse ees. Vaikse ookeani saartel seletab sama kolme auku teine lugu: need on angerja silmad ja suu, ja kes kookosest joob, suudleb Sina angerjat. Portaalis on kookos seega vili, millel on nägu — ja igas kultuuris vaatas see nägu erinevalt vastu.
+
+## Kindlad faktid
+
+- **Üks liik kogu perekonnas.** Kookospalm (*Cocos nucifera*) on palmiliste sugukonnast ja perekonna *Cocos* ainus elav liik. Vili ei ole botaniliselt pähkel, vaid luuvili — nagu ploom või mango, ainult väga suur: väljas sile kest, selle all paks kiuline kookoskiud (*coir*), siis kõva koor ja sees seeme, mille toiduvaru on kahes vormis — noores viljas selge magus kookosvesi, küpses valge viljaliha.
+- **Linné nimi 1753, Elizabethi ajal.** Carl von Linné kirjeldas liigi ametlikult „Species Plantarum“ teises köites 1753. aastal (lehekülg 1188) — Elizabethi valitsuse keskel, nagu paljud selle sarja puud. Perekonnanimi *Cocos* tuleb 16. sajandi portugali sõnast *coco* — „pea“, „kolp“, irvitav nägu või rahvaloo koll (*côca*): kolm tumedat süvendit koorel meenutasid meremeestele kaht silma ja suud. Liiginimi *nucifera* on ladina „pähklit kandev“. Läänes kutsuti vilja enne seda *nux indica* — „India pähkel“, nime kasutas Marco Polo 1280. aastal Sumatral.
+- **Kaks kodustamist, kaks ookeani.** Geneetiline uurimus (Gunn, Baudouin ja Olsen, 2011; 1322 proovi üle maailma) leidis kaks selgelt eristuvat rühma — Vaikse ookeani ja India–Atlandi rühma —, mis viitab kahele iseseisvale kodustamisele: saarte Kagu-Aasias ja India poolsaare lõunaserval. Vaikse ookeani rühmas tekkisid inimese valiku tunnused — madal kasv, isetolmlemine ja ümar, vedelikurikas *niu vai* viljakuju. Kesk-India–Vaikse ookeani piirkond, Lääne-Kagu-Aasia ja Melaneesia vaheline ala, on liigi suurima geneetilise mitmekesisusega ja tõenäoline päritolukeskus.
+- **Kanoetaim, mis kandis rahvaid üle ookeani.** Austroneesia rahvad kodustasid kookose saarte Kagu-Aasias ja viisid selle neoliitikumis merereisidega ida poole Vaikse ookeani saartele ja lääne poole Madagaskarile — austroneesia laienemine umbes 3000–1500 eKr. Kookos oli pikkadel reisidel kaasaskantav toidu- ja veevaru ning paadiehituse materjal. Tuule- ja hoovusmudelid näitavad, et kookos ei saanud Vaikset ookeani omal jõul ületada — levik oli inimese töö. India ja Atlandi ookeani rannikutele viisid kookose hiljem Lõuna-Aasia, araabia ja 16. sajandist Euroopa meremehed; Ameerikasse jõudis India–Atlandi tüüp koloniaalajal, Vaikse ookeani kookos aga ilmselt juba enne Kolumbust austroneesia meremeestega Panama kanti.
+- **„Elupuu“ ja „soovide puu“.** Kookospalmi kasulikkus andis talle nimed: „elupuu“, „taevapuu“, „külluse puu“ ja sanskriti *kalpavriksha* — soovide täitja puu, mis annab kõik eluks vajaliku. Kasutatakse peaaegu kõike: tüvi taladeks, lehed katuseks ja punumiseks, kiud köieks ja mattideks, koor kütteks, vesi joogiks, viljaliha ja õli toiduks. Malai keeles on ta „tuhande kasutusega puu“ (*pokok seribu guna*).
+
+## Tõenäoline teadmine
+
+- **Elizabethi Peterburis oli kookos haruldus, kui üldse.** Tema õukond oli Euroopa hiilgavamaid: telliti üle tuhande pudeli Prantsuse veini korraga ja igal vastuvõtul serveeriti ananassi, kuigi selle hankimine oli raske (vt artikkel 114). Kookos oli Euroopas 18. sajandil tuntud pigem rariteedina ja meremeeste toiduna kui õukonnaviljana; otsest tõendit Elizabethi laua või kasvuhoone kohta ei leitud. Portaalis tuleb öelda ausalt: „tema sajandil sai kookos nime ja tema õukond armastas eksootilist vilja“, mitte „ta sõi kookost“.
+- **Kolm auku on idanemise silmad.** Botaniliselt on kolm süvendit koore põhjas kohad, millest üks on pehme ja millest idu välja kasvab; kaks ülejäänut on suletud. Rahvalood — Portugali koll, Shiva kolmas silm, Sina angerja nägu — on kõik sama kolme märgi lugemised. Portaalis on see ilus näide: üks looduslik märk, kolm kultuuri, kolm nägu.
+- **Kookos ei ole veediline taim.** Ühe uurimuse järgi puudub kookos veeda hümnidest ja viited algavad alles veedajärgsetest tekstidest; sanskriti nimi *narikela* ei ole algupärane sanskriti sõna, vaid laen lõuna draviidi keeltest. Kookos tuli põhja rituaalimaailma rannikult ja lõunast, juba oma lõunapoolse nimega — nagu Elizabethi õukonda tuli lõuna vili võõra nimega.
+
+## Legend ja rahvalugu
+
+- **Shriphala — Lakshmi vili.** Indias kutsutakse kookost *shriphala*: *shri* on õnne, ilu ja külluse jumalanna Lakshmi nimi, *phala* tähendab vilja. Kookos on kõige õnnelikum ohver: tema viljaliha ja vesi on kõva koore sees puutumatult suletud, ühegi käe ega hamba poolt rikkumata, ja jõuab altarile puhtana. Enne iga uut algust — uude majja kolimist, auto esimest sõitu, laeva vettelaskmist, ehituse vundamenti, filmi esimest võtet — purustatakse kookos. Täis veepott, mille peal on mangolehed ja kookos (*purna-kumbha* ehk *kalasha*), on külluse anum ja Lakshmi kuju pulmades, majjaõnnistamistel ja pidudel.
+- **Kõva koor on ego.** Tänapäeva levinum seletus: kiuline kõva koor on inimese uhkus ja vale mina (*ahankara*), valge viljaliha on puhas hing (*atman*) ja magus vesi on tarkuse nektar (*amrita*) või elujõud (*prana*), mis vabaneb, kui koor purustatakse. Kookose purustamine jumala ees on seega oma ego purustamine ja puhta südame ohverdamine. Kolm märki koorel loetakse ka Shiva kolme silmana (*trinetra*).
+- **Vishvamitra sammas.** Puraana legend räägib, et kui tark Vishvamitra tahtis kuninga Trishanku ihuga taevasse saata ja Indra keeldus teda vastu võtmast, hakkas Vishvamitra uut taevast looma ja toetas seda sambaga. Et Trishanku ei kukuks, lõi ta toeks kookospalmi — kõrge sirge tüvi ja kolme silmaga vili on selle taevase päritolu märk. See on legend, mitte pühakirja fakt, ja jutustused erinevad.
+- **Sina ja angerjas.** Samoa müüt *Sina ma le Tuna* seletab esimese kookospalmi sündi. Kaunis Sina leidis väikese angerja, kasvatas teda kausis ja tiigis, kuid angerjas kasvas hiiglaslikuks ja hakkas teda igal pool jälitama — mõnes versioonis oli angerjas Fiji kuningas *Tui Fiti*, kes oli võtnud angerja kuju, et Sina juurde pääseda. Sina põgenes külast külla ja palus lõpuks külarahval angerja tappa. Surev angerjas palus: „Matke mu pea maha ja vaadake seda kohta — sealt kasvab puu, mis annab teile toitu, jooki, varju ja kõik vajaliku.“ Sina mattis pea oma maja ette ja sealt kasvas esimene kookospalm. Kui koor eemaldada, on viljal kolm märki nagu angerja nägu — kaks silma ja suu. Üks auk tehakse joomiseks lahti ja nii suudleb Sina iga kord kookosest juues angerjat. Sama lugu tuntakse kogu Polüneesias: idas on naine Hina või Ina ja angerjas Tuna, kelle tapab mõnes versioonis pooljumal Maui. Samoa külas Matavais on allikas *Mata o le Alelo* — „deemoni silmad“ —, mida seostatakse selle looga.
+
+## Aus varjukülg
+
+Kookose külluse taga on töö ja vägivald. Kookose korjamine kõrge palmi otsast, koorimine, kiudude ja kopra valmistamine on raske käsitöö; koloniaalajal muutus kookosõli ja kopra maailmaturu kaubaks ning istandused ja sundtöö kuulusid Vaikse ookeani ja India ookeani koloniseerimise juurde. Sina lugu ise on kahepoolne: see on armastuse lugu, aga ka jälitamise ja tapmise lugu — naine põgeneb, angerjas tapetakse ja puu kasvab tema peast. India rituaalis on kookos mõnes piirkonnas ja tantrilises praktikas olnud inimkolba asendaja ja vereohvri asendus — puhtam ohver, aga ohvri mälu on temas alles. Elizabethi maailma peegel on samuti aus: tema õukonna eksootiline hiilgus — ananassid, veinid, kuld — toetus pärisorjade tööle ja impeeriumi maksudele ning kookos, kui see üldse Peterburi jõudis, tuli sinna meremeeste, kaupmeeste ja koloniaalkaubanduse teed pidi. Portaalis peab Lakshmi vilja kõrval olema ka see tõde: küllus ei sünni ise, keegi korjab, kannab ja purustab.
+
+## Eesti seos
+
+Eestis kookospalm lahtise taeva all ei kasva — ta on troopilise ranniku puu ja vajab aastaringset sooja. Eestikeelne nimi *kookospähkel* ja *kookospalm* on laenud, rahvanime tal ei ole nagu pihlakal või kadakal; sõna *kookos* tuli koos viljaga, samamoodi nagu *oliiv* ja *ananass*. Eesti peegel on seega sama mis teistel lõunaviljadel, aga ühe pöördega: kookos on vili, mida eestlane tunneb kõigepealt näo järgi — kolm auku, mis vaatavad vastu — ja alles siis maitse järgi. Ja Sina lugu on Eestile lähedane teisel moel: angerjas on ka Peipsi ja Eesti jõgede kala ning lugu naisest, kes matab pea maha ja sealt kasvab elupuu, kõlab nagu meie oma muinasjuttude keel, kuigi see sündis teisel pool maakera.
+
+## Kuidas seda portaalis kasutada
+
+- Kaart „Lakshmi vili“: *shriphala*, puutumatu puhtus kõva koore sees, purustamine iga uue alguse ees ja *purna-kumbha* külluse anum pulmades ja majjaõnnistamisel.
+- Kaart „Ego purustamine“: koor kui uhkus, valge viljaliha kui puhas hing, magus vesi kui *amrita* ja *prana*; kolm märki Shiva silmadena; Vishvamitra sammas legendina.
+- Kaart „Sina suu“: Samoa müüt, angerja pea ja esimene kookospalm, kolm märki näona ja joomine kui suudlus; Hina ja Tuna versioonid idas, Maui roll; *Mata o le Alelo* allikas.
+- Üllatuskaart „Nägu, mis sai nimeks“: Portugali *coco* — koll ja irvitav nägu —, Marco Polo *nux indica* 1280 ja Linné *Cocos nucifera* 1753 Elizabethi valitsusajal.
+- Kaart „Kaks kodustamist“: Gunn jt 2011, 1322 proovi, Vaikse ookeani ja India–Atlandi rühm, austroneesia kanoetaim 3000–1500 eKr ja hoovusmudelid, mis näitavad inimese kätt.
+- Aus rida: Elizabethi isiklikku seost ei leitud; Linné nimi 1753 ja õukonna eksootikahuvi on kindlad; Eesti peegel: nimi laenuna, vili tuntud näo järgi, angerjas ühine kala.
+
+## Allikad
+
+- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0021143
+- https://en.wikipedia.org/wiki/Origin_and_dispersal_of_the_coconut
+- https://plantuse.plantnet.org/en/Cocos_nucifera_(PROTA)
+- https://www.researchgate.net/publication/290976239_Coconut_-_History_uses_and_folklore
+- https://sanatanhindu.co.in/symbolism-of-coconut-in-hinduism
+- https://www.sanatanarahasya.com/journal/why-is-a-coconut-broken/
+- https://en.wikipedia.org/wiki/Sina_and_the_Eel
+- http://www.nps.gov/npsa/historyculture/sinatuna.htm
+- https://www.britannica.com/biography/Elizabeth-empress-of-Russia
