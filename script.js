@@ -266,7 +266,7 @@ const NEWS = [
   {date:"17.12.2026", title:"Uuring käib: iga 8 minuti tagant", text:"Intensiivne faas kestab täna kella 10-ni, seejärel tunniajase sammuga. Portaali uuendatakse uuringu tulemustega umbes iga 40 minuti tagant."}
 ];
 
-const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/õ/g,"o").replace(/æ/g,"ae").replace(/ø/g,"o");
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/õ/g,"o").replace(/æ/g,"ae").replace(/ø/g,"o").replace(/[ʻʼ'’`]/g,"");
 function renderProfiles(filter=""){
   const box=document.getElementById("profiles");
   const q=fold(filter.trim());
