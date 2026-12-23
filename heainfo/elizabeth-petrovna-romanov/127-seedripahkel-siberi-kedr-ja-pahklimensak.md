@@ -1,0 +1,58 @@
+# Seedripähkel, Siberi kedr ja pähklimänsak: puu, kes ei ole seeder
+
+Elizabeth Petrovna Romanov, valitsusaastad 1741–1761. Seedripähkliga ei leitud Elizabethil otsest isiklikku seost — ükski leitud allikas ei ütle, et ta seedripähkleid sõi, kinkis või oma aias kasvatas. Aga see pähkel kuulub tema maailma rohkem kui ükski eelmine artiklisarja vili, sest puu kasvas tema impeeriumi enda taigas. Siberi seedermänd (*Pinus sibirica*) on viieokkaline mänd, keda vene keeles kutsutakse *kedr* — „seeder“ —, kuigi seeder ta ei ole: päris seedrid (*Cedrus*) kasvavad Vahemere ja Himaalaja mägedes. Elizabethi ajal oli sellel puul veel teinegi nimi, sest teadus ei olnud teda eraldi liigina kirja pannud: Linné kirjeldas 1753. aastal, Elizabethi valitsuse keskel, Alpide alpi seedermänni (*Pinus cembra*), ja Siberi puud peeti kaua selle sugulaseks või alamliigiks; oma nime *Pinus sibirica* sai ta alles 1803. aastal Du Tour'ilt, nelikümmend aastat pärast Elizabethi surma. Kolmas tee on kõige ilusam: seedripähkel on tiivata seeme, kes ise lennata ei oska — teda kannab ja istutab pähklimänsak, lind, kes peidab seemned talvevaruks sambla alla ja unustab osa neist ära. Mets kasvab linnu unustusest.
+
+## Kindlad faktid
+
+- **Puu, kes ei ole seeder.** Siberi seedermänd kuulub männiliste sugukonda ja männi perekonda, viieokkaliste mändide hulka: okkad on viiekaupa kimbus. Venekeelne nimi „siberi seeder“ (*sibirskij kedr*) on rahvanimi, mis tuli koos vene asunikega 16.–17. sajandil üle Uurali; juba 17. sajandi Siberi kroonikad räägivad „seedritest“ Uurali taga. Eesti keeles on segadus teistpidi aus: meie „seedermänd“ ütleb kohe, et tegemist on männiga, ja seeme on eesti taimenimede andmebaasi järgi „siberi seedripähkel“.
+- **Nimi tuli hiljem kui valitsus.** Linné avaldas 1753. aastal „Species Plantarum“ leheküljel 1000 alpi seedermänni *Pinus cembra* — Alpide ja Karpaatide puu, kelle seemneid mägirahvas näljaajal sõi. Siberi puud käsitleti kaua selle alamliigi või teisendina (*Pinus cembra* var. *sibirica*); eraldi liigina kirjeldas teda Du Tour 1803. aastal. Elizabethi eluajal oli tema impeeriumi suurim pähklipuu seega veel ilma oma ladina nimeta — sama muster nagu kastanil (artikkel 126), kelle tänane nimi tuli samuti hiljem.
+- **Impeeriumi taiga.** Levila ulatub Uuralist üle Siberi kuni Stanovoi ahelikuni Jakuutia lõunaosas, põhjas Jenissei alamjooksuni ja lõunas Kesk-Mongoolia ning Põhja-Hiinani. Metsi, kus siberi seedermänd on enamuspuuliik, on Euraasias ligi 55 miljonit hektarit. Puu kasvab tavaliselt 20–25, harva kuni 40 meetri kõrguseks ja elab üldjuhul 400–500, harva kuni 850 aastat. Elizabethi ajal seisis see mets peaaegu puutumatuna — asustus hoidis jõgede äärde ja seedermetsa serva.
+- **Aeglane puu.** Soodsates tingimustes hakkab puu viljuma umbes 30-aastaselt, tihedas puistus alles 50–70 aasta vanuselt; suurim seemnesaak on 120–160-aastastel puudel ja head seemneaastad korduvad 4–6 aasta järel. Käbi valmib tolmlemisele järgneva aasta augusti lõpus või septembri alguses — kaks suve ühe saagi jaoks — ja variseb koos seemnetega maha, avanemata. Ühes käbis on 100–140 tiivata, 9–12 mm pikkust seemet.
+- **Pähklimänsak istutab metsa.** Rasked tiivata seemned ei levi tuulega. Kõige tähtsam levitaja on pähklimänsak, kes kogub seemneid talvevaruks ja peidab need väikeste kogumitena sambla alla, kus temperatuur püsib ühtlane; unustatud peidikud idanevad uuteks puudeks, sageli mitme tüvega pesadena. Seemned on toiduks ka oravatele, burundukitele, sooblitele, metsisetele ja musträhnidele — burundukite arvukus seedermetsas sõltub otse valminud seemnete hulgast.
+- **Külade seedrisalud.** Siberi külade juurde tekkisid „asulalähedased seedrikud“ (*priposelkovye kedrovniki*): rahvas harvendas küla lähedal metsa, jättis seedermännid alles ja muutis taiga järk-järgult pähkliaiaks. Valitsus teadis seedrimetsa väärtust — sealt tulid nii karusnahk kui pähkel — ja andis maad jõgede äärde seedrimassiivide lähedale. Juba 1683. aastal keelati surmanuhtluse ähvardusel seedrimetsade põletamine seal, „kus toodetakse sooblipüüki“: puu kaitses sooblit ja soobel oli riigikassa raha.
+- **Elizabeth ja metsad.** Elizabethi ajal suuri muutusi metsa juhtimises ei toimunud, aga tema valitsus jätkas isa metsakaitse liini: 1744 keelati Moskvas uute puithoonete ehitamine ja 1748 ning 1755 viidi klaasi-, raua- ja viinatehased Moskvast 200 versta kaugusele, et metsi säästa. Tõrvatootmine, mis metsi kahjustas, jäeti ainult üksikutesse kohtadesse ja riigi kätte. Seedrimetsa see otseselt ei puudutanud — see oli kaugel Siberis —, aga näitab ajastu mõtet: mets ei olnud enam lõputu.
+
+## Tõenäoline teadmine
+
+- **Kuidas saak kätte saadi.** Käbid löödi sügisel puu otsast maha raske puuhaamriga (*kolot*), mis lõi vastu tüve ja raputas võra, või roniti käbide järele; metsas purustati käbid käsitsi trumlis, seemned sõeluti ja tuulati. See tööviis on kirjeldatud hilisemate sajandite allikates, aga põhimõte — haamer, ronimine, sõel — on vana ja püsis sajandeid peaaegu muutumatuna. Haamrilöök kahjustab koort, eriti kui seda tehakse liiga vara või liiga kõvasti; hea korjaja teadis, millal käbi on valmis.
+- **Pähkel ja õli kaubana.** Seedripähkleid söödi toorelt ja röstitult ning pressiti õliks, mis sobis paastuajaks, kui loomset rasva ei söödud. Mõned hilisemad allikad väidavad, et enne 1917. aastat andis seedripähkliõli kaubandus märkimisväärse osa Venemaa välisvaluutast ja peamine ostja oli Prantsusmaa; täpset osa („kümme protsenti“) ei õnnestunud esmaallikast kontrollida, seega portaalis tuleb see esitada kontrollimata väitena, mitte faktina. Kindel on väiksem tõde: pähkli kogumine oli Siberi ja Uurali elanike üks peamisi sissetulekuallikaid ja õli peeti maiuspalaks.
+- **Elizabethi laud.** Peterburi õukonda võis seedripähkel jõuda kaubateed pidi Siberist — see oli impeeriumi enda kaup, erinevalt ananassist või apelsinist (artiklid 112–114), mis tulid klaasi alt või välismaalt. Otsest teadet Elizabethi laualt ei leitud. Aus järeldus: seedripähkel oli tema impeeriumi rahva toit ja kaubaartikkel, mitte tõendatult keisrinna maius.
+
+## Legend ja rahvalugu
+
+- **„Kuusemetsas töötatakse, kasemetsas pidutsetakse, seedrimetsas palvetatakse.“** See Siberi ja Altai rahvaste ütlus käib seedermänni kohta: paljudele Siberi ja Altai rahvastele on puu püha, „taiga kuningas“, kes toidab inimesi, loomi ja linde. Lääne-Altai kaitsealal kasvab 400–500-aastane hiiglane, tüve läbimõõt kaks meetrit, kes kannab siiani käbisid.
+- **Hansi karupeied ja noor seedermänd.** Handid, kes elasid seedermetsa serval ja sõid talvel muu hulgas seedripähkleid, pidasid karupeiedel karu maja juures tema lemmikpuud — noort siberi seedermändi. Karu oli metsa jumala Torumi poeg ja tema hing tuli lauludega koju saata. Seedermänni tugevatest painduvatest juurtest punusid handid kalatõkkeid — puu hoidis neid paigal nii toidu kui rituaaliga. Eesti filmimees Lennart Meri filmis Agani jõe hantide karupeied 1989. aastal filmis „Torumi pojad“.
+- **Helisevad seedrid ja Anastasia.** Tänapäeva kõige tuntum seedrilegend on noor: Vladimir Megre raamatusari „Venemaa helisevad seedrid“ (alates 1996) räägib naisest nimega Anastasia, kes elab Siberi taigas, ja puudest, kes umbes 550-aastaselt hakkavad helisema, kogudes endasse päikese ja kosmose energiat. See on tänapäeva lugu, mitte vana rahvalugu, ja portaalis tuleb ta nii ka sildistada — aga ta on naise lugu seedripuust ja on pannud tuhandeid inimesi üle maailma seedermänni seemneid aknalauale idandama. Elizabethi ajastuga tal seost ei ole.
+- **Nime legend.** Üks seletus ütleb, et Peeter Suur, kes Hollandis õppides nägi päris seedripuitu laevadel, saatis Siberisse otsima sarnast puud ja käskis leitud männi „seedriks“ kutsuda, et puit Euroopa turul paremini müüks. Teine seletus viitab ikoonilaudadele: Liibanoni seedri asemel hakati maalima kohalikule männile ja nimi tuli puiduga kaasa. Mõlemad on seletused tagantjärele; kindel on ainult, et nimi on vanem kui teaduslik liigikirjeldus.
+
+## Aus varjukülg
+
+Seedrimetsa lugu on toidu lugu, aga ka vallutuse lugu. Vene asustus Siberis ja karusnaha- ning pähklikaubandus tähendas põlisrahvastele — hantidele, mansidele, evenkidele ja teistele — maksukohustust, sõltuvust kaubast ja oma metsade jagamist võõrastega; Elizabethi impeeriumi rikkus taigas ehitati osalt nende rahvaste tööle ja maale. Puu ise on aeglane ja haavatav: saak tuleb alles aastakümnete pärast ja hea aasta iga 4–6 aasta tagant, nii et iga lageraiutud seedrik on põlvkondade töö hävitamine. 20. sajandil raiuti suured seedrimetsad lagedaks ja alles 1989 keelati lageraied; metsapõlengud ja ebaseaduslik raie on ohuks siiani. Haamriga korjamine kahjustab koort ja tänapäeval arutatakse Venemaal seadusi, mis korjamist reguleeriksid — 2023 lisati seedripähkel strateegiliste kaupade nimekirja. Ja Elizabethi ajastu varjukülg jääb samaks nagu teistes artiklites: samal ajal, kui taiga toitis vabu korilasi ja külasid, elas impeeriumi talurahvas pärisorjuses (vt artiklid 06 ja 09).
+
+## Eesti seos
+
+Siberi seedermänd jõudis üksikute isenditena Eesti alale arvatavasti juba 18. sajandil — Elizabethi ajastul või veidi hiljem —, aga esimesi isendeid ei ole võimalik täpselt selgitada, sest alpi ja siberi seedermännil ei tehtud vahet. Hiljem kasvatati teda Väimela, Olustvere, Toila-Oru ja Räpina pargis, Luua ja Mihkel Ranna arboreetumis, Tartu Ülikooli botaanikaaias ja Tallinna botaanikaaias ning Tartu haljastuses. Eestis kasvab ta hästi, on täiesti külmakindel, tolmleb ja kannab vähesel määral käbisid — aga saaki meil ei korjata, sest hea seemneaasta ja pähklimänsak jõuavad enne. Pärast teist maailmasõda hakati teda rohkem kasvatama; Soomes, kus talved on külmemad, kasvab ta veel paremini. Eesti peegel on siin eriline: erinevalt kastanist või kreeka pähklist (artiklid 125–126) see puu meil päriselt kasvab ja kannab — ainult pähkel jääb linnule ja oravale, nagu taigasgi esimesena.
+
+## Kuidas seda portaalis kasutada
+
+- Kaart „Puu, kes ei ole seeder“: *kedr* vene keeles, mänd tegelikult, eesti nimi ütleb tõe kohe välja; nimi vanem kui teadus, *Pinus sibirica* alles 1803.
+- Kaart „Mets kasvab linnu unustusest“: pähklimänsak, sambla alla peidetud seemned, unustatud peidikud ja mitmetüvelised pesad.
+- Kaart „Seedrimetsas palvetatakse“: Siberi ütlus, Altai 400–500-aastane hiiglane, hantide karupeied ja Lennart Meri „Torumi pojad“.
+- Kaart „Külade pähkliaiad“: asulalähedased seedrikud, 1683. aasta põletamiskeeld sooblite pärast, Elizabethi metsakaitse 1744/1748/1755.
+- Üllatuskaart „Helisev seeder ja Anastasia“: tänapäeva legend ausa sildiga — naine taigas ja puud, kes 550-aastaselt helisevad.
+- Aus rida: Elizabethi isiklikku seost ei leitud; seedripähkel oli tema impeeriumi taiga toit ja kaup, puu sai oma teadusliku nime alles pärast tema surma.
+
+## Allikad
+
+- https://et.wikipedia.org/wiki/Siberi_seedermänd
+- https://taimenimed.ut.ee/cgi-bin/taimenimed.cgi?query=seedrip%C3%A4hkel&lang=et
+- https://species.wikimedia.org/wiki/Pinus_cembra
+- https://conifersociety.org/conifers/pinus-cembra/
+- https://www.activestudy.info/znakomstvo-s-kedrovymi-lesami-zapadnoj-sibiri/
+- https://www.activestudy.info/priposelkovye-kedrovniki-i-ix-socialnoe-znachenie/
+- https://paramika.com/blog/harvesting-siberian-pine-cones-a-journey-into-the-heart-of-the-forest/
+- https://kazakhstan.travel/en/attractions/1000
+- https://lithub.com/the-ancient-myths-and-medieval-legends-of-the-vast-russian-forest/
+- https://kejiwastore.com/blogs/herbal-wisdom/the-mysterious-ringing-cedars-of-russia
+- https://statehistory.ru/books/Nikolay-Kostomarov_Istoriya-Rossii-v-zhizneopisaniyakh-ee-glavneyshikh-deyateley--Pervyy-otdel/75
+- https://en.wikipedia.org/wiki/Pine_nut_oil
