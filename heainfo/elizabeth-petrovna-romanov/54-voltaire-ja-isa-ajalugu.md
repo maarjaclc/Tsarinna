@@ -1,4 +1,4 @@
-# Voltaire ja isa ajalugu — keisrinna, kes tellis Euroopa kuulsaimalt sulest oma isa loo
+# Voltaire ja isa ajalugu — keisrinna, kes tellis Euroopa kuulsaimalt sulelt oma isa loo
 
 **Teema:** Jelizaveta Petrovna (keisrinna 1741–1762) ja Voltaire. Enne kui Katariina II Voltaire'iga kirju vahetama hakkas, oli sideme loonud Jelizaveta õukond: 1746 sai Voltaire Peterburi Akadeemia auliikmeks ja 1757 telliti temalt Peeter Suure ajalugu. Nii kirjutas Euroopa kõige teravam sulg Jelizaveta isast — ja tegi seda Peterburist saadetud dokumentide põhjal, ise kunagi Venemaale tulemata.
 **Ajaraam:** 1731 (Voltaire'i Karl XII ajalugu) – 1763 (teise köite ilmumine, juba pärast Jelizaveta surma).

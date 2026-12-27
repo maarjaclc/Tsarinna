@@ -1,6 +1,6 @@
 # 37. Elevandid, Slonovaja tänav ja tšuhnaa küla — neliteist hiiglast keisrinna linna peal
 
-**Teema:** Jelizaveta Petrovna (valitses 1741–1762) ja elevandid: Pärsia šahhi kingitus 1741. aastal, üks elevantidest just temale mõeldud, elevandikari põgenemine ja tšuhnaa küla, „Tema Keiserliku Majesteedi elevandijaht“ 1744. aastal ning tänav, mis kandis elevandi nime üle 150 aasta.
+**Teema:** Jelizaveta Petrovna (valitses 1741–1762) ja elevandid: Pärsia šahhi kingitus 1741. aastal, üks elevantidest just temale mõeldud, elevandikarja põgenemine ja tšuhnaa küla, „Tema Keiserliku Majesteedi elevandijaht“ 1744. aastal ning tänav, mis kandis elevandi nime üle 150 aasta.
 **Ajaraam:** esimene elevant Peterburis 1714; 1736/1737 uus Pärsia kingitus; september–oktoober 1741 neliteist elevanti saabub; 25. november 1741 Jelizaveta trooniletõus; 1744 elevandiaed viiakse Ligovski kanali taha; 1742–1747 kootakse gobelään „Elevant ja hobune“; 1778 viiakse elevandid Tsarskoje Selosse.
 
 ## Kindel fakt
